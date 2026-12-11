@@ -1,8 +1,12 @@
+<a href="https://afdian.com/item/4e6314aef53e11f1bcc3525400c8052f"><img align="right" width="240" src="../assets/afdian.png" alt="爱发电 · 主播的铁碗"></a>
+
 # EXOSKELETON
 
 **A drop-in `dxgi.dll` that takes the desktop compositor out of the path between a Unity 2018-era game and a portrait screen.**
 
 [中文说明](README.zh-CN.md) · [Download v5.3](https://github.com/TOTO-git-q/renaissance/releases/tag/exoskeleton-v5.3) · [Measured results](bench/RESULTS.md)
+
+If this saved you a frame, you can buy me a bowl of rice on [afdian](https://afdian.com/item/4e6314aef53e11f1bcc3525400c8052f).
 
 Rhythm-game controllers (touch rings, button decks, home-built arcade panels) report a hit within a millisecond. The screen they are judged against does not keep up.
 

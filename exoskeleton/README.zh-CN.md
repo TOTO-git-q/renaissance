@@ -1,8 +1,12 @@
+<a href="https://afdian.com/item/4e6314aef53e11f1bcc3525400c8052f"><img align="right" width="240" src="../assets/afdian.png" alt="爱发电 · 主播的铁碗"></a>
+
 # EXOSKELETON
 
 **一个放进游戏目录就生效的 `dxgi.dll`：把桌面合成器从“Unity 2018 时代的游戏 → 竖屏”这条路上拿掉。**
 
 [English](README.md) · [下载 v5.3](https://github.com/TOTO-git-q/renaissance/releases/tag/exoskeleton-v5.3) · [实测结果](bench/RESULTS.md)
+
+如果它帮你省下了一帧，欢迎在[爱发电](https://afdian.com/item/4e6314aef53e11f1bcc3525400c8052f)投喂一碗饭。
 
 音游手台（触摸环、按键台、自制街机面板）一毫秒内就能把你的这一下报上去，可判定所依据的那块屏幕跟不上。
 

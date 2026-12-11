@@ -1,96 +1,316 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif">
-<rect width="1200" height="820" rx="20" fill="#0b1020"/>
-<text x="44" y="58" font-size="24" font-weight="700" fill="#e6edf3">Two roads from a Unity 2018 game to a portrait screen</text>
-<text x="44" y="86" font-size="14" fill="#97a3b6">Same game, same GPU, same 4K 60 Hz monitor. Every number below is a PresentMon 2.6 measurement.</text>
-<rect x="24" y="112" width="1152" height="262" rx="16" fill="#10172a"/>
-<text x="48" y="144" font-size="13" font-weight="700" letter-spacing="2" fill="#f2706a">STOCK</text>
-<text x="117" y="144" font-size="13" fill="#97a3b6">every frame detours through the desktop compositor</text>
-<rect x="48" y="168" width="200" height="116" rx="12" fill="#141c31" stroke="#2c3650" stroke-width="1.5"/>
-<text x="64" y="200" font-size="16" font-weight="600" fill="#e6edf3">Unity 2018 game</text>
-<text x="64" y="224" font-size="12.5" fill="#97a3b6">D3D11</text>
-<text x="64" y="243" font-size="12.5" fill="#97a3b6">draws 2160×3840</text>
-<line x1="248" y1="226" x2="285" y2="226" stroke="#6f7c93" stroke-width="2"/>
-<path d="M292,226 l-9,-5 v10 z" fill="#6f7c93"/>
-<rect x="292" y="168" width="236" height="116" rx="12" fill="#141c31" stroke="#2c3650" stroke-width="1.5"/>
-<text x="308" y="200" font-size="16" font-weight="600" fill="#e6edf3">BitBlt swap chain</text>
-<text x="308" y="224" font-size="12.5" font-family="Cascadia Mono, Consolas, Menlo, monospace" fill="#97a3b6">SWAP_EFFECT_DISCARD</text>
-<text x="308" y="243" font-size="12.5" fill="#97a3b6">what Unity 2018 creates</text>
-<line x1="528" y1="226" x2="565" y2="226" stroke="#6f7c93" stroke-width="2"/>
-<path d="M572,226 l-9,-5 v10 z" fill="#6f7c93"/>
-<rect x="572" y="168" width="330" height="116" rx="12" fill="#2b1418" stroke="#f2706a" stroke-width="1.5"/>
-<text x="588" y="200" font-size="16" font-weight="600" fill="#e6edf3">DWM compositor</text>
-<text x="588" y="224" font-size="12.5" fill="#97a3b6">copies each frame through GDI,</text>
-<text x="588" y="243" font-size="12.5" fill="#97a3b6">rotates it 270°, waits for the desktop clock</text>
-<line x1="902" y1="226" x2="1003" y2="226" stroke="#6f7c93" stroke-width="2"/>
-<path d="M1010,226 l-9,-5 v10 z" fill="#6f7c93"/>
-<rect x="1040" y="150" width="84" height="140" rx="8" fill="#0d1322" stroke="#e6edf3" stroke-width="2"/>
-<rect x="1046" y="156" width="72" height="128" rx="4" fill="#f2706a" fill-opacity="0.16"/>
-<rect x="1074" y="290" width="16" height="12" fill="#e6edf3"/>
-<rect x="1058" y="302" width="48" height="4" rx="2" fill="#e6edf3"/>
-<line x1="1054" y1="172" x2="1110" y2="172" stroke="#f2706a" stroke-opacity="0.5" stroke-width="1.5"/>
-<line x1="1054" y1="190" x2="1110" y2="190" stroke="#f2706a" stroke-opacity="0.5" stroke-width="1.5"/>
-<line x1="1054" y1="208" x2="1110" y2="208" stroke="#f2706a" stroke-opacity="0.5" stroke-width="1.5"/>
-<line x1="1054" y1="226" x2="1110" y2="226" stroke="#f2706a" stroke-opacity="0.5" stroke-width="1.5"/>
-<line x1="1054" y1="244" x2="1110" y2="244" stroke="#f2706a" stroke-opacity="0.5" stroke-width="1.5"/>
-<line x1="1054" y1="262" x2="1110" y2="262" stroke="#f2706a" stroke-opacity="0.5" stroke-width="1.5"/>
-<text x="1082" y="330" font-size="12.5" font-weight="600" text-anchor="middle" fill="#e6edf3">Windows: portrait</text>
-<text x="1082" y="348" font-size="11.5" text-anchor="middle" fill="#97a3b6">rotation done by DWM</text>
-<rect x="48" y="312" width="759" height="34" rx="17" fill="#2b1418" stroke="#f2706a" stroke-width="1.2"/>
-<circle cx="66" cy="329" r="4.5" fill="#f2706a"/>
-<text x="80" y="334" font-size="13.5" font-weight="600" fill="#f2706a">Composed: Copy with GPU GDI  ·  median 42.2 ms  ·  2.5 frames behind your hands</text>
-<rect x="24" y="394" width="1152" height="402" rx="16" fill="#10172a"/>
-<text x="48" y="426" font-size="13" font-weight="700" letter-spacing="2" fill="#5ea8ff">EXOSKELETON</text>
-<text x="191" y="426" font-size="13" fill="#97a3b6">the monitor scans the game's frame out directly</text>
-<rect x="48" y="450" width="170" height="116" rx="12" fill="#141c31" stroke="#2c3650" stroke-width="1.5"/>
-<text x="64" y="482" font-size="16" font-weight="600" fill="#e6edf3">Unity 2018 game</text>
-<text x="64" y="506" font-size="12.5" fill="#97a3b6">unchanged</text>
-<text x="64" y="525" font-size="12.5" fill="#97a3b6">draws 2160×3840</text>
-<line x1="218" y1="508" x2="241" y2="508" stroke="#6f7c93" stroke-width="2"/>
-<path d="M248,508 l-9,-5 v10 z" fill="#6f7c93"/>
-<rect x="248" y="450" width="250" height="116" rx="12" fill="#0f2442" stroke="#5ea8ff" stroke-width="1.5"/>
-<text x="264" y="482" font-size="16" font-weight="600" fill="#e6edf3">dxgi.dll</text>
-<text x="264" y="506" font-size="12.5" fill="#97a3b6">dropped next to the game exe,</text>
-<text x="264" y="525" font-size="12.5" fill="#97a3b6">takes over CreateSwapChain</text>
-<line x1="498" y1="508" x2="521" y2="508" stroke="#6f7c93" stroke-width="2"/>
-<path d="M528,508 l-9,-5 v10 z" fill="#6f7c93"/>
-<rect x="528" y="450" width="160" height="116" rx="12" fill="#141c31" stroke="#2c3650" stroke-width="1.5"/>
-<text x="544" y="482" font-size="16" font-weight="600" fill="#e6edf3">Rotate pass</text>
-<text x="544" y="506" font-size="12.5" fill="#97a3b6">one HLSL draw</text>
-<text x="544" y="525" font-size="12.5" fill="#97a3b6">90° or 270°</text>
-<line x1="688" y1="508" x2="711" y2="508" stroke="#6f7c93" stroke-width="2"/>
-<path d="M718,508 l-9,-5 v10 z" fill="#6f7c93"/>
-<rect x="718" y="450" width="230" height="116" rx="12" fill="#141c31" stroke="#2c3650" stroke-width="1.5"/>
-<text x="734" y="482" font-size="16" font-weight="600" fill="#e6edf3">Portal swap chain</text>
-<text x="734" y="506" font-size="12.5" font-family="Cascadia Mono, Consolas, Menlo, monospace" fill="#97a3b6">3840×2160 FLIP_DISCARD</text>
-<text x="734" y="525" font-size="12.5" font-family="Cascadia Mono, Consolas, Menlo, monospace" fill="#97a3b6">SCALING_NONE, topmost</text>
-<line x1="948" y1="508" x2="1029" y2="508" stroke="#6f7c93" stroke-width="2"/>
-<path d="M1036,508 l-9,-5 v10 z" fill="#6f7c93"/>
-<text x="992.0" y="530" font-size="11" text-anchor="middle" fill="#97a3b6">present</text>
-<text x="992.0" y="545" font-size="11" text-anchor="middle" fill="#97a3b6">on vblank</text>
-<rect x="1040" y="432" width="84" height="140" rx="8" fill="#0d1322" stroke="#e6edf3" stroke-width="2"/>
-<rect x="1046" y="438" width="72" height="128" rx="4" fill="#5ea8ff" fill-opacity="0.16"/>
-<rect x="1074" y="572" width="16" height="12" fill="#e6edf3"/>
-<rect x="1058" y="584" width="48" height="4" rx="2" fill="#e6edf3"/>
-<line x1="1054" y1="454" x2="1110" y2="454" stroke="#5ea8ff" stroke-opacity="0.5" stroke-width="1.5"/>
-<line x1="1054" y1="472" x2="1110" y2="472" stroke="#5ea8ff" stroke-opacity="0.5" stroke-width="1.5"/>
-<line x1="1054" y1="490" x2="1110" y2="490" stroke="#5ea8ff" stroke-opacity="0.5" stroke-width="1.5"/>
-<line x1="1054" y1="508" x2="1110" y2="508" stroke="#5ea8ff" stroke-opacity="0.5" stroke-width="1.5"/>
-<line x1="1054" y1="526" x2="1110" y2="526" stroke="#5ea8ff" stroke-opacity="0.5" stroke-width="1.5"/>
-<line x1="1054" y1="544" x2="1110" y2="544" stroke="#5ea8ff" stroke-opacity="0.5" stroke-width="1.5"/>
-<text x="1082" y="612" font-size="12.5" font-weight="600" text-anchor="middle" fill="#e6edf3">Windows: native landscape</text>
-<text x="1082" y="630" font-size="11.5" text-anchor="middle" fill="#97a3b6">rotation done by our shader</text>
-<text x="48" y="614" font-size="13.5" fill="#e6edf3">① after 90 frames, arm the watchdog</text>
-<text x="48" y="640" font-size="13.5" fill="#e6edf3">② switch the monitor to its native landscape scan-out</text>
-<text x="48" y="666" font-size="13.5" fill="#e6edf3">③ open a borderless portal over it; rotate each frame in</text>
-<text x="48" y="692" font-size="13.5" fill="#e6edf3">④ present in step with the panel's own vblank</text>
-<rect x="660" y="600" width="300" height="92" rx="12" fill="#141c31" stroke="#5d6880" stroke-dasharray="5 4" stroke-width="1.5"/>
-<text x="676" y="628" font-size="14" font-weight="600" font-family="Cascadia Mono, Consolas, Menlo, monospace" fill="#e6edf3">singularity_watchdog.exe</text>
-<text x="676" y="650" font-size="12" fill="#97a3b6">armed before the switch; if the game exits</text>
-<text x="676" y="669" font-size="12" fill="#97a3b6">or is killed, it puts the monitor back to portrait</text>
-<path d="M930,600 V580 H1030" fill="none" stroke="#5d6880" stroke-dasharray="5 4" stroke-width="1.5"/>
-<path d="M1039,580 l-9,-5 v10 z" fill="#5d6880"/>
-<rect x="48" y="720" width="721" height="34" rx="17" fill="#0f2442" stroke="#5ea8ff" stroke-width="1.2"/>
-<circle cx="66" cy="737" r="4.5" fill="#5ea8ff"/>
-<text x="80" y="742" font-size="13.5" font-weight="600" fill="#5ea8ff">Hardware: Independent Flip  ·  median 0.50 ms  ·  0 of 1,793 frames dropped</text>
-<text x="50" y="776" font-size="11.5" fill="#97a3b6">Measured on v4.1 with the tearing present (singularity_tearing=1). v5.3 defaults to a vsync present; see the README.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="960" viewBox="0 0 1200 960" font-family="PixelM, 'Microsoft YaHei UI', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif"><style>@font-face{font-family:PixelM;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:PixelM;font-weight:700;src:url(data:font/woff2;base64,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) format('woff2')}</style>
+<rect x="0" y="0" width="1200" height="960" fill="#f9e3ff"/>
+<rect x="838" y="14" width="48" height="12" fill="#fff6ff"/>
+<rect x="826" y="26" width="78" height="12" fill="#fff6ff"/>
+<rect x="820" y="38" width="108" height="12" fill="#fff6ff"/>
+<rect x="844" y="50" width="54" height="6" fill="#fff6ff"/>
+<rect x="1012" y="92" width="32" height="8" fill="#fff6ff"/>
+<rect x="1004" y="100" width="52" height="8" fill="#fff6ff"/>
+<rect x="1000" y="108" width="72" height="8" fill="#fff6ff"/>
+<rect x="1016" y="116" width="36" height="4" fill="#fff6ff"/>
+<rect x="572" y="418" width="32" height="8" fill="#fff6ff"/>
+<rect x="564" y="426" width="52" height="8" fill="#fff6ff"/>
+<rect x="560" y="434" width="72" height="8" fill="#fff6ff"/>
+<rect x="576" y="442" width="36" height="4" fill="#fff6ff"/>
+<rect x="32" y="880" width="32" height="8" fill="#fff6ff"/>
+<rect x="24" y="888" width="52" height="8" fill="#fff6ff"/>
+<rect x="20" y="896" width="72" height="8" fill="#fff6ff"/>
+<rect x="36" y="904" width="36" height="4" fill="#fff6ff"/>
+<rect x="889" y="900" width="24" height="6" fill="#fff6ff"/>
+<rect x="883" y="906" width="39" height="6" fill="#fff6ff"/>
+<rect x="880" y="912" width="54" height="6" fill="#fff6ff"/>
+<rect x="892" y="918" width="27" height="3" fill="#fff6ff"/>
+<rect x="1150" y="34" width="2" height="14" fill="#ffffff"/>
+<rect x="1144" y="40" width="14" height="2" fill="#ffffff"/>
+<rect x="700" y="98" width="2" height="14" fill="#ffffff"/>
+<rect x="694" y="104" width="14" height="2" fill="#ffffff"/>
+<rect x="1180" y="424" width="2" height="14" fill="#ffffff"/>
+<rect x="1174" y="430" width="14" height="2" fill="#ffffff"/>
+<rect x="20" y="434" width="2" height="14" fill="#ffffff"/>
+<rect x="14" y="440" width="14" height="2" fill="#ffffff"/>
+<rect x="640" y="908" width="2" height="14" fill="#ffffff"/>
+<rect x="634" y="914" width="14" height="2" fill="#ffffff"/>
+<text x="43" y="59" font-size="28" font-weight="700" fill="#eaa0e8">Two roads from a Unity 2018 game to a portrait screen</text>
+<text x="40" y="56" font-size="28" font-weight="700" fill="#4d23cf">Two roads from a Unity 2018 game to a portrait screen</text>
+<rect x="40" y="70" width="562" height="22" fill="#fffb83"/>
+<text x="48" y="86" font-size="12" fill="#2a1f5e">same game · same GPU · same 4K 60 Hz monitor · every number is a PresentMon 2.6 measurement</text>
+<rect x="30" y="108" width="1090" height="318" fill="#e3e3e3" stroke="#4d23cf" stroke-width="2"/>
+<rect x="35" y="113" width="1080" height="30" fill="#e3e3e3" stroke="#4d23cf" stroke-width="2"/>
+<path d="M45.5,122h1.5v1.5h-1.5zM47,122h1.5v1.5h-1.5zM53,122h1.5v1.5h-1.5zM54.5,122h1.5v1.5h-1.5zM44,123.5h1.5v1.5h-1.5zM45.5,123.5h1.5v1.5h-1.5zM47,123.5h1.5v1.5h-1.5zM48.5,123.5h1.5v1.5h-1.5zM51.5,123.5h1.5v1.5h-1.5zM53,123.5h1.5v1.5h-1.5zM54.5,123.5h1.5v1.5h-1.5zM56,123.5h1.5v1.5h-1.5zM44,125h1.5v1.5h-1.5zM45.5,125h1.5v1.5h-1.5zM47,125h1.5v1.5h-1.5zM48.5,125h1.5v1.5h-1.5zM50,125h1.5v1.5h-1.5zM51.5,125h1.5v1.5h-1.5zM53,125h1.5v1.5h-1.5zM54.5,125h1.5v1.5h-1.5zM56,125h1.5v1.5h-1.5zM44,126.5h1.5v1.5h-1.5zM45.5,126.5h1.5v1.5h-1.5zM47,126.5h1.5v1.5h-1.5zM48.5,126.5h1.5v1.5h-1.5zM50,126.5h1.5v1.5h-1.5zM51.5,126.5h1.5v1.5h-1.5zM53,126.5h1.5v1.5h-1.5zM54.5,126.5h1.5v1.5h-1.5zM56,126.5h1.5v1.5h-1.5zM45.5,128h1.5v1.5h-1.5zM47,128h1.5v1.5h-1.5zM48.5,128h1.5v1.5h-1.5zM50,128h1.5v1.5h-1.5zM51.5,128h1.5v1.5h-1.5zM53,128h1.5v1.5h-1.5zM54.5,128h1.5v1.5h-1.5zM47,129.5h1.5v1.5h-1.5zM48.5,129.5h1.5v1.5h-1.5zM50,129.5h1.5v1.5h-1.5zM51.5,129.5h1.5v1.5h-1.5zM53,129.5h1.5v1.5h-1.5zM48.5,131h1.5v1.5h-1.5zM50,131h1.5v1.5h-1.5zM51.5,131h1.5v1.5h-1.5zM50,132.5h1.5v1.5h-1.5z" fill="#6f6290"/>
+<text x="64" y="134" font-size="16" font-weight="700" fill="#4d23cf">stock.exe</text>
+<text x="148" y="133" font-size="12" fill="#6f6290">every frame detours through the desktop compositor</text>
+<rect x="1091" y="118" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M1096,123l10,10M1106,123l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1068" y="118" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1073" y="123" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1045" y="118" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1050" y="130" width="10" height="2" fill="#4d23cf"/>
+<rect x="35" y="147" width="1080" height="262" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="36" y="415" width="61" height="7" fill="#eaa0e8"/>
+<rect x="100" y="415" width="7" height="7" fill="#ff7fc4"/>
+<rect x="57" y="171" width="206" height="124" fill="#f7e1fb"/>
+<path d="M57,295V171H263" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M263,171V295H57" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M77,183h2v2h-2zM79,183h2v2h-2zM81,183h2v2h-2zM83,183h2v2h-2zM85,183h2v2h-2zM87,183h2v2h-2zM89,183h2v2h-2zM77,185h2v2h-2zM79,185h2v2h-2zM81,185h2v2h-2zM83,185h2v2h-2zM85,185h2v2h-2zM87,185h2v2h-2zM89,185h2v2h-2zM77,187h2v2h-2zM89,187h2v2h-2zM77,189h2v2h-2zM89,189h2v2h-2zM77,191h2v2h-2zM89,191h2v2h-2zM77,193h2v2h-2zM89,193h2v2h-2zM77,195h2v2h-2zM89,195h2v2h-2zM71,197h2v2h-2zM73,197h2v2h-2zM75,197h2v2h-2zM77,197h2v2h-2zM83,197h2v2h-2zM85,197h2v2h-2zM87,197h2v2h-2zM89,197h2v2h-2zM69,199h2v2h-2zM71,199h2v2h-2zM73,199h2v2h-2zM75,199h2v2h-2zM77,199h2v2h-2zM81,199h2v2h-2zM83,199h2v2h-2zM85,199h2v2h-2zM87,199h2v2h-2zM89,199h2v2h-2zM69,201h2v2h-2zM71,201h2v2h-2zM73,201h2v2h-2zM75,201h2v2h-2zM77,201h2v2h-2zM81,201h2v2h-2zM83,201h2v2h-2zM85,201h2v2h-2zM87,201h2v2h-2zM89,201h2v2h-2zM71,203h2v2h-2zM73,203h2v2h-2zM75,203h2v2h-2zM83,203h2v2h-2zM85,203h2v2h-2zM87,203h2v2h-2z" fill="#4d23cf"/>
+<text x="99" y="201" font-size="16" font-weight="700" fill="#4d23cf">Unity 2018 game</text>
+<text x="71" y="233" font-size="12" fill="#2a1f5e">D3D11</text>
+<text x="71" y="255" font-size="12" fill="#2a1f5e">draws 2160×3840</text>
+<rect x="271" y="231" width="32" height="4" fill="#4d23cf"/>
+<rect x="303" y="226" width="2" height="14" fill="#4d23cf"/>
+<rect x="305" y="228" width="2" height="10" fill="#4d23cf"/>
+<rect x="307" y="230" width="2" height="6" fill="#4d23cf"/>
+<rect x="309" y="232" width="2" height="2" fill="#4d23cf"/>
+<rect x="319" y="171" width="232" height="124" fill="#f7e1fb"/>
+<path d="M319,295V171H551" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M551,171V295H319" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M331,183h2v2h-2zM333,183h2v2h-2zM335,183h2v2h-2zM337,183h2v2h-2zM339,183h2v2h-2zM341,183h2v2h-2zM343,183h2v2h-2zM345,183h2v2h-2zM347,183h2v2h-2zM349,183h2v2h-2zM331,185h2v2h-2zM349,185h2v2h-2zM331,187h2v2h-2zM335,187h2v2h-2zM337,187h2v2h-2zM339,187h2v2h-2zM341,187h2v2h-2zM343,187h2v2h-2zM345,187h2v2h-2zM349,187h2v2h-2zM331,189h2v2h-2zM349,189h2v2h-2zM331,191h2v2h-2zM335,191h2v2h-2zM337,191h2v2h-2zM339,191h2v2h-2zM341,191h2v2h-2zM349,191h2v2h-2zM331,193h2v2h-2zM349,193h2v2h-2zM351,193h2v2h-2zM353,193h2v2h-2zM331,195h2v2h-2zM333,195h2v2h-2zM335,195h2v2h-2zM337,195h2v2h-2zM339,195h2v2h-2zM341,195h2v2h-2zM343,195h2v2h-2zM345,195h2v2h-2zM347,195h2v2h-2zM349,195h2v2h-2zM353,195h2v2h-2zM335,197h2v2h-2zM353,197h2v2h-2zM335,199h2v2h-2zM339,199h2v2h-2zM341,199h2v2h-2zM343,199h2v2h-2zM345,199h2v2h-2zM347,199h2v2h-2zM353,199h2v2h-2zM335,201h2v2h-2zM353,201h2v2h-2zM335,203h2v2h-2zM337,203h2v2h-2zM339,203h2v2h-2zM341,203h2v2h-2zM343,203h2v2h-2zM345,203h2v2h-2zM347,203h2v2h-2zM349,203h2v2h-2zM351,203h2v2h-2zM353,203h2v2h-2z" fill="#4d23cf"/>
+<text x="361" y="201" font-size="16" font-weight="700" fill="#4d23cf">BitBlt swap chain</text>
+<text x="333" y="233" font-size="12" fill="#2a1f5e">SWAP_EFFECT_DISCARD</text>
+<text x="333" y="255" font-size="12" fill="#2a1f5e">what Unity 2018 creates</text>
+<rect x="559" y="231" width="32" height="4" fill="#4d23cf"/>
+<rect x="591" y="226" width="2" height="14" fill="#4d23cf"/>
+<rect x="593" y="228" width="2" height="10" fill="#4d23cf"/>
+<rect x="595" y="230" width="2" height="6" fill="#4d23cf"/>
+<rect x="597" y="232" width="2" height="2" fill="#4d23cf"/>
+<rect x="607" y="171" width="252" height="124" fill="#fde8f0"/>
+<path d="M607,295V171H859" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M859,171V295H607" fill="none" stroke="#e75252" stroke-width="2"/>
+<rect x="605" y="169" width="256" height="128" fill="none" stroke="#e75252" stroke-width="2"/>
+<path d="M619,183h2v2h-2zM621,183h2v2h-2zM623,183h2v2h-2zM625,183h2v2h-2zM627,183h2v2h-2zM629,183h2v2h-2zM631,183h2v2h-2zM633,183h2v2h-2zM619,185h2v2h-2zM633,185h2v2h-2zM619,187h2v2h-2zM625,187h2v2h-2zM627,187h2v2h-2zM629,187h2v2h-2zM631,187h2v2h-2zM633,187h2v2h-2zM635,187h2v2h-2zM637,187h2v2h-2zM639,187h2v2h-2zM619,189h2v2h-2zM625,189h2v2h-2zM639,189h2v2h-2zM619,191h2v2h-2zM621,191h2v2h-2zM623,191h2v2h-2zM625,191h2v2h-2zM639,191h2v2h-2zM625,193h2v2h-2zM639,193h2v2h-2zM625,195h2v2h-2zM631,195h2v2h-2zM633,195h2v2h-2zM635,195h2v2h-2zM637,195h2v2h-2zM639,195h2v2h-2zM641,195h2v2h-2zM643,195h2v2h-2zM625,197h2v2h-2zM627,197h2v2h-2zM629,197h2v2h-2zM631,197h2v2h-2zM643,197h2v2h-2zM631,199h2v2h-2zM643,199h2v2h-2zM631,201h2v2h-2zM643,201h2v2h-2zM631,203h2v2h-2zM633,203h2v2h-2zM635,203h2v2h-2zM637,203h2v2h-2zM639,203h2v2h-2zM641,203h2v2h-2zM643,203h2v2h-2z" fill="#e75252"/>
+<text x="649" y="201" font-size="16" font-weight="700" fill="#e75252">DWM compositor</text>
+<text x="621" y="233" font-size="12" fill="#2a1f5e">GDI copy of every frame</text>
+<text x="621" y="255" font-size="12" fill="#2a1f5e">rotate 270°, desktop clock</text>
+<rect x="831" y="159" width="22" height="22" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="842" y="176" font-size="16" font-weight="700" text-anchor="middle" fill="#4d23cf">!</text>
+<rect x="867" y="231" width="104" height="4" fill="#4d23cf"/>
+<rect x="971" y="226" width="2" height="14" fill="#4d23cf"/>
+<rect x="973" y="228" width="2" height="10" fill="#4d23cf"/>
+<rect x="975" y="230" width="2" height="6" fill="#4d23cf"/>
+<rect x="977" y="232" width="2" height="2" fill="#4d23cf"/>
+<rect x="997" y="165" width="70" height="118" fill="rgba(77,35,207,.5)"/>
+<rect x="993" y="161" width="70" height="118" fill="#ffffff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="999" y="167" width="58" height="106" fill="#f6c3d3"/>
+<rect x="1005" y="177" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
+<rect x="1005" y="192" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
+<rect x="1005" y="207" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
+<rect x="1005" y="222" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
+<rect x="1005" y="237" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
+<rect x="1005" y="252" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
+<rect x="1021" y="279" width="14" height="10" fill="#4d23cf"/>
+<rect x="1007" y="289" width="42" height="5" fill="#4d23cf"/>
+<text x="1028" y="315" font-size="12" font-weight="700" text-anchor="middle" fill="#4d23cf">Windows: portrait</text>
+<text x="1028" y="333" font-size="12" text-anchor="middle" fill="#6f6290">DWM rotates</text>
+<text x="57" y="358" font-size="12" fill="#6f6290">present → screen</text>
+<rect x="175" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="175" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="189" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="189" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="203" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="203" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="217" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="217" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="231" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="231" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="245" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="245" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="259" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="259" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="273" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="273" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="287" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="287" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="301" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="301" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="315" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="315" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="329" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="329" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="343" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="343" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="357" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="357" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="371" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="371" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="385" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="385" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="399" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="399" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="413" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="413" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="427" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="427" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="441" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="441" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="455" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="455" y="345" width="11" height="16" fill="#e75252"/>
+<rect x="469" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="469" y="345" width="3" height="16" fill="#e75252"/>
+<rect x="483" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="497" y="345" width="11" height="16" fill="#ddbfee"/>
+<rect x="511" y="345" width="11" height="16" fill="#ddbfee"/>
+<text x="539" y="362" font-size="24" font-weight="700" fill="#e75252">42.16 ms</text>
+<text x="649" y="360" font-size="12" fill="#2a1f5e">median · 2.5 frames behind your hands</text>
+<text x="57" y="389" font-size="12" fill="#6f6290">Composed: Copy with GPU GDI · 1,015,637 frames, 4.8 h of real play</text>
+<rect x="74" y="456" width="1100" height="446" fill="rgba(77,35,207,.5)"/>
+<rect x="70" y="452" width="1100" height="446" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="75" y="457" width="1090" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M85.5,466h1.5v1.5h-1.5zM87,466h1.5v1.5h-1.5zM93,466h1.5v1.5h-1.5zM94.5,466h1.5v1.5h-1.5zM84,467.5h1.5v1.5h-1.5zM85.5,467.5h1.5v1.5h-1.5zM87,467.5h1.5v1.5h-1.5zM88.5,467.5h1.5v1.5h-1.5zM91.5,467.5h1.5v1.5h-1.5zM93,467.5h1.5v1.5h-1.5zM94.5,467.5h1.5v1.5h-1.5zM96,467.5h1.5v1.5h-1.5zM84,469h1.5v1.5h-1.5zM85.5,469h1.5v1.5h-1.5zM87,469h1.5v1.5h-1.5zM88.5,469h1.5v1.5h-1.5zM90,469h1.5v1.5h-1.5zM91.5,469h1.5v1.5h-1.5zM93,469h1.5v1.5h-1.5zM94.5,469h1.5v1.5h-1.5zM96,469h1.5v1.5h-1.5zM84,470.5h1.5v1.5h-1.5zM85.5,470.5h1.5v1.5h-1.5zM87,470.5h1.5v1.5h-1.5zM88.5,470.5h1.5v1.5h-1.5zM90,470.5h1.5v1.5h-1.5zM91.5,470.5h1.5v1.5h-1.5zM93,470.5h1.5v1.5h-1.5zM94.5,470.5h1.5v1.5h-1.5zM96,470.5h1.5v1.5h-1.5zM85.5,472h1.5v1.5h-1.5zM87,472h1.5v1.5h-1.5zM88.5,472h1.5v1.5h-1.5zM90,472h1.5v1.5h-1.5zM91.5,472h1.5v1.5h-1.5zM93,472h1.5v1.5h-1.5zM94.5,472h1.5v1.5h-1.5zM87,473.5h1.5v1.5h-1.5zM88.5,473.5h1.5v1.5h-1.5zM90,473.5h1.5v1.5h-1.5zM91.5,473.5h1.5v1.5h-1.5zM93,473.5h1.5v1.5h-1.5zM88.5,475h1.5v1.5h-1.5zM90,475h1.5v1.5h-1.5zM91.5,475h1.5v1.5h-1.5zM90,476.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="104" y="478" font-size="16" font-weight="700" fill="#4d23cf">exoskeleton.exe</text>
+<text x="236" y="477" font-size="12" fill="#6f6290">the monitor scans the game's frame out directly</text>
+<rect x="1141" y="462" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M1146,467l10,10M1156,467l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1118" y="462" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1123" y="467" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1095" y="462" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1100" y="474" width="10" height="2" fill="#4d23cf"/>
+<rect x="75" y="491" width="1090" height="390" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="76" y="887" width="61" height="7" fill="#eaa0e8"/>
+<rect x="140" y="887" width="7" height="7" fill="#ff7fc4"/>
+<rect x="93" y="515" width="178" height="124" fill="#f7e1fb"/>
+<path d="M93,639V515H271" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M271,515V639H93" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M113,527h2v2h-2zM115,527h2v2h-2zM117,527h2v2h-2zM119,527h2v2h-2zM121,527h2v2h-2zM123,527h2v2h-2zM125,527h2v2h-2zM113,529h2v2h-2zM115,529h2v2h-2zM117,529h2v2h-2zM119,529h2v2h-2zM121,529h2v2h-2zM123,529h2v2h-2zM125,529h2v2h-2zM113,531h2v2h-2zM125,531h2v2h-2zM113,533h2v2h-2zM125,533h2v2h-2zM113,535h2v2h-2zM125,535h2v2h-2zM113,537h2v2h-2zM125,537h2v2h-2zM113,539h2v2h-2zM125,539h2v2h-2zM107,541h2v2h-2zM109,541h2v2h-2zM111,541h2v2h-2zM113,541h2v2h-2zM119,541h2v2h-2zM121,541h2v2h-2zM123,541h2v2h-2zM125,541h2v2h-2zM105,543h2v2h-2zM107,543h2v2h-2zM109,543h2v2h-2zM111,543h2v2h-2zM113,543h2v2h-2zM117,543h2v2h-2zM119,543h2v2h-2zM121,543h2v2h-2zM123,543h2v2h-2zM125,543h2v2h-2zM105,545h2v2h-2zM107,545h2v2h-2zM109,545h2v2h-2zM111,545h2v2h-2zM113,545h2v2h-2zM117,545h2v2h-2zM119,545h2v2h-2zM121,545h2v2h-2zM123,545h2v2h-2zM125,545h2v2h-2zM107,547h2v2h-2zM109,547h2v2h-2zM111,547h2v2h-2zM119,547h2v2h-2zM121,547h2v2h-2zM123,547h2v2h-2z" fill="#4d23cf"/>
+<text x="135" y="545" font-size="16" font-weight="700" fill="#4d23cf">Unity 2018 game</text>
+<text x="107" y="577" font-size="12" fill="#2a1f5e">unchanged</text>
+<text x="107" y="599" font-size="12" fill="#2a1f5e">draws 2160×3840</text>
+<rect x="277" y="575" width="22" height="4" fill="#4d23cf"/>
+<rect x="299" y="570" width="2" height="14" fill="#4d23cf"/>
+<rect x="301" y="572" width="2" height="10" fill="#4d23cf"/>
+<rect x="303" y="574" width="2" height="6" fill="#4d23cf"/>
+<rect x="305" y="576" width="2" height="2" fill="#4d23cf"/>
+<rect x="313" y="515" width="218" height="124" fill="#4d23cf"/>
+<path d="M313,639V515H531" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M531,515V639H313" fill="none" stroke="#160a3c" stroke-width="2"/>
+<path d="M333,527h2v2h-2zM339,527h2v2h-2zM329,529h2v2h-2zM331,529h2v2h-2zM333,529h2v2h-2zM335,529h2v2h-2zM337,529h2v2h-2zM339,529h2v2h-2zM341,529h2v2h-2zM343,529h2v2h-2zM327,531h2v2h-2zM329,531h2v2h-2zM331,531h2v2h-2zM333,531h2v2h-2zM335,531h2v2h-2zM337,531h2v2h-2zM339,531h2v2h-2zM341,531h2v2h-2zM343,531h2v2h-2zM345,531h2v2h-2zM327,533h2v2h-2zM329,533h2v2h-2zM331,533h2v2h-2zM341,533h2v2h-2zM343,533h2v2h-2zM345,533h2v2h-2zM325,535h2v2h-2zM327,535h2v2h-2zM329,535h2v2h-2zM343,535h2v2h-2zM345,535h2v2h-2zM347,535h2v2h-2zM327,537h2v2h-2zM329,537h2v2h-2zM343,537h2v2h-2zM345,537h2v2h-2zM327,539h2v2h-2zM329,539h2v2h-2zM343,539h2v2h-2zM345,539h2v2h-2zM325,541h2v2h-2zM327,541h2v2h-2zM329,541h2v2h-2zM343,541h2v2h-2zM345,541h2v2h-2zM347,541h2v2h-2zM327,543h2v2h-2zM329,543h2v2h-2zM331,543h2v2h-2zM341,543h2v2h-2zM343,543h2v2h-2zM345,543h2v2h-2zM327,545h2v2h-2zM329,545h2v2h-2zM331,545h2v2h-2zM333,545h2v2h-2zM335,545h2v2h-2zM337,545h2v2h-2zM339,545h2v2h-2zM341,545h2v2h-2zM343,545h2v2h-2zM345,545h2v2h-2zM329,547h2v2h-2zM331,547h2v2h-2zM333,547h2v2h-2zM335,547h2v2h-2zM337,547h2v2h-2zM339,547h2v2h-2zM341,547h2v2h-2zM343,547h2v2h-2zM333,549h2v2h-2zM339,549h2v2h-2z" fill="#fffb83"/>
+<text x="355" y="545" font-size="16" font-weight="700" fill="#ffffff">dxgi.dll</text>
+<text x="327" y="577" font-size="12" fill="#e6dcff">next to the game exe</text>
+<text x="327" y="599" font-size="12" fill="#e6dcff">takes over CreateSwapChain</text>
+<rect x="537" y="575" width="22" height="4" fill="#4d23cf"/>
+<rect x="559" y="570" width="2" height="14" fill="#4d23cf"/>
+<rect x="561" y="572" width="2" height="10" fill="#4d23cf"/>
+<rect x="563" y="574" width="2" height="6" fill="#4d23cf"/>
+<rect x="565" y="576" width="2" height="2" fill="#4d23cf"/>
+<rect x="573" y="515" width="160" height="124" fill="#f7e1fb"/>
+<path d="M573,639V515H733" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M733,515V639H573" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M591,527h2v2h-2zM593,527h2v2h-2zM595,527h2v2h-2zM597,527h2v2h-2zM599,527h2v2h-2zM589,529h2v2h-2zM601,529h2v2h-2zM587,531h2v2h-2zM603,531h2v2h-2zM585,533h2v2h-2zM601,533h2v2h-2zM603,533h2v2h-2zM605,533h2v2h-2zM607,533h2v2h-2zM585,535h2v2h-2zM603,535h2v2h-2zM605,535h2v2h-2zM585,537h2v2h-2zM605,537h2v2h-2zM587,539h2v2h-2zM587,541h2v2h-2zM603,541h2v2h-2zM589,543h2v2h-2zM601,543h2v2h-2zM591,545h2v2h-2zM593,545h2v2h-2zM595,545h2v2h-2zM597,545h2v2h-2zM599,545h2v2h-2z" fill="#4d23cf"/>
+<text x="615" y="545" font-size="16" font-weight="700" fill="#4d23cf">rotate</text>
+<text x="587" y="577" font-size="12" fill="#2a1f5e">one HLSL draw</text>
+<text x="587" y="599" font-size="12" fill="#2a1f5e">90° or 270°</text>
+<rect x="739" y="575" width="22" height="4" fill="#4d23cf"/>
+<rect x="761" y="570" width="2" height="14" fill="#4d23cf"/>
+<rect x="763" y="572" width="2" height="10" fill="#4d23cf"/>
+<rect x="765" y="574" width="2" height="6" fill="#4d23cf"/>
+<rect x="767" y="576" width="2" height="2" fill="#4d23cf"/>
+<rect x="775" y="515" width="230" height="124" fill="#f7e1fb"/>
+<path d="M775,639V515H1005" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1005,515V639H775" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M797,527h2v2h-2zM797,529h2v2h-2zM795,531h2v2h-2zM797,531h2v2h-2zM799,531h2v2h-2zM787,533h2v2h-2zM789,533h2v2h-2zM791,533h2v2h-2zM793,533h2v2h-2zM795,533h2v2h-2zM797,533h2v2h-2zM799,533h2v2h-2zM801,533h2v2h-2zM803,533h2v2h-2zM805,533h2v2h-2zM807,533h2v2h-2zM789,535h2v2h-2zM791,535h2v2h-2zM793,535h2v2h-2zM795,535h2v2h-2zM797,535h2v2h-2zM799,535h2v2h-2zM801,535h2v2h-2zM803,535h2v2h-2zM805,535h2v2h-2zM791,537h2v2h-2zM793,537h2v2h-2zM795,537h2v2h-2zM797,537h2v2h-2zM799,537h2v2h-2zM801,537h2v2h-2zM803,537h2v2h-2zM791,539h2v2h-2zM793,539h2v2h-2zM795,539h2v2h-2zM799,539h2v2h-2zM801,539h2v2h-2zM803,539h2v2h-2zM789,541h2v2h-2zM791,541h2v2h-2zM803,541h2v2h-2zM805,541h2v2h-2zM789,543h2v2h-2zM805,543h2v2h-2z" fill="#4d23cf"/>
+<text x="817" y="545" font-size="16" font-weight="700" fill="#4d23cf">portal</text>
+<text x="789" y="577" font-size="12" fill="#2a1f5e">3840×2160 FLIP_DISCARD</text>
+<text x="789" y="599" font-size="12" fill="#2a1f5e">SCALING_NONE, topmost</text>
+<rect x="1011" y="575" width="40" height="4" fill="#4d23cf"/>
+<rect x="1051" y="570" width="2" height="14" fill="#4d23cf"/>
+<rect x="1053" y="572" width="2" height="10" fill="#4d23cf"/>
+<rect x="1055" y="574" width="2" height="6" fill="#4d23cf"/>
+<rect x="1057" y="576" width="2" height="2" fill="#4d23cf"/>
+<text x="1035" y="599" font-size="12" text-anchor="middle" fill="#6f6290">present</text>
+<text x="1035" y="615" font-size="12" text-anchor="middle" fill="#6f6290">on vblank</text>
+<rect x="1069" y="509" width="70" height="118" fill="rgba(77,35,207,.5)"/>
+<rect x="1065" y="505" width="70" height="118" fill="#ffffff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1071" y="511" width="58" height="106" fill="#cdecfd"/>
+<rect x="1077" y="521" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
+<rect x="1077" y="536" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
+<rect x="1077" y="551" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
+<rect x="1077" y="566" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
+<rect x="1077" y="581" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
+<rect x="1077" y="596" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
+<rect x="1093" y="623" width="14" height="10" fill="#4d23cf"/>
+<rect x="1079" y="633" width="42" height="5" fill="#4d23cf"/>
+<text x="1100" y="659" font-size="12" font-weight="700" text-anchor="middle" fill="#4d23cf">Windows: landscape</text>
+<text x="1100" y="677" font-size="12" text-anchor="middle" fill="#6f6290">our shader rotates</text>
+<rect x="93" y="667" width="22" height="22" fill="#4d23cf"/>
+<path d="M93,689V667H115" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M115,667V689H93" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="104" y="683" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="127" y="683" font-size="12" fill="#2a1f5e">after 90 frames, arm the watchdog</text>
+<rect x="93" y="697" width="22" height="22" fill="#4d23cf"/>
+<path d="M93,719V697H115" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M115,697V719H93" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="104" y="713" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<text x="127" y="713" font-size="12" fill="#2a1f5e">switch the monitor to its native landscape scan-out</text>
+<rect x="93" y="727" width="22" height="22" fill="#4d23cf"/>
+<path d="M93,749V727H115" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M115,727V749H93" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="104" y="743" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="127" y="743" font-size="12" fill="#2a1f5e">cover it with a borderless portal, rotate each frame in</text>
+<rect x="93" y="757" width="22" height="22" fill="#4d23cf"/>
+<path d="M93,779V757H115" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M115,757V779H93" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="104" y="773" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
+<text x="127" y="773" font-size="12" fill="#2a1f5e">present in step with the panel's own vblank</text>
+<path d="M969,733H1100V687" fill="none" stroke="#4d23cf" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="1100" y="681" width="2" height="2" fill="#4d23cf"/>
+<rect x="1098" y="683" width="6" height="2" fill="#4d23cf"/>
+<rect x="1096" y="685" width="10" height="2" fill="#4d23cf"/>
+<rect x="1094" y="687" width="14" height="2" fill="#4d23cf"/>
+<rect x="639" y="691" width="334" height="104" fill="rgba(77,35,207,.5)"/>
+<rect x="635" y="687" width="334" height="104" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="639" y="691" width="326" height="24" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M647,698h1v1h-1zM648,698h1v1h-1zM652,698h1v1h-1zM653,698h1v1h-1zM646,699h1v1h-1zM647,699h1v1h-1zM648,699h1v1h-1zM649,699h1v1h-1zM651,699h1v1h-1zM652,699h1v1h-1zM653,699h1v1h-1zM654,699h1v1h-1zM646,700h1v1h-1zM647,700h1v1h-1zM648,700h1v1h-1zM649,700h1v1h-1zM650,700h1v1h-1zM651,700h1v1h-1zM652,700h1v1h-1zM653,700h1v1h-1zM654,700h1v1h-1zM646,701h1v1h-1zM647,701h1v1h-1zM648,701h1v1h-1zM649,701h1v1h-1zM650,701h1v1h-1zM651,701h1v1h-1zM652,701h1v1h-1zM653,701h1v1h-1zM654,701h1v1h-1zM647,702h1v1h-1zM648,702h1v1h-1zM649,702h1v1h-1zM650,702h1v1h-1zM651,702h1v1h-1zM652,702h1v1h-1zM653,702h1v1h-1zM648,703h1v1h-1zM649,703h1v1h-1zM650,703h1v1h-1zM651,703h1v1h-1zM652,703h1v1h-1zM649,704h1v1h-1zM650,704h1v1h-1zM651,704h1v1h-1zM650,705h1v1h-1z" fill="#ff7fc4"/>
+<text x="661" y="708" font-size="12" font-weight="700" fill="#4d23cf">singularity_watchdog.exe</text>
+<rect x="639" y="718" width="326" height="69" fill="#fdf1ff" stroke="#4d23cf" stroke-width="2"/>
+<path d="M649,729h3v3h-3zM676,729h3v3h-3zM649,732h3v3h-3zM652,732h3v3h-3zM673,732h3v3h-3zM676,732h3v3h-3zM649,735h3v3h-3zM652,735h3v3h-3zM655,735h3v3h-3zM658,735h3v3h-3zM661,735h3v3h-3zM664,735h3v3h-3zM667,735h3v3h-3zM670,735h3v3h-3zM673,735h3v3h-3zM676,735h3v3h-3zM649,738h3v3h-3zM652,738h3v3h-3zM658,738h3v3h-3zM661,738h3v3h-3zM664,738h3v3h-3zM667,738h3v3h-3zM673,738h3v3h-3zM676,738h3v3h-3zM649,741h3v3h-3zM652,741h3v3h-3zM658,741h3v3h-3zM661,741h3v3h-3zM664,741h3v3h-3zM667,741h3v3h-3zM673,741h3v3h-3zM676,741h3v3h-3zM649,744h3v3h-3zM652,744h3v3h-3zM655,744h3v3h-3zM658,744h3v3h-3zM661,744h3v3h-3zM664,744h3v3h-3zM667,744h3v3h-3zM670,744h3v3h-3zM673,744h3v3h-3zM676,744h3v3h-3zM652,747h3v3h-3zM655,747h3v3h-3zM658,747h3v3h-3zM661,747h3v3h-3zM670,747h3v3h-3zM673,747h3v3h-3zM676,747h3v3h-3zM679,747h3v3h-3zM652,750h3v3h-3zM655,750h3v3h-3zM658,750h3v3h-3zM661,750h3v3h-3zM664,750h3v3h-3zM667,750h3v3h-3zM670,750h3v3h-3zM673,750h3v3h-3zM676,750h3v3h-3zM679,750h3v3h-3zM655,753h3v3h-3zM658,753h3v3h-3zM673,753h3v3h-3zM676,753h3v3h-3zM658,756h3v3h-3zM661,756h3v3h-3zM664,756h3v3h-3zM667,756h3v3h-3zM670,756h3v3h-3zM673,756h3v3h-3z" fill="#4d23cf"/>
+<text x="697" y="737" font-size="12" fill="#2a1f5e">armed before the switch.</text>
+<text x="697" y="756" font-size="12" fill="#2a1f5e">if the game exits or is killed,</text>
+<text x="697" y="775" font-size="12" fill="#2a1f5e">it turns the monitor back to portrait.</text>
+<text x="93" y="824" font-size="12" fill="#6f6290">present → screen</text>
+<rect x="211" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="211" y="811" width="3" height="16" fill="#5bb4e2"/>
+<rect x="225" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="239" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="253" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="267" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="281" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="295" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="309" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="323" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="337" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="351" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="365" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="379" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="393" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="407" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="421" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="435" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="449" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="463" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="477" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="491" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="505" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="519" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="533" y="811" width="11" height="16" fill="#ddbfee"/>
+<rect x="547" y="811" width="11" height="16" fill="#ddbfee"/>
+<text x="575" y="828" font-size="24" font-weight="700" fill="#4d23cf">0.50 ms</text>
+<text x="673" y="826" font-size="12" fill="#2a1f5e">median · 0 of 1,793 frames dropped</text>
+<text x="93" y="855" font-size="12" fill="#6f6290">Hardware: Independent Flip · measured on v4.1, singularity_tearing=1 (v5.3 defaults to vsync, see README)</text>
+<rect x="0" y="920" width="1200" height="40" fill="#f7e1fb"/>
+<rect x="0" y="920" width="1200" height="2" fill="#4d23cf"/>
+<rect x="8" y="927" width="92" height="27" fill="#f7e1fb"/>
+<path d="M8,954V927H100" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M100,927V954H8" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M21.5,935h1.5v1.5h-1.5zM23,935h1.5v1.5h-1.5zM29,935h1.5v1.5h-1.5zM30.5,935h1.5v1.5h-1.5zM20,936.5h1.5v1.5h-1.5zM21.5,936.5h1.5v1.5h-1.5zM23,936.5h1.5v1.5h-1.5zM24.5,936.5h1.5v1.5h-1.5zM27.5,936.5h1.5v1.5h-1.5zM29,936.5h1.5v1.5h-1.5zM30.5,936.5h1.5v1.5h-1.5zM32,936.5h1.5v1.5h-1.5zM20,938h1.5v1.5h-1.5zM21.5,938h1.5v1.5h-1.5zM23,938h1.5v1.5h-1.5zM24.5,938h1.5v1.5h-1.5zM26,938h1.5v1.5h-1.5zM27.5,938h1.5v1.5h-1.5zM29,938h1.5v1.5h-1.5zM30.5,938h1.5v1.5h-1.5zM32,938h1.5v1.5h-1.5zM20,939.5h1.5v1.5h-1.5zM21.5,939.5h1.5v1.5h-1.5zM23,939.5h1.5v1.5h-1.5zM24.5,939.5h1.5v1.5h-1.5zM26,939.5h1.5v1.5h-1.5zM27.5,939.5h1.5v1.5h-1.5zM29,939.5h1.5v1.5h-1.5zM30.5,939.5h1.5v1.5h-1.5zM32,939.5h1.5v1.5h-1.5zM21.5,941h1.5v1.5h-1.5zM23,941h1.5v1.5h-1.5zM24.5,941h1.5v1.5h-1.5zM26,941h1.5v1.5h-1.5zM27.5,941h1.5v1.5h-1.5zM29,941h1.5v1.5h-1.5zM30.5,941h1.5v1.5h-1.5zM23,942.5h1.5v1.5h-1.5zM24.5,942.5h1.5v1.5h-1.5zM26,942.5h1.5v1.5h-1.5zM27.5,942.5h1.5v1.5h-1.5zM29,942.5h1.5v1.5h-1.5zM24.5,944h1.5v1.5h-1.5zM26,944h1.5v1.5h-1.5zM27.5,944h1.5v1.5h-1.5zM26,945.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="40" y="946" font-size="12" font-weight="700" fill="#4d23cf">start</text>
+<rect x="110" y="927" width="150" height="27" fill="#f7e1fb"/>
+<path d="M110,954V927H260" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M260,927V954H110" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="122" y="946" font-size="12" fill="#6f6290">stock.exe</text>
+<rect x="268" y="927" width="170" height="27" fill="#ffffff"/>
+<path d="M268,954V927H438" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M438,927V954H268" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<text x="280" y="946" font-size="12" font-weight="700" fill="#4d23cf">exoskeleton.exe</text>
+<rect x="1072" y="927" width="120" height="27" fill="#f7e1fb"/>
+<path d="M1072,954V927H1192" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M1192,927V954H1072" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<text x="1132" y="946" font-size="12" text-anchor="middle" fill="#4d23cf">60Hz  v5.3</text>
 </svg>
