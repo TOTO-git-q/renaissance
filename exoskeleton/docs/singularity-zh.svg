@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Segoe UI, sans-serif">
+<rect width="1200" height="820" rx="20" fill="#0b1020"/>
+<text x="44" y="58" font-size="24" font-weight="700" fill="#e6edf3">Unity 2018 游戏到竖屏的两条路</text>
+<text x="44" y="86" font-size="14" fill="#97a3b6">同一个游戏、同一块显卡、同一台 4K 60 Hz 显示器。下面每个数字都是 PresentMon 2.6 实测。</text>
+<rect x="24" y="112" width="1152" height="262" rx="16" fill="#10172a"/>
+<text x="48" y="144" font-size="13" font-weight="700" letter-spacing="2" fill="#f2706a">原版</text>
+<text x="94" y="144" font-size="13" fill="#97a3b6">每一帧都要绕道桌面合成器</text>
+<rect x="48" y="168" width="200" height="116" rx="12" fill="#141c31" stroke="#2c3650" stroke-width="1.5"/>
+<text x="64" y="200" font-size="16" font-weight="600" fill="#e6edf3">Unity 2018 游戏</text>
+<text x="64" y="224" font-size="12.5" fill="#97a3b6">D3D11</text>
+<text x="64" y="243" font-size="12.5" fill="#97a3b6">画 2160×3840</text>
+<line x1="248" y1="226" x2="285" y2="226" stroke="#6f7c93" stroke-width="2"/>
+<path d="M292,226 l-9,-5 v10 z" fill="#6f7c93"/>
+<rect x="292" y="168" width="236" height="116" rx="12" fill="#141c31" stroke="#2c3650" stroke-width="1.5"/>
+<text x="308" y="200" font-size="16" font-weight="600" fill="#e6edf3">BitBlt 交换链</text>
+<text x="308" y="224" font-size="12.5" font-family="Cascadia Mono, Consolas, Menlo, monospace" fill="#97a3b6">SWAP_EFFECT_DISCARD</text>
+<text x="308" y="243" font-size="12.5" fill="#97a3b6">Unity 2018 默认就是它</text>
+<line x1="528" y1="226" x2="565" y2="226" stroke="#6f7c93" stroke-width="2"/>
+<path d="M572,226 l-9,-5 v10 z" fill="#6f7c93"/>
+<rect x="572" y="168" width="330" height="116" rx="12" fill="#2b1418" stroke="#f2706a" stroke-width="1.5"/>
+<text x="588" y="200" font-size="16" font-weight="600" fill="#e6edf3">DWM 桌面合成器</text>
+<text x="588" y="224" font-size="12.5" fill="#97a3b6">每帧经 GDI 拷贝一遍，</text>
+<text x="588" y="243" font-size="12.5" fill="#97a3b6">旋转 270°，再等桌面节拍</text>
+<line x1="902" y1="226" x2="1003" y2="226" stroke="#6f7c93" stroke-width="2"/>
+<path d="M1010,226 l-9,-5 v10 z" fill="#6f7c93"/>
+<rect x="1040" y="150" width="84" height="140" rx="8" fill="#0d1322" stroke="#e6edf3" stroke-width="2"/>
+<rect x="1046" y="156" width="72" height="128" rx="4" fill="#f2706a" fill-opacity="0.16"/>
+<rect x="1074" y="290" width="16" height="12" fill="#e6edf3"/>
+<rect x="1058" y="302" width="48" height="4" rx="2" fill="#e6edf3"/>
+<line x1="1054" y1="172" x2="1110" y2="172" stroke="#f2706a" stroke-opacity="0.5" stroke-width="1.5"/>
+<line x1="1054" y1="190" x2="1110" y2="190" stroke="#f2706a" stroke-opacity="0.5" stroke-width="1.5"/>
+<line x1="1054" y1="208" x2="1110" y2="208" stroke="#f2706a" stroke-opacity="0.5" stroke-width="1.5"/>
+<line x1="1054" y1="226" x2="1110" y2="226" stroke="#f2706a" stroke-opacity="0.5" stroke-width="1.5"/>
+<line x1="1054" y1="244" x2="1110" y2="244" stroke="#f2706a" stroke-opacity="0.5" stroke-width="1.5"/>
+<line x1="1054" y1="262" x2="1110" y2="262" stroke="#f2706a" stroke-opacity="0.5" stroke-width="1.5"/>
+<text x="1082" y="330" font-size="12.5" font-weight="600" text-anchor="middle" fill="#e6edf3">Windows：竖屏</text>
+<text x="1082" y="348" font-size="11.5" text-anchor="middle" fill="#97a3b6">旋转由 DWM 做</text>
+<rect x="48" y="312" width="580" height="34" rx="17" fill="#2b1418" stroke="#f2706a" stroke-width="1.2"/>
+<circle cx="66" cy="329" r="4.5" fill="#f2706a"/>
+<text x="80" y="334" font-size="13.5" font-weight="600" fill="#f2706a">Composed: Copy with GPU GDI  ·  中位延迟 42.2 ms  ·  比你的手慢 2.5 帧</text>
+<rect x="24" y="394" width="1152" height="402" rx="16" fill="#10172a"/>
+<text x="48" y="426" font-size="13" font-weight="700" letter-spacing="2" fill="#5ea8ff">EXOSKELETON</text>
+<text x="191" y="426" font-size="13" fill="#97a3b6">显示器直接扫描出游戏那一帧</text>
+<rect x="48" y="450" width="170" height="116" rx="12" fill="#141c31" stroke="#2c3650" stroke-width="1.5"/>
+<text x="64" y="482" font-size="16" font-weight="600" fill="#e6edf3">Unity 2018 游戏</text>
+<text x="64" y="506" font-size="12.5" fill="#97a3b6">不改一个字节</text>
+<text x="64" y="525" font-size="12.5" fill="#97a3b6">照样画 2160×3840</text>
+<line x1="218" y1="508" x2="241" y2="508" stroke="#6f7c93" stroke-width="2"/>
+<path d="M248,508 l-9,-5 v10 z" fill="#6f7c93"/>
+<rect x="248" y="450" width="250" height="116" rx="12" fill="#0f2442" stroke="#5ea8ff" stroke-width="1.5"/>
+<text x="264" y="482" font-size="16" font-weight="600" fill="#e6edf3">dxgi.dll</text>
+<text x="264" y="506" font-size="12.5" fill="#97a3b6">放在游戏 exe 旁边，</text>
+<text x="264" y="525" font-size="12.5" fill="#97a3b6">接管 CreateSwapChain</text>
+<line x1="498" y1="508" x2="521" y2="508" stroke="#6f7c93" stroke-width="2"/>
+<path d="M528,508 l-9,-5 v10 z" fill="#6f7c93"/>
+<rect x="528" y="450" width="160" height="116" rx="12" fill="#141c31" stroke="#2c3650" stroke-width="1.5"/>
+<text x="544" y="482" font-size="16" font-weight="600" fill="#e6edf3">旋转</text>
+<text x="544" y="506" font-size="12.5" fill="#97a3b6">一次 HLSL 绘制</text>
+<text x="544" y="525" font-size="12.5" fill="#97a3b6">转 90° 或 270°</text>
+<line x1="688" y1="508" x2="711" y2="508" stroke="#6f7c93" stroke-width="2"/>
+<path d="M718,508 l-9,-5 v10 z" fill="#6f7c93"/>
+<rect x="718" y="450" width="230" height="116" rx="12" fill="#141c31" stroke="#2c3650" stroke-width="1.5"/>
+<text x="734" y="482" font-size="16" font-weight="600" fill="#e6edf3">传送门交换链</text>
+<text x="734" y="506" font-size="12.5" font-family="Cascadia Mono, Consolas, Menlo, monospace" fill="#97a3b6">3840×2160 FLIP_DISCARD</text>
+<text x="734" y="525" font-size="12.5" fill="#97a3b6">SCALING_NONE，置顶</text>
+<line x1="948" y1="508" x2="1029" y2="508" stroke="#6f7c93" stroke-width="2"/>
+<path d="M1036,508 l-9,-5 v10 z" fill="#6f7c93"/>
+<text x="992.0" y="530" font-size="11" text-anchor="middle" fill="#97a3b6">对准</text>
+<text x="992.0" y="545" font-size="11" text-anchor="middle" fill="#97a3b6">vblank</text>
+<rect x="1040" y="432" width="84" height="140" rx="8" fill="#0d1322" stroke="#e6edf3" stroke-width="2"/>
+<rect x="1046" y="438" width="72" height="128" rx="4" fill="#5ea8ff" fill-opacity="0.16"/>
+<rect x="1074" y="572" width="16" height="12" fill="#e6edf3"/>
+<rect x="1058" y="584" width="48" height="4" rx="2" fill="#e6edf3"/>
+<line x1="1054" y1="454" x2="1110" y2="454" stroke="#5ea8ff" stroke-opacity="0.5" stroke-width="1.5"/>
+<line x1="1054" y1="472" x2="1110" y2="472" stroke="#5ea8ff" stroke-opacity="0.5" stroke-width="1.5"/>
+<line x1="1054" y1="490" x2="1110" y2="490" stroke="#5ea8ff" stroke-opacity="0.5" stroke-width="1.5"/>
+<line x1="1054" y1="508" x2="1110" y2="508" stroke="#5ea8ff" stroke-opacity="0.5" stroke-width="1.5"/>
+<line x1="1054" y1="526" x2="1110" y2="526" stroke="#5ea8ff" stroke-opacity="0.5" stroke-width="1.5"/>
+<line x1="1054" y1="544" x2="1110" y2="544" stroke="#5ea8ff" stroke-opacity="0.5" stroke-width="1.5"/>
+<text x="1082" y="612" font-size="12.5" font-weight="600" text-anchor="middle" fill="#e6edf3">Windows：原生横屏</text>
+<text x="1082" y="630" font-size="11.5" text-anchor="middle" fill="#97a3b6">旋转由我们的着色器做</text>
+<text x="48" y="614" font-size="13.5" fill="#e6edf3">① 开局 90 帧后，先挂好看门狗</text>
+<text x="48" y="640" font-size="13.5" fill="#e6edf3">② 把显示器切回原生横向扫描</text>
+<text x="48" y="666" font-size="13.5" fill="#e6edf3">③ 盖上无边框传送门窗口，每帧转好放进去</text>
+<text x="48" y="692" font-size="13.5" fill="#e6edf3">④ 对准显示器自己的 vblank 提交</text>
+<rect x="660" y="600" width="300" height="92" rx="12" fill="#141c31" stroke="#5d6880" stroke-dasharray="5 4" stroke-width="1.5"/>
+<text x="676" y="628" font-size="14" font-weight="600" font-family="Cascadia Mono, Consolas, Menlo, monospace" fill="#e6edf3">singularity_watchdog.exe</text>
+<text x="676" y="650" font-size="12" fill="#97a3b6">切换前就挂好；游戏退出或被强杀，</text>
+<text x="676" y="669" font-size="12" fill="#97a3b6">它负责把显示器转回竖屏</text>
+<path d="M930,600 V580 H1030" fill="none" stroke="#5d6880" stroke-dasharray="5 4" stroke-width="1.5"/>
+<path d="M1039,580 l-9,-5 v10 z" fill="#5d6880"/>
+<rect x="48" y="720" width="580" height="34" rx="17" fill="#0f2442" stroke="#5ea8ff" stroke-width="1.2"/>
+<circle cx="66" cy="737" r="4.5" fill="#5ea8ff"/>
+<text x="80" y="742" font-size="13.5" font-weight="600" fill="#5ea8ff">Hardware: Independent Flip  ·  中位延迟 0.50 ms  ·  1,793 帧丢 0 帧</text>
+<text x="50" y="776" font-size="11.5" fill="#97a3b6">实测版本为 v4.1，撕裂提交模式（singularity_tearing=1）；v5.3 默认改为垂直同步提交，详见 README。</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="282" viewBox="0 0 960 282" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif">
+<text x="300" y="22" font-size="15" font-weight="600" fill="#efefef">Present → on screen, median (bar) and 99th percentile (whisker)</text>
+<text x="300" y="40" font-size="12" fill="#9c9c9c">PresentMon 2.6 · 4K 60 Hz portrait monitor · RTX 5060 Laptop GPU · at 60 Hz, 1 frame = 16.7 ms</text>
+<line x1="300.0" y1="54" x2="300.0" y2="256" stroke="#30363d" stroke-width="1"/>
+<text x="300.0" y="272" font-size="11" text-anchor="middle" fill="#9c9c9c">0</text>
+<line x1="441.7" y1="54" x2="441.7" y2="256" stroke="#30363d" stroke-width="1"/>
+<text x="441.7" y="272" font-size="11" text-anchor="middle" fill="#9c9c9c">1 frame</text>
+<line x1="583.3" y1="54" x2="583.3" y2="256" stroke="#30363d" stroke-width="1"/>
+<text x="583.3" y="272" font-size="11" text-anchor="middle" fill="#9c9c9c">2 frames</text>
+<line x1="725.0" y1="54" x2="725.0" y2="256" stroke="#30363d" stroke-width="1"/>
+<text x="725.0" y="272" font-size="11" text-anchor="middle" fill="#9c9c9c">3 frames</text>
+<text x="286" y="81" font-size="13" font-weight="400" text-anchor="end" fill="#efefef">Stock (BitBlt + DWM copy)</text>
+<text x="286" y="98" font-size="11" text-anchor="end" fill="#9c9c9c">Composed: Copy with GPU GDI</text>
+<line x1="658.4" y1="79" x2="740.4" y2="79" stroke="#6e6e6e" stroke-width="2"/>
+<line x1="740.4" y1="72" x2="740.4" y2="86" stroke="#6e6e6e" stroke-width="2"/>
+<path d="M300.0,68 h354.4 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-354.4 z" fill="#6e6e6e"/>
+<text x="750.4" y="84" font-size="13" font-weight="400" fill="#efefef">42.16 ms<tspan fill="#9c9c9c" font-weight="400" font-size="11">  p99 51.8</tspan></text>
+<text x="286" y="145" font-size="13" font-weight="400" text-anchor="end" fill="#efefef">Flip-model upgrade only</text>
+<text x="286" y="162" font-size="11" text-anchor="end" fill="#9c9c9c">Composed: Flip</text>
+<line x1="497.3" y1="143" x2="558.6" y2="143" stroke="#6e6e6e" stroke-width="2"/>
+<line x1="558.6" y1="136" x2="558.6" y2="150" stroke="#6e6e6e" stroke-width="2"/>
+<path d="M300.0,132 h193.3 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-193.3 z" fill="#6e6e6e"/>
+<text x="568.6" y="148" font-size="13" font-weight="400" fill="#efefef">23.21 ms<tspan fill="#9c9c9c" font-weight="400" font-size="11">  p99 30.4</tspan></text>
+<text x="286" y="209" font-size="13" font-weight="600" text-anchor="end" fill="#efefef">EXOSKELETON Singularity</text>
+<text x="286" y="226" font-size="11" text-anchor="end" fill="#9c9c9c">Hardware: Independent Flip</text>
+<line x1="304.3" y1="207" x2="334.5" y2="207" stroke="#338ced" stroke-width="2"/>
+<line x1="334.5" y1="200" x2="334.5" y2="214" stroke="#338ced" stroke-width="2"/>
+<path d="M300.0,196 h0.3 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-0.3 z" fill="#338ced"/>
+<text x="344.5" y="212" font-size="13" font-weight="600" fill="#efefef">0.50 ms<tspan fill="#9c9c9c" font-weight="400" font-size="11">  p99 4.1</tspan></text>
+</svg>

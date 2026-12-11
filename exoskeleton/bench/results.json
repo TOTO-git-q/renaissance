@@ -1,0 +1,90 @@
+{
+  "stock": {
+    "label": "Stock: Unity BitBlt swap chain, DWM composes",
+    "sessions": 13,
+    "frames": 1015637,
+    "minutes": 287.32,
+    "mode": "Composed: Copy with GPU GDI",
+    "mode_share": 1.0,
+    "dropped": 2185,
+    "holds": 2602,
+    "p50": 42.160000000000004,
+    "p95": 50.52,
+    "p99": 51.81,
+    "max": 653.66
+  },
+  "game": [
+    {
+      "label": "Flip-model upgrade only, DWM still composes",
+      "file": "game_flipmodel_only.csv",
+      "frames": 1729,
+      "minutes": 0.4990095316666666,
+      "mode": "Composed: Flip",
+      "mode_share": 1.0,
+      "dropped": 21,
+      "holds": 21,
+      "p50": 23.2106,
+      "p95": 30.3326,
+      "p99": 30.4282,
+      "max": 46.5777
+    },
+    {
+      "label": "EXOSKELETON Singularity portal (v4.1, tearing present)",
+      "file": "game_singularity_v4.1_tearing.csv",
+      "frames": 1793,
+      "minutes": 0.49937334666666666,
+      "mode": "Hardware: Independent Flip",
+      "mode_share": 1.0,
+      "dropped": 0,
+      "holds": 1,
+      "p50": 0.5016,
+      "p95": 2.7141,
+      "p99": 4.0542,
+      "max": 4.5947
+    }
+  ],
+  "probe": [
+    {
+      "label": "Portrait (rotated 270\u00b0), exclusive fullscreen, vsync",
+      "file": "probe_portrait_exclusive_fullscreen.csv",
+      "frames": 350,
+      "minutes": 0.09787076166666668,
+      "mode": "Composed: Flip",
+      "mode_share": 1.0,
+      "dropped": 5,
+      "holds": 6,
+      "p50": 48.0856,
+      "p95": 49.6305,
+      "p99": 66.1952,
+      "max": 66.3451
+    },
+    {
+      "label": "Native landscape, borderless flip, tearing present",
+      "file": "probe_landscape_borderless_flip_tearing.csv",
+      "frames": 353,
+      "minutes": 0.09954103333333333,
+      "mode": "Hardware: Independent Flip",
+      "mode_share": 0.9745042492917847,
+      "dropped": 3,
+      "holds": 7,
+      "p50": 0.5409,
+      "p95": 3.72,
+      "p99": 33.3703,
+      "max": 50.0613
+    },
+    {
+      "label": "Native landscape, exclusive fullscreen, vsync",
+      "file": "probe_landscape_exclusive_fullscreen.csv",
+      "frames": 358,
+      "minutes": 0.09926675333333333,
+      "mode": "Hardware: Independent Flip",
+      "mode_share": 1.0,
+      "dropped": 0,
+      "holds": 0,
+      "p50": 32.9055,
+      "p95": 33.0795,
+      "p99": 33.1233,
+      "max": 33.1689
+    }
+  ]
+}

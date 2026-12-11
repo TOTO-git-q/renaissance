@@ -1,0 +1,24 @@
+LIBRARY dxgi
+EXPORTS
+    ApplyCompatResolutionQuirking    = _fwd_ApplyCompatResolutionQuirking    @1
+    CompatString                     = _fwd_CompatString                     @2
+    CompatValue                      = _fwd_CompatValue                      @3
+    DXGIDumpJournal                  = _fwd_DXGIDumpJournal                  @4
+    PIXBeginCapture                  = _fwd_PIXBeginCapture                  @5
+    PIXEndCapture                    = _fwd_PIXEndCapture                    @6
+    PIXGetCaptureState               = _fwd_PIXGetCaptureState               @7
+    SetAppCompatStringPointer        = _fwd_SetAppCompatStringPointer        @8
+    UpdateHMDEmulationStatus         = _fwd_UpdateHMDEmulationStatus         @9
+    CreateDXGIFactory                = _hook_CreateDXGIFactory               @10
+    CreateDXGIFactory1               = _hook_CreateDXGIFactory1              @11
+    CreateDXGIFactory2               = _hook_CreateDXGIFactory2              @12
+    DXGID3D10CreateDevice            = _fwd_DXGID3D10CreateDevice            @13
+    DXGID3D10CreateLayeredDevice     = _fwd_DXGID3D10CreateLayeredDevice     @14
+    DXGID3D10GetLayeredDeviceSize    = _fwd_DXGID3D10GetLayeredDeviceSize    @15
+    DXGID3D10RegisterLayers          = _fwd_DXGID3D10RegisterLayers          @16
+    DXGIDeclareAdapterRemovalSupport = _fwd_DXGIDeclareAdapterRemovalSupport @17
+    DXGIDisableVBlankVirtualization  = _fwd_DXGIDisableVBlankVirtualization  @18
+    DXGIGetDebugInterface1           = _fwd_DXGIGetDebugInterface1           @19
+    DXGIReportAdapterConfiguration   = _fwd_DXGIReportAdapterConfiguration   @20
+    ExoskeletonQueryState            = ExoskeletonQueryState                 @21
+    ExoskeletonSetBootHold           = ExoskeletonSetBootHold                @22
