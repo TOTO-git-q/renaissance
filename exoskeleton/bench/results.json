@@ -1,6 +1,8 @@
 {
   "stock": {
     "label": "Stock: Unity BitBlt swap chain, DWM composes",
+    "label_zh": "原版：Unity BitBlt 交换链，DWM 合成",
+    "short": "Stock (BitBlt + DWM copy)",
     "sessions": 13,
     "frames": 1015637,
     "minutes": 287.32,
@@ -15,7 +17,9 @@
   },
   "game": [
     {
-      "label": "Flip-model upgrade only, DWM still composes",
+      "label": "Flip-model upgrade (v1.0), DWM still composes",
+      "label_zh": "只升级翻转模型（v1.0），DWM 仍在合成",
+      "short": "Flip-model upgrade",
       "file": "game_flipmodel_only.csv",
       "frames": 1729,
       "minutes": 0.4990095316666666,
@@ -29,7 +33,57 @@
       "max": 46.5777
     },
     {
+      "label": "Flip model + SetRotation(270) pre-rotation (v2.0), run 1",
+      "label_zh": "翻转模型 + SetRotation(270) 预旋转（v2.0），第 1 次",
+      "short": "+ pre-rotation 270°, run 1",
+      "file": "game_prerotate270_run1.csv",
+      "frames": 1791,
+      "minutes": 0.4984771333333333,
+      "mode": "Composed: Flip",
+      "mode_share": 1.0,
+      "dropped": 262,
+      "holds": 202,
+      "p50": 58.96270000000001,
+      "p95": 66.8897,
+      "p99": 72.6182,
+      "max": 76.0297
+    },
+    {
+      "label": "Flip model + SetRotation(270) pre-rotation (v2.0.1), run 2",
+      "label_zh": "翻转模型 + SetRotation(270) 预旋转（v2.0.1），第 2 次",
+      "short": "+ pre-rotation 270°, run 2",
+      "file": "game_prerotate270_run2.csv",
+      "frames": 1646,
+      "minutes": 0.498508335,
+      "mode": "Composed: Flip",
+      "mode_share": 1.0,
+      "dropped": 174,
+      "holds": 186,
+      "p50": 28.5373,
+      "p95": 36.5576,
+      "p99": 37.9937,
+      "max": 46.7335
+    },
+    {
+      "label": "Pre-rotation + D3DKMT vblank lock + tearing present (v3.0)",
+      "label_zh": "预旋转 + D3DKMT 锁 vblank + 撕裂提交（v3.0）",
+      "short": "+ vblank lock + tearing (v3.0)",
+      "file": "game_prerotate_vblank_tearing_v3.0.csv",
+      "frames": 1644,
+      "minutes": 0.499095225,
+      "mode": "Composed: Flip",
+      "mode_share": 1.0,
+      "dropped": 75,
+      "holds": 90,
+      "p50": 33.2995,
+      "p95": 33.3801,
+      "p99": 33.4083,
+      "max": 49.9305
+    },
+    {
       "label": "EXOSKELETON Singularity portal (v4.1, tearing present)",
+      "label_zh": "EXOSKELETON 传送门（v4.1，撕裂提交）",
+      "short": "EXOSKELETON portal (v4.1)",
       "file": "game_singularity_v4.1_tearing.csv",
       "frames": 1793,
       "minutes": 0.49937334666666666,
@@ -45,7 +99,9 @@
   ],
   "probe": [
     {
-      "label": "Portrait (rotated 270\u00b0), exclusive fullscreen, vsync",
+      "label": "Portrait (rotated 270°), exclusive fullscreen, vsync",
+      "label_zh": "竖屏（旋转 270°），独占全屏，垂直同步",
+      "short": "Portrait, exclusive fullscreen",
       "file": "probe_portrait_exclusive_fullscreen.csv",
       "frames": 350,
       "minutes": 0.09787076166666668,
@@ -59,7 +115,25 @@
       "max": 66.3451
     },
     {
-      "label": "Native landscape, borderless flip, tearing present",
+      "label": "Native landscape, borderless flip + tearing, window 1280×720 (no DPI awareness)",
+      "label_zh": "原生横屏，无边框翻转 + 撕裂，窗口只有 1280×720（没声明 DPI 感知）",
+      "short": "Landscape, window not covering",
+      "file": "probe_landscape_window_not_covering.csv",
+      "frames": 475,
+      "minutes": 0.13207211166666666,
+      "mode": "Composed: Flip",
+      "mode_share": 1.0,
+      "dropped": 23,
+      "holds": 23,
+      "p50": 33.3138,
+      "p95": 33.3853,
+      "p99": 33.4159,
+      "max": 35.1446
+    },
+    {
+      "label": "Native landscape, borderless flip + tearing, full screen",
+      "label_zh": "原生横屏，无边框翻转 + 撕裂，盖满全屏",
+      "short": "Landscape, borderless flip + tearing",
       "file": "probe_landscape_borderless_flip_tearing.csv",
       "frames": 353,
       "minutes": 0.09954103333333333,
@@ -74,6 +148,8 @@
     },
     {
       "label": "Native landscape, exclusive fullscreen, vsync",
+      "label_zh": "原生横屏，独占全屏，垂直同步",
+      "short": "Landscape, exclusive fullscreen",
       "file": "probe_landscape_exclusive_fullscreen.csv",
       "frames": 358,
       "minutes": 0.09926675333333333,

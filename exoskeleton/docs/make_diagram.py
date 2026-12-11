@@ -10,7 +10,8 @@ from ngo_kit import (Doc, HERE, INK, TEXT, MUTED, PAPER, ORCHID, PINK, ICE, MARK
                      arrow_r, desktop, qr_window)
 
 R = json.load(open(os.path.join(HERE, "..", "bench", "results.json"), encoding="utf-8"))
-STOCK, EXO = R["stock"], R["game"][1]
+STOCK = R["stock"]
+EXO = next(g for g in R["game"] if g["file"] == "game_singularity_v4.1_tearing.csv")
 SPEC = "Unity 2018.4 · D3D11 · 2160×3840 · RTX 5060 Laptop · 4K 60 Hz · PresentMon 2.6"
 
 

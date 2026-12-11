@@ -1,30 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="282" viewBox="0 0 960 282" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="704" viewBox="0 0 960 704" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif">
 <text x="300" y="22" font-size="15" font-weight="600" fill="#191919">Present → on screen, median (bar) and 99th percentile (whisker)</text>
-<text x="300" y="40" font-size="12" fill="#666666">PresentMon 2.6 · 4K 60 Hz portrait monitor · RTX 5060 Laptop GPU · at 60 Hz, 1 frame = 16.7 ms</text>
-<line x1="300.0" y1="54" x2="300.0" y2="256" stroke="#e3e3e3" stroke-width="1"/>
-<text x="300.0" y="272" font-size="11" text-anchor="middle" fill="#666666">0</text>
-<line x1="441.7" y1="54" x2="441.7" y2="256" stroke="#e3e3e3" stroke-width="1"/>
-<text x="441.7" y="272" font-size="11" text-anchor="middle" fill="#666666">1 frame</text>
-<line x1="583.3" y1="54" x2="583.3" y2="256" stroke="#e3e3e3" stroke-width="1"/>
-<text x="583.3" y="272" font-size="11" text-anchor="middle" fill="#666666">2 frames</text>
-<line x1="725.0" y1="54" x2="725.0" y2="256" stroke="#e3e3e3" stroke-width="1"/>
-<text x="725.0" y="272" font-size="11" text-anchor="middle" fill="#666666">3 frames</text>
-<text x="286" y="81" font-size="13" font-weight="400" text-anchor="end" fill="#191919">Stock (BitBlt + DWM copy)</text>
-<text x="286" y="98" font-size="11" text-anchor="end" fill="#666666">Composed: Copy with GPU GDI</text>
-<line x1="658.4" y1="79" x2="740.4" y2="79" stroke="#8a8a8a" stroke-width="2"/>
-<line x1="740.4" y1="72" x2="740.4" y2="86" stroke="#8a8a8a" stroke-width="2"/>
-<path d="M300.0,68 h354.4 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-354.4 z" fill="#8a8a8a"/>
-<text x="750.4" y="84" font-size="13" font-weight="400" fill="#191919">42.16 ms<tspan fill="#666666" font-weight="400" font-size="11">  p99 51.8</tspan></text>
-<text x="286" y="145" font-size="13" font-weight="400" text-anchor="end" fill="#191919">Flip-model upgrade only</text>
-<text x="286" y="162" font-size="11" text-anchor="end" fill="#666666">Composed: Flip</text>
-<line x1="497.3" y1="143" x2="558.6" y2="143" stroke="#8a8a8a" stroke-width="2"/>
-<line x1="558.6" y1="136" x2="558.6" y2="150" stroke="#8a8a8a" stroke-width="2"/>
-<path d="M300.0,132 h193.3 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-193.3 z" fill="#8a8a8a"/>
-<text x="568.6" y="148" font-size="13" font-weight="400" fill="#191919">23.21 ms<tspan fill="#666666" font-weight="400" font-size="11">  p99 30.4</tspan></text>
-<text x="286" y="209" font-size="13" font-weight="600" text-anchor="end" fill="#191919">EXOSKELETON Singularity</text>
-<text x="286" y="226" font-size="11" text-anchor="end" fill="#666666">Hardware: Independent Flip</text>
-<line x1="304.3" y1="207" x2="334.5" y2="207" stroke="#257de0" stroke-width="2"/>
-<line x1="334.5" y1="200" x2="334.5" y2="214" stroke="#257de0" stroke-width="2"/>
-<path d="M300.0,196 h0.3 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-0.3 z" fill="#257de0"/>
-<text x="344.5" y="212" font-size="13" font-weight="600" fill="#191919">0.50 ms<tspan fill="#666666" font-weight="400" font-size="11">  p99 4.1</tspan></text>
+<text x="300" y="40" font-size="12" fill="#666666">PresentMon 2.6 · Lenovo YOGA Pro 16 IAH10 · RTX 5060 Laptop GPU · 4K 60 Hz portrait · 1 frame = 16.7 ms</text>
+<line x1="300.0" y1="54" x2="300.0" y2="680" stroke="#e3e3e3" stroke-width="1"/>
+<text x="300.0" y="696" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="406.2" y1="54" x2="406.2" y2="680" stroke="#e3e3e3" stroke-width="1"/>
+<text x="406.2" y="696" font-size="11" text-anchor="middle" fill="#666666">1 frame</text>
+<line x1="512.5" y1="54" x2="512.5" y2="680" stroke="#e3e3e3" stroke-width="1"/>
+<text x="512.5" y="696" font-size="11" text-anchor="middle" fill="#666666">2 frames</text>
+<line x1="618.8" y1="54" x2="618.8" y2="680" stroke="#e3e3e3" stroke-width="1"/>
+<text x="618.8" y="696" font-size="11" text-anchor="middle" fill="#666666">3 frames</text>
+<line x1="725.0" y1="54" x2="725.0" y2="680" stroke="#e3e3e3" stroke-width="1"/>
+<text x="725.0" y="696" font-size="11" text-anchor="middle" fill="#666666">4 frames</text>
+<text x="16" y="74" font-size="12" font-weight="600" fill="#666666">Sinmai.exe · real play</text>
+<line x1="16" y1="80" x2="944" y2="80" stroke="#e3e3e3" stroke-width="1"/>
+<text x="286" y="107" font-size="13" font-weight="400" text-anchor="end" fill="#191919">Stock (BitBlt + DWM copy)</text>
+<text x="286" y="124" font-size="11" text-anchor="end" fill="#666666">Composed: Copy with GPU GDI</text>
+<line x1="568.8" y1="105" x2="630.3" y2="105" stroke="#8a8a8a" stroke-width="2"/>
+<line x1="630.3" y1="98" x2="630.3" y2="112" stroke="#8a8a8a" stroke-width="2"/>
+<path d="M300.0,94 h264.8 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-264.8 z" fill="#8a8a8a"/>
+<text x="640.3" y="110" font-size="13" font-weight="400" fill="#191919">42.16 ms<tspan fill="#666666" font-weight="400" font-size="11">  p99 51.8</tspan></text>
+<text x="286" y="163" font-size="13" font-weight="400" text-anchor="end" fill="#191919">Flip-model upgrade</text>
+<text x="286" y="180" font-size="11" text-anchor="end" fill="#666666">Composed: Flip</text>
+<line x1="448.0" y1="161" x2="494.0" y2="161" stroke="#8a8a8a" stroke-width="2"/>
+<line x1="494.0" y1="154" x2="494.0" y2="168" stroke="#8a8a8a" stroke-width="2"/>
+<path d="M300.0,150 h144.0 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-144.0 z" fill="#8a8a8a"/>
+<text x="504.0" y="166" font-size="13" font-weight="400" fill="#191919">23.21 ms<tspan fill="#666666" font-weight="400" font-size="11">  p99 30.4</tspan></text>
+<text x="286" y="219" font-size="13" font-weight="400" text-anchor="end" fill="#191919">+ pre-rotation 270°, run 1</text>
+<text x="286" y="236" font-size="11" text-anchor="end" fill="#666666">Composed: Flip</text>
+<line x1="675.9" y1="217" x2="762.9" y2="217" stroke="#8a8a8a" stroke-width="2"/>
+<line x1="762.9" y1="210" x2="762.9" y2="224" stroke="#8a8a8a" stroke-width="2"/>
+<path d="M300.0,206 h371.9 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-371.9 z" fill="#8a8a8a"/>
+<text x="772.9" y="222" font-size="13" font-weight="400" fill="#191919">58.96 ms<tspan fill="#666666" font-weight="400" font-size="11">  p99 72.6</tspan></text>
+<text x="286" y="275" font-size="13" font-weight="400" text-anchor="end" fill="#191919">+ pre-rotation 270°, run 2</text>
+<text x="286" y="292" font-size="11" text-anchor="end" fill="#666666">Composed: Flip</text>
+<line x1="481.9" y1="273" x2="542.2" y2="273" stroke="#8a8a8a" stroke-width="2"/>
+<line x1="542.2" y1="266" x2="542.2" y2="280" stroke="#8a8a8a" stroke-width="2"/>
+<path d="M300.0,262 h177.9 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-177.9 z" fill="#8a8a8a"/>
+<text x="552.2" y="278" font-size="13" font-weight="400" fill="#191919">28.54 ms<tspan fill="#666666" font-weight="400" font-size="11">  p99 38.0</tspan></text>
+<text x="286" y="331" font-size="13" font-weight="400" text-anchor="end" fill="#191919">+ vblank lock + tearing (v3.0)</text>
+<text x="286" y="348" font-size="11" text-anchor="end" fill="#666666">Composed: Flip</text>
+<line x1="512.3" y1="329" x2="513.0" y2="329" stroke="#8a8a8a" stroke-width="2"/>
+<line x1="513.0" y1="322" x2="513.0" y2="336" stroke="#8a8a8a" stroke-width="2"/>
+<path d="M300.0,318 h208.3 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-208.3 z" fill="#8a8a8a"/>
+<text x="523.0" y="334" font-size="13" font-weight="400" fill="#191919">33.30 ms<tspan fill="#666666" font-weight="400" font-size="11">  p99 33.4</tspan></text>
+<text x="286" y="387" font-size="13" font-weight="600" text-anchor="end" fill="#191919">EXOSKELETON portal (v4.1)</text>
+<text x="286" y="404" font-size="11" text-anchor="end" fill="#666666">Hardware: Independent Flip</text>
+<line x1="304.0" y1="385" x2="325.8" y2="385" stroke="#257de0" stroke-width="2"/>
+<line x1="325.8" y1="378" x2="325.8" y2="392" stroke="#257de0" stroke-width="2"/>
+<path d="M300.0,374 h0.0 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-0.0 z" fill="#257de0"/>
+<text x="335.8" y="390" font-size="13" font-weight="600" fill="#191919">0.50 ms<tspan fill="#666666" font-weight="400" font-size="11">  p99 4.1</tspan></text>
+<text x="16" y="440" font-size="12" font-weight="600" fill="#666666">Minimal D3D11 probe · same monitor</text>
+<line x1="16" y1="446" x2="944" y2="446" stroke="#e3e3e3" stroke-width="1"/>
+<text x="286" y="473" font-size="13" font-weight="400" text-anchor="end" fill="#191919">Portrait, exclusive fullscreen</text>
+<text x="286" y="490" font-size="11" text-anchor="end" fill="#666666">Composed: Flip</text>
+<line x1="606.5" y1="471" x2="722.0" y2="471" stroke="#8a8a8a" stroke-width="2"/>
+<line x1="722.0" y1="464" x2="722.0" y2="478" stroke="#8a8a8a" stroke-width="2"/>
+<path d="M300.0,460 h302.5 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-302.5 z" fill="#8a8a8a"/>
+<text x="732.0" y="476" font-size="13" font-weight="400" fill="#191919">48.09 ms<tspan fill="#666666" font-weight="400" font-size="11">  p99 66.2</tspan></text>
+<text x="286" y="529" font-size="13" font-weight="400" text-anchor="end" fill="#191919">Landscape, window not covering</text>
+<text x="286" y="546" font-size="11" text-anchor="end" fill="#666666">Composed: Flip</text>
+<line x1="512.4" y1="527" x2="513.0" y2="527" stroke="#8a8a8a" stroke-width="2"/>
+<line x1="513.0" y1="520" x2="513.0" y2="534" stroke="#8a8a8a" stroke-width="2"/>
+<path d="M300.0,516 h208.4 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-208.4 z" fill="#8a8a8a"/>
+<text x="523.0" y="532" font-size="13" font-weight="400" fill="#191919">33.31 ms<tspan fill="#666666" font-weight="400" font-size="11">  p99 33.4</tspan></text>
+<text x="286" y="585" font-size="13" font-weight="400" text-anchor="end" fill="#191919">Landscape, borderless flip + tearing</text>
+<text x="286" y="602" font-size="11" text-anchor="end" fill="#666666">Hardware: Independent Flip</text>
+<line x1="304.0" y1="583" x2="512.7" y2="583" stroke="#8a8a8a" stroke-width="2"/>
+<line x1="512.7" y1="576" x2="512.7" y2="590" stroke="#8a8a8a" stroke-width="2"/>
+<path d="M300.0,572 h0.0 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-0.0 z" fill="#8a8a8a"/>
+<text x="522.7" y="588" font-size="13" font-weight="400" fill="#191919">0.54 ms<tspan fill="#666666" font-weight="400" font-size="11">  p99 33.4</tspan></text>
+<text x="286" y="641" font-size="13" font-weight="400" text-anchor="end" fill="#191919">Landscape, exclusive fullscreen</text>
+<text x="286" y="658" font-size="11" text-anchor="end" fill="#666666">Hardware: Independent Flip</text>
+<line x1="509.8" y1="639" x2="511.2" y2="639" stroke="#8a8a8a" stroke-width="2"/>
+<line x1="511.2" y1="632" x2="511.2" y2="646" stroke="#8a8a8a" stroke-width="2"/>
+<path d="M300.0,628 h205.8 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-205.8 z" fill="#8a8a8a"/>
+<text x="521.2" y="644" font-size="13" font-weight="400" fill="#191919">32.91 ms<tspan fill="#666666" font-weight="400" font-size="11">  p99 33.1</tspan></text>
 </svg>
