@@ -33,6 +33,20 @@ EXOSKELETON 在系统边界上解决这个问题，不改游戏的任何一个�
 
 整个 DLL 只有 60 KB C++，不依赖 C 运行库、.NET 或任何 Mod 加载器。
 
+## 每个函数
+
+![EXOSKELETON v5.3 的全部函数，按所在线程分组](docs/functions-zh.svg)
+
+除了系统的 20 个导出，DLL 还有两个给 Mod 用的：`ExoskeletonQueryState`（@21）填一块 64 字节的实时状态，`ExoskeletonSetBootHold`（@22）让启动动画先按住传送门，最多 5,400 帧。
+
+最后一次更新 v5.3（2026-12-09）改了这些，也就是图里贴着黄色标签的地方：
+
+- 默认节拍改成 `Present(1, 0)` 加可等待交换链，最大帧延迟 1。撕裂提交要手动开 `singularity_tearing=1`。
+- 游戏窗口一旦跑到传送门上面，传送门会在一秒内把自己拉回最上层。
+- `Present(DXGI_PRESENT_TEST)` 由传送门回答，而不是压在下面的游戏窗口。
+- 提交失败会逐级退让而不是直接报错：撕裂模式退回 `Present(1, 0)`，被遮挡就拉起传送门，连续 60 帧失败就把屏幕交还给游戏自己的交换链。
+- 日志只在出警告时写盘，打歌时一个字都不写。
+
 ## 实测
 
 <picture>
@@ -91,6 +105,31 @@ python analyze.py --baseline-raw <文件夹>    # 连原版汇总也从原始 CS
 
 卸载就是删掉这三个文件。配置文件沿用历史名字 `SinmaiFlip.ini`。
 
+### 已经装好 amdaemon + MaiChartManager + AquaMai？
+
+那一套一样都不用改。EXOSKELETON 只是 `Sinmai.exe` 旁边的一个 `dxgi.dll`，和 MelonLoader 的 `version.dll` 并排放着，amdaemon 根本不会加载它。
+
+![在已经跑着 amdaemon、MaiChartManager、AquaMai 的环境里加上 EXOSKELETON](docs/install-zh.svg)
+
+图里要改的设置汇总在这里。`Sinmai.exe` 旁边的 `AquaMai.toml`（用 MaiChartManager 的 AquaMai 设置改也是同几项）：
+
+```toml
+[GameSystem.Window]
+Windowed = false
+Width = 2160     # 你的屏幕，竖着量的分辨率
+Height = 3840
+#ExclusiveFullscreen = false   # 保持注释：独占全屏会绕过 EXOSKELETON
+
+#[Tweaks.LockFrameRate]        # 保持注释：EXOSKELETON 已经在给每一帧定节拍
+```
+
+`start.bat` 里让 `sinmai.exe -monitor N` 指向竖屏。如果 AquaMai 开了 `[GameSystem.Sound] EnableExclusive = true`，声卡就让给它：
+
+```ini
+[SinmaiFlip]
+audio_mode=off
+```
+
 ## 编译
 
 只需要 LLVM（`clang++`、`lld-link`、`llvm-dlltool`），不需要 Windows SDK，也不需要 MSVC 运行库：
@@ -104,3 +143,5 @@ Release 里的二进制已经用这份源码重新编译核对过，除了 PE �
 ## 许可
 
 [MIT](../LICENSE)。Made by TOTO-git-q，powered by antigravity。
+
+示意图借用了《主播女孩重度依赖》（NEEDY GIRL OVERDOSE）的画风，KAngel 以同人形式出场，出处见 [docs/CREDITS.md](docs/CREDITS.md)。

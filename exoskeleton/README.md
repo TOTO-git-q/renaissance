@@ -33,6 +33,20 @@ The same DLL also carries:
 
 It is 60 KB of C++ with no C runtime, no .NET and no mod loader.
 
+## Every function
+
+![Every function in EXOSKELETON v5.3, grouped by the thread it runs on](docs/functions-en.svg)
+
+Besides the 20 system exports, the DLL has two of its own for mods: `ExoskeletonQueryState` (@21) fills a 64-byte live status block, and `ExoskeletonSetBootHold` (@22) lets a boot animation hold the portal back, for at most 5,400 frames.
+
+What the last update, v5.3 (2026-12-09), changed. These are the yellow stickers above.
+
+- The default pacing is `Present(1, 0)` on a waitable swap chain with a maximum frame latency of 1. Tearing is opt-in with `singularity_tearing=1`.
+- If the game window ever ends up above the portal, the portal raises itself back on top within a second.
+- `Present(DXGI_PRESENT_TEST)` is answered by the portal, not by the game window under it.
+- Failed presents degrade instead of failing: tearing falls back to `Present(1, 0)`, an occluded portal is raised, and 60 failures in a row hand the screen back to the game's own swap chain.
+- The log reaches the disk only on warnings, so nothing is written while you play.
+
 ## Measured
 
 <picture>
@@ -91,6 +105,31 @@ python analyze.py --baseline-raw <folder>  # also rebuilds the stock summary fro
 
 To uninstall, delete the three files. The config file keeps its historical name, `SinmaiFlip.ini`.
 
+### Already running amdaemon + MaiChartManager + AquaMai?
+
+Nothing in that stack has to change. EXOSKELETON lives in its own `dxgi.dll` next to `Sinmai.exe`, beside MelonLoader's `version.dll`, and amdaemon never loads it.
+
+![Adding EXOSKELETON to a setup that already runs amdaemon, MaiChartManager and AquaMai](docs/install-en.svg)
+
+The settings from the chart in one place. In `AquaMai.toml` next to `Sinmai.exe` (MaiChartManager's AquaMai settings edit the same keys):
+
+```toml
+[GameSystem.Window]
+Windowed = false
+Width = 2160     # your panel's portrait resolution
+Height = 3840
+#ExclusiveFullscreen = false   # keep commented: exclusive fullscreen bypasses EXOSKELETON
+
+#[Tweaks.LockFrameRate]        # keep commented: EXOSKELETON already paces every frame
+```
+
+In `start.bat`, point `sinmai.exe -monitor N` at the portrait screen. If AquaMai's `[GameSystem.Sound] EnableExclusive = true`, give it the sound card:
+
+```ini
+[SinmaiFlip]
+audio_mode=off
+```
+
 ## Build
 
 The build needs LLVM only (`clang++`, `lld-link`, `llvm-dlltool`), with no Windows SDK and no MSVC runtime:
@@ -104,3 +143,5 @@ The release binaries were rebuilt from this source. They match byte for byte exc
 ## License
 
 [MIT](../LICENSE). Made by TOTO-git-q, powered by antigravity.
+
+The diagrams borrow the look of NEEDY GIRL OVERDOSE and show its KAngel as fan art; see [docs/CREDITS.md](docs/CREDITS.md).

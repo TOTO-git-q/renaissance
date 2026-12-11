@@ -1,0 +1,633 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="2841" viewBox="0 0 1280 2841" font-family="PixelM, 'Microsoft YaHei UI', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif"><style>@font-face{font-family:PixelM;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:PixelM;font-weight:700;src:url(data:font/woff2;base64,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) format('woff2')}</style>
+<rect x="0" y="0" width="1280" height="2841" fill="#f9e3ff"/>
+<rect x="915" y="10" width="40" height="10" fill="#fff6ff"/>
+<rect x="905" y="20" width="65" height="10" fill="#fff6ff"/>
+<rect x="900" y="30" width="90" height="10" fill="#fff6ff"/>
+<rect x="920" y="40" width="45" height="5" fill="#fff6ff"/>
+<rect x="1129" y="60" width="24" height="6" fill="#fff6ff"/>
+<rect x="1123" y="66" width="39" height="6" fill="#fff6ff"/>
+<rect x="1120" y="72" width="54" height="6" fill="#fff6ff"/>
+<rect x="1132" y="78" width="27" height="3" fill="#fff6ff"/>
+<rect x="52" y="2721" width="32" height="8" fill="#fff6ff"/>
+<rect x="44" y="2729" width="52" height="8" fill="#fff6ff"/>
+<rect x="40" y="2737" width="72" height="8" fill="#fff6ff"/>
+<rect x="56" y="2745" width="36" height="4" fill="#fff6ff"/>
+<rect x="709" y="2751" width="24" height="6" fill="#fff6ff"/>
+<rect x="703" y="2757" width="39" height="6" fill="#fff6ff"/>
+<rect x="700" y="2763" width="54" height="6" fill="#fff6ff"/>
+<rect x="712" y="2769" width="27" height="3" fill="#fff6ff"/>
+<rect x="1220" y="34" width="2" height="14" fill="#ffffff"/>
+<rect x="1214" y="40" width="14" height="2" fill="#ffffff"/>
+<rect x="860" y="84" width="2" height="14" fill="#ffffff"/>
+<rect x="854" y="90" width="14" height="2" fill="#ffffff"/>
+<rect x="640" y="2765" width="2" height="14" fill="#ffffff"/>
+<rect x="634" y="2771" width="14" height="2" fill="#ffffff"/>
+<text x="43" y="59" font-size="28" font-weight="700" fill="#eaa0e8">EXOSKELETON v5.3, function by function</text>
+<text x="40" y="56" font-size="28" font-weight="700" fill="#4d23cf">EXOSKELETON v5.3, function by function</text>
+<rect x="40" y="70" width="862" height="22" fill="#fffb83"/>
+<text x="48" y="86" font-size="12" fill="#2a1f5e">src/exoskeleton.cpp (2,427 lines) · audio_exo.h (705) · singularity_watchdog.cpp (119) · yellow v5.3 = changed in the last update, 2026-12-09</text>
+<rect x="34" y="112" width="590" height="500" fill="rgba(77,35,207,.5)"/>
+<rect x="30" y="108" width="590" height="500" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="35" y="113" width="580" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M45.5,122h1.5v1.5h-1.5zM47,122h1.5v1.5h-1.5zM53,122h1.5v1.5h-1.5zM54.5,122h1.5v1.5h-1.5zM44,123.5h1.5v1.5h-1.5zM45.5,123.5h1.5v1.5h-1.5zM47,123.5h1.5v1.5h-1.5zM48.5,123.5h1.5v1.5h-1.5zM51.5,123.5h1.5v1.5h-1.5zM53,123.5h1.5v1.5h-1.5zM54.5,123.5h1.5v1.5h-1.5zM56,123.5h1.5v1.5h-1.5zM44,125h1.5v1.5h-1.5zM45.5,125h1.5v1.5h-1.5zM47,125h1.5v1.5h-1.5zM48.5,125h1.5v1.5h-1.5zM50,125h1.5v1.5h-1.5zM51.5,125h1.5v1.5h-1.5zM53,125h1.5v1.5h-1.5zM54.5,125h1.5v1.5h-1.5zM56,125h1.5v1.5h-1.5zM44,126.5h1.5v1.5h-1.5zM45.5,126.5h1.5v1.5h-1.5zM47,126.5h1.5v1.5h-1.5zM48.5,126.5h1.5v1.5h-1.5zM50,126.5h1.5v1.5h-1.5zM51.5,126.5h1.5v1.5h-1.5zM53,126.5h1.5v1.5h-1.5zM54.5,126.5h1.5v1.5h-1.5zM56,126.5h1.5v1.5h-1.5zM45.5,128h1.5v1.5h-1.5zM47,128h1.5v1.5h-1.5zM48.5,128h1.5v1.5h-1.5zM50,128h1.5v1.5h-1.5zM51.5,128h1.5v1.5h-1.5zM53,128h1.5v1.5h-1.5zM54.5,128h1.5v1.5h-1.5zM47,129.5h1.5v1.5h-1.5zM48.5,129.5h1.5v1.5h-1.5zM50,129.5h1.5v1.5h-1.5zM51.5,129.5h1.5v1.5h-1.5zM53,129.5h1.5v1.5h-1.5zM48.5,131h1.5v1.5h-1.5zM50,131h1.5v1.5h-1.5zM51.5,131h1.5v1.5h-1.5zM50,132.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="64" y="134" font-size="16" font-weight="700" fill="#4d23cf">① dxgi.dll exports</text>
+<text x="228" y="133" font-size="12" fill="#6f6290">what Windows and mods call</text>
+<rect x="591" y="118" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M596,123l10,10M606,123l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="568" y="118" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="573" y="123" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="545" y="118" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="550" y="130" width="10" height="2" fill="#4d23cf"/>
+<rect x="35" y="147" width="580" height="444" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="36" y="597" width="61" height="7" fill="#eaa0e8"/>
+<rect x="100" y="597" width="7" height="7" fill="#ff7fc4"/>
+<rect x="49" y="161" width="552" height="57" fill="#f7e1fb"/>
+<path d="M49,218V161H601" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M601,161V218H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="185" font-size="14" font-weight="700" fill="#4d23cf">DllMain</text>
+<text x="61" y="205" font-size="12" fill="#2a1f5e">Creates one lock. Never touches the display here: the loader lock is held.</text>
+<rect x="49" y="226" width="552" height="74" fill="#f7e1fb"/>
+<path d="M49,300V226H601" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M601,226V300H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="250" font-size="14" font-weight="700" fill="#4d23cf">_fwd_* × 17</text>
+<text x="61" y="270" font-size="12" fill="#2a1f5e">Naked-asm forwarders. The first call loads the real System32 dxgi.dll; after that each</text>
+<text x="61" y="287" font-size="12" fill="#2a1f5e">jumps straight to the original.</text>
+<rect x="49" y="308" width="552" height="57" fill="#f7e1fb"/>
+<path d="M49,365V308H601" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M601,308V365H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="332" font-size="14" font-weight="700" fill="#4d23cf">_hook_CreateDXGIFactory / 1 / 2</text>
+<text x="61" y="352" font-size="12" fill="#2a1f5e">Build the real factory, then hand it to PatchFactoryVTable (③).</text>
+<rect x="49" y="373" width="552" height="74" fill="#f7e1fb"/>
+<path d="M49,447V373H601" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M601,373V447H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="397" font-size="14" font-weight="700" fill="#4d23cf">ExoskeletonQueryState  @21</text>
+<text x="61" y="417" font-size="12" fill="#2a1f5e">64-byte live state for mods: video paced, portal live, audio armed / exclusive, RT</text>
+<text x="61" y="434" font-size="12" fill="#2a1f5e">boost, tearing, present count.</text>
+<rect x="49" y="455" width="552" height="74" fill="#f7e1fb"/>
+<path d="M49,529V455H601" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M601,455V529H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="479" font-size="14" font-weight="700" fill="#4d23cf">ExoskeletonSetBootHold  @22</text>
+<text x="61" y="499" font-size="12" fill="#2a1f5e">A boot overlay can hold the portal back. It launches as soon as the hold is released, or</text>
+<text x="61" y="516" font-size="12" fill="#2a1f5e">by itself after 5,400 frames.</text>
+<rect x="674" y="112" width="580" height="500" fill="rgba(77,35,207,.5)"/>
+<rect x="670" y="108" width="580" height="500" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="675" y="113" width="570" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M685.5,122h1.5v1.5h-1.5zM687,122h1.5v1.5h-1.5zM693,122h1.5v1.5h-1.5zM694.5,122h1.5v1.5h-1.5zM684,123.5h1.5v1.5h-1.5zM685.5,123.5h1.5v1.5h-1.5zM687,123.5h1.5v1.5h-1.5zM688.5,123.5h1.5v1.5h-1.5zM691.5,123.5h1.5v1.5h-1.5zM693,123.5h1.5v1.5h-1.5zM694.5,123.5h1.5v1.5h-1.5zM696,123.5h1.5v1.5h-1.5zM684,125h1.5v1.5h-1.5zM685.5,125h1.5v1.5h-1.5zM687,125h1.5v1.5h-1.5zM688.5,125h1.5v1.5h-1.5zM690,125h1.5v1.5h-1.5zM691.5,125h1.5v1.5h-1.5zM693,125h1.5v1.5h-1.5zM694.5,125h1.5v1.5h-1.5zM696,125h1.5v1.5h-1.5zM684,126.5h1.5v1.5h-1.5zM685.5,126.5h1.5v1.5h-1.5zM687,126.5h1.5v1.5h-1.5zM688.5,126.5h1.5v1.5h-1.5zM690,126.5h1.5v1.5h-1.5zM691.5,126.5h1.5v1.5h-1.5zM693,126.5h1.5v1.5h-1.5zM694.5,126.5h1.5v1.5h-1.5zM696,126.5h1.5v1.5h-1.5zM685.5,128h1.5v1.5h-1.5zM687,128h1.5v1.5h-1.5zM688.5,128h1.5v1.5h-1.5zM690,128h1.5v1.5h-1.5zM691.5,128h1.5v1.5h-1.5zM693,128h1.5v1.5h-1.5zM694.5,128h1.5v1.5h-1.5zM687,129.5h1.5v1.5h-1.5zM688.5,129.5h1.5v1.5h-1.5zM690,129.5h1.5v1.5h-1.5zM691.5,129.5h1.5v1.5h-1.5zM693,129.5h1.5v1.5h-1.5zM688.5,131h1.5v1.5h-1.5zM690,131h1.5v1.5h-1.5zM691.5,131h1.5v1.5h-1.5zM690,132.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="704" y="134" font-size="16" font-weight="700" fill="#4d23cf">② first call · init</text>
+<text x="876" y="133" font-size="12" fill="#6f6290">runs once, inside a critical section</text>
+<rect x="1221" y="118" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M1226,123l10,10M1236,123l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1198" y="118" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1203" y="123" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1175" y="118" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1180" y="130" width="10" height="2" fill="#4d23cf"/>
+<rect x="675" y="147" width="570" height="444" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="676" y="597" width="61" height="7" fill="#eaa0e8"/>
+<rect x="740" y="597" width="7" height="7" fill="#ff7fc4"/>
+<rect x="689" y="161" width="542" height="57" fill="#f7e1fb"/>
+<path d="M689,218V161H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,161V218H689" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="701" y="185" font-size="14" font-weight="700" fill="#4d23cf">EnsureRealDxgiLoaded</text>
+<text x="701" y="205" font-size="12" fill="#2a1f5e">LoadLibrary System32\dxgi.dll and resolve all 20 originals.</text>
+<rect x="689" y="226" width="542" height="74" fill="#f7e1fb"/>
+<path d="M689,300V226H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,226V300H689" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="701" y="250" font-size="14" font-weight="700" fill="#4d23cf">LoadConfigAndOpenLog</text>
+<text x="701" y="270" font-size="12" fill="#2a1f5e">Read SinmaiFlip.ini. Arm only inside Sinmai.exe (or with any_process=1). Open</text>
+<text x="701" y="287" font-size="12" fill="#2a1f5e">SinmaiFlip.log.</text>
+<rect x="689" y="308" width="542" height="57" fill="#f7e1fb"/>
+<path d="M689,365V308H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,308V365H689" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="701" y="332" font-size="14" font-weight="700" fill="#4d23cf">LoadDynamicOsApis</text>
+<text x="701" y="352" font-size="12" fill="#2a1f5e">Look up D3DKMT vblank and scanline, NtSetTimerResolution, MMCSS and DWM at run time.</text>
+<rect x="689" y="373" width="542" height="57" fill="#f7e1fb"/>
+<path d="M689,430V373H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,373V430H689" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="701" y="397" font-size="14" font-weight="700" fill="#4d23cf">ApplyProcessRtBoost</text>
+<text x="701" y="417" font-size="12" fill="#2a1f5e">0.5 ms system timer, HIGH_PRIORITY_CLASS.</text>
+<rect x="689" y="438" width="542" height="57" fill="#f7e1fb"/>
+<path d="M689,495V438H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,438V495H689" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="701" y="462" font-size="14" font-weight="700" fill="#4d23cf">ExoAudioInstallAsync</text>
+<text x="701" y="482" font-size="12" fill="#2a1f5e">Start the audio hook worker (⑧).</text>
+<rect x="689" y="503" width="542" height="74" fill="#f7e1fb"/>
+<path d="M689,577V503H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,503V577H689" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="701" y="527" font-size="14" font-weight="700" fill="#4d23cf">startup self-heal</text>
+<text x="701" y="547" font-size="12" fill="#2a1f5e">If a crash left target_display in landscape, turn it back to portrait before Unity</text>
+<text x="701" y="564" font-size="12" fill="#2a1f5e">reads the screen size.</text>
+<rect x="628" y="176" width="30" height="4" fill="#4d23cf"/>
+<rect x="658" y="171" width="2" height="14" fill="#4d23cf"/>
+<rect x="660" y="173" width="2" height="10" fill="#4d23cf"/>
+<rect x="662" y="175" width="2" height="6" fill="#4d23cf"/>
+<rect x="664" y="177" width="2" height="2" fill="#4d23cf"/>
+<rect x="328" y="614" width="4" height="30" fill="#4d23cf"/>
+<rect x="323" y="644" width="14" height="2" fill="#4d23cf"/>
+<rect x="325" y="646" width="10" height="2" fill="#4d23cf"/>
+<rect x="327" y="648" width="6" height="2" fill="#4d23cf"/>
+<rect x="329" y="650" width="2" height="2" fill="#4d23cf"/>
+<text x="346" y="637" font-size="12" fill="#6f6290">_hook_* → PatchFactoryVTable</text>
+<rect x="34" y="660" width="1220" height="277" fill="rgba(77,35,207,.5)"/>
+<rect x="30" y="656" width="1220" height="277" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="35" y="661" width="1210" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M45.5,670h1.5v1.5h-1.5zM47,670h1.5v1.5h-1.5zM53,670h1.5v1.5h-1.5zM54.5,670h1.5v1.5h-1.5zM44,671.5h1.5v1.5h-1.5zM45.5,671.5h1.5v1.5h-1.5zM47,671.5h1.5v1.5h-1.5zM48.5,671.5h1.5v1.5h-1.5zM51.5,671.5h1.5v1.5h-1.5zM53,671.5h1.5v1.5h-1.5zM54.5,671.5h1.5v1.5h-1.5zM56,671.5h1.5v1.5h-1.5zM44,673h1.5v1.5h-1.5zM45.5,673h1.5v1.5h-1.5zM47,673h1.5v1.5h-1.5zM48.5,673h1.5v1.5h-1.5zM50,673h1.5v1.5h-1.5zM51.5,673h1.5v1.5h-1.5zM53,673h1.5v1.5h-1.5zM54.5,673h1.5v1.5h-1.5zM56,673h1.5v1.5h-1.5zM44,674.5h1.5v1.5h-1.5zM45.5,674.5h1.5v1.5h-1.5zM47,674.5h1.5v1.5h-1.5zM48.5,674.5h1.5v1.5h-1.5zM50,674.5h1.5v1.5h-1.5zM51.5,674.5h1.5v1.5h-1.5zM53,674.5h1.5v1.5h-1.5zM54.5,674.5h1.5v1.5h-1.5zM56,674.5h1.5v1.5h-1.5zM45.5,676h1.5v1.5h-1.5zM47,676h1.5v1.5h-1.5zM48.5,676h1.5v1.5h-1.5zM50,676h1.5v1.5h-1.5zM51.5,676h1.5v1.5h-1.5zM53,676h1.5v1.5h-1.5zM54.5,676h1.5v1.5h-1.5zM47,677.5h1.5v1.5h-1.5zM48.5,677.5h1.5v1.5h-1.5zM50,677.5h1.5v1.5h-1.5zM51.5,677.5h1.5v1.5h-1.5zM53,677.5h1.5v1.5h-1.5zM48.5,679h1.5v1.5h-1.5zM50,679h1.5v1.5h-1.5zM51.5,679h1.5v1.5h-1.5zM50,680.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="64" y="682" font-size="16" font-weight="700" fill="#4d23cf">③ swap-chain factory</text>
+<text x="244" y="681" font-size="12" fill="#6f6290">the game's device thread, once</text>
+<rect x="1221" y="666" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M1226,671l10,10M1236,671l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1198" y="666" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1203" y="671" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1175" y="666" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1180" y="678" width="10" height="2" fill="#4d23cf"/>
+<rect x="35" y="695" width="1210" height="221" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="36" y="922" width="61" height="7" fill="#eaa0e8"/>
+<rect x="100" y="922" width="7" height="7" fill="#ff7fc4"/>
+<rect x="49" y="709" width="270" height="193" fill="#f7e1fb"/>
+<path d="M49,902V709H319" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M319,709V902H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="733" font-size="14" font-weight="700" fill="#4d23cf">PatchFactoryVTable</text>
+<rect x="62" y="747" width="4" height="4" fill="#eaa0e8"/>
+<text x="73" y="753" font-size="12" fill="#2a1f5e">IDXGIFactory slot 10 →</text>
+<text x="73" y="770" font-size="12" fill="#2a1f5e">Hooked_CreateSwapChain</text>
+<rect x="62" y="781" width="4" height="4" fill="#eaa0e8"/>
+<text x="73" y="787" font-size="12" fill="#2a1f5e">IDXGIFactory2 slot 15 →</text>
+<text x="73" y="804" font-size="12" fill="#2a1f5e">Hooked_CreateSwapChainForHwnd</text>
+<rect x="323" y="803.5" width="20" height="4" fill="#4d23cf"/>
+<rect x="343" y="798.5" width="2" height="14" fill="#4d23cf"/>
+<rect x="345" y="800.5" width="2" height="10" fill="#4d23cf"/>
+<rect x="347" y="802.5" width="2" height="6" fill="#4d23cf"/>
+<rect x="349" y="804.5" width="2" height="2" fill="#4d23cf"/>
+<rect x="353" y="709" width="270" height="193" fill="#f7e1fb"/>
+<path d="M353,902V709H623" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M623,709V902H353" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="365" y="733" font-size="14" font-weight="700" fill="#4d23cf">Hooked_CreateSwapChain (ForHwnd)</text>
+<text x="365" y="753" font-size="12" fill="#2a1f5e">Only in the armed process, only for a</text>
+<text x="365" y="770" font-size="12" fill="#2a1f5e">windowed request. Exclusive fullscreen</text>
+<text x="365" y="787" font-size="12" fill="#2a1f5e">passes through untouched.</text>
+<rect x="627" y="803.5" width="20" height="4" fill="#4d23cf"/>
+<rect x="647" y="798.5" width="2" height="14" fill="#4d23cf"/>
+<rect x="649" y="800.5" width="2" height="10" fill="#4d23cf"/>
+<rect x="651" y="802.5" width="2" height="6" fill="#4d23cf"/>
+<rect x="653" y="804.5" width="2" height="2" fill="#4d23cf"/>
+<rect x="657" y="709" width="270" height="193" fill="#f7e1fb"/>
+<path d="M657,902V709H927" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M927,709V902H657" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="669" y="733" font-size="14" font-weight="700" fill="#4d23cf">CreateUpgradedFlipSwapChain</text>
+<rect x="670" y="747" width="4" height="4" fill="#eaa0e8"/>
+<text x="681" y="753" font-size="12" fill="#2a1f5e">ExoAudioEnsureReady (150 ms) before</text>
+<text x="681" y="770" font-size="12" fill="#2a1f5e">CRIWare opens audio</text>
+<rect x="670" y="781" width="4" height="4" fill="#eaa0e8"/>
+<text x="681" y="787" font-size="12" fill="#2a1f5e">MMCSS “Games” on the calling UI /</text>
+<text x="681" y="804" font-size="12" fill="#2a1f5e">judge thread</text>
+<rect x="670" y="815" width="4" height="4" fill="#eaa0e8"/>
+<text x="681" y="821" font-size="12" fill="#2a1f5e">real chain: FLIP_DISCARD × 3, waitable,</text>
+<text x="681" y="838" font-size="12" fill="#2a1f5e">tearing if supported; each step has a</text>
+<text x="681" y="855" font-size="12" fill="#2a1f5e">fallback</text>
+<rect x="670" y="866" width="4" height="4" fill="#eaa0e8"/>
+<text x="681" y="872" font-size="12" fill="#2a1f5e">a shadow texture + SRV for the game to</text>
+<text x="681" y="889" font-size="12" fill="#2a1f5e">draw into</text>
+<rect x="931" y="803.5" width="20" height="4" fill="#4d23cf"/>
+<rect x="951" y="798.5" width="2" height="14" fill="#4d23cf"/>
+<rect x="953" y="800.5" width="2" height="10" fill="#4d23cf"/>
+<rect x="955" y="802.5" width="2" height="6" fill="#4d23cf"/>
+<rect x="957" y="804.5" width="2" height="2" fill="#4d23cf"/>
+<rect x="961" y="709" width="270" height="193" fill="#4d23cf"/>
+<path d="M961,902V709H1231" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M1231,709V902H961" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="973" y="733" font-size="14" font-weight="700" fill="#ffffff">ShadowFlipSwapChain</text>
+<text x="973" y="755" font-size="12" fill="#e6dcff">handed back to Unity as its</text>
+<text x="973" y="772" font-size="12" fill="#e6dcff">IDXGISwapChain3</text>
+<rect x="948" y="939" width="4" height="30" fill="#4d23cf"/>
+<rect x="943" y="969" width="14" height="2" fill="#4d23cf"/>
+<rect x="945" y="971" width="10" height="2" fill="#4d23cf"/>
+<rect x="947" y="973" width="6" height="2" fill="#4d23cf"/>
+<rect x="949" y="975" width="2" height="2" fill="#4d23cf"/>
+<text x="966" y="962" font-size="12" fill="#6f6290">Unity draws into the shadow texture, then calls Present</text>
+<rect x="34" y="985" width="1220" height="691" fill="rgba(77,35,207,.5)"/>
+<rect x="30" y="981" width="1220" height="691" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="35" y="986" width="1210" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M45.5,995h1.5v1.5h-1.5zM47,995h1.5v1.5h-1.5zM53,995h1.5v1.5h-1.5zM54.5,995h1.5v1.5h-1.5zM44,996.5h1.5v1.5h-1.5zM45.5,996.5h1.5v1.5h-1.5zM47,996.5h1.5v1.5h-1.5zM48.5,996.5h1.5v1.5h-1.5zM51.5,996.5h1.5v1.5h-1.5zM53,996.5h1.5v1.5h-1.5zM54.5,996.5h1.5v1.5h-1.5zM56,996.5h1.5v1.5h-1.5zM44,998h1.5v1.5h-1.5zM45.5,998h1.5v1.5h-1.5zM47,998h1.5v1.5h-1.5zM48.5,998h1.5v1.5h-1.5zM50,998h1.5v1.5h-1.5zM51.5,998h1.5v1.5h-1.5zM53,998h1.5v1.5h-1.5zM54.5,998h1.5v1.5h-1.5zM56,998h1.5v1.5h-1.5zM44,999.5h1.5v1.5h-1.5zM45.5,999.5h1.5v1.5h-1.5zM47,999.5h1.5v1.5h-1.5zM48.5,999.5h1.5v1.5h-1.5zM50,999.5h1.5v1.5h-1.5zM51.5,999.5h1.5v1.5h-1.5zM53,999.5h1.5v1.5h-1.5zM54.5,999.5h1.5v1.5h-1.5zM56,999.5h1.5v1.5h-1.5zM45.5,1001h1.5v1.5h-1.5zM47,1001h1.5v1.5h-1.5zM48.5,1001h1.5v1.5h-1.5zM50,1001h1.5v1.5h-1.5zM51.5,1001h1.5v1.5h-1.5zM53,1001h1.5v1.5h-1.5zM54.5,1001h1.5v1.5h-1.5zM47,1002.5h1.5v1.5h-1.5zM48.5,1002.5h1.5v1.5h-1.5zM50,1002.5h1.5v1.5h-1.5zM51.5,1002.5h1.5v1.5h-1.5zM53,1002.5h1.5v1.5h-1.5zM48.5,1004h1.5v1.5h-1.5zM50,1004h1.5v1.5h-1.5zM51.5,1004h1.5v1.5h-1.5zM50,1005.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="64" y="1007" font-size="16" font-weight="700" fill="#4d23cf">④ ShadowFlipSwapChain</text>
+<text x="252" y="1006" font-size="12" fill="#6f6290">the game's render thread, every frame</text>
+<rect x="1221" y="991" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M1226,996l10,10M1236,996l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1198" y="991" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1203" y="996" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1175" y="991" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1180" y="1003" width="10" height="2" fill="#4d23cf"/>
+<rect x="35" y="1020" width="1210" height="635" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="36" y="1661" width="61" height="7" fill="#eaa0e8"/>
+<rect x="100" y="1661" width="7" height="7" fill="#ff7fc4"/>
+<text x="49" y="1046" font-size="14" font-weight="700" fill="#6f6290">Present / Present1 → DoPresent</text>
+<rect x="49" y="1058" width="700" height="57" fill="#f7e1fb"/>
+<path d="M49,1115V1058H749" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M749,1058V1115H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="59" y="1066" width="22" height="22" fill="#4d23cf"/>
+<path d="M59,1088V1066H81" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M81,1066V1088H59" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="70" y="1083" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="93" y="1082" font-size="14" font-weight="700" fill="#4d23cf">EnsureRenderThreadMmcss</text>
+<text x="93" y="1102" font-size="12" fill="#2a1f5e">MMCSS “Games” on the render thread, once.</text>
+<rect x="49" y="1123" width="700" height="74" fill="#f7e1fb"/>
+<path d="M49,1197V1123H749" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M749,1123V1197H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="59" y="1131" width="22" height="22" fill="#4d23cf"/>
+<path d="M59,1153V1131H81" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M81,1131V1153H59" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="70" y="1148" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<text x="93" y="1147" font-size="14" font-weight="700" fill="#4d23cf">MaybeLaunchSingularityPortal</text>
+<text x="93" y="1167" font-size="12" fill="#2a1f5e">From frame 90 (singularity_delay_frames). The monitor must be rotated 90° or 270°</text>
+<text x="93" y="1184" font-size="12" fill="#2a1f5e">(DetectMonitorDxgiRotation). CompileRotateShaders, then start the portal thread (⑤).</text>
+<rect x="49" y="1205" width="700" height="74" fill="#f7e1fb"/>
+<path d="M49,1279V1205H749" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M749,1205V1279H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="59" y="1213" width="22" height="22" fill="#4d23cf"/>
+<path d="M59,1235V1213H81" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M81,1213V1235H59" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="70" y="1230" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="93" y="1229" font-size="14" font-weight="700" fill="#4d23cf">MaybeFinalizeSingularitySwapChain</text>
+<rect x="701" y="1214" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="699" y="1212" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="704" y="1226" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="93" y="1249" font-size="12" fill="#2a1f5e">Once ⑤ is ready: CreateSwapChainForHwnd on the portal, 3840×2160, FLIP_DISCARD + SCALING_NONE.</text>
+<text x="93" y="1266" font-size="12" fill="#2a1f5e">MaxFrameLatency 1, every initial waitable token drained. Bind D3DKMT to that display.</text>
+<rect x="49" y="1287" width="700" height="74" fill="#f7e1fb"/>
+<path d="M49,1361V1287H749" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M749,1287V1361H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="59" y="1295" width="22" height="22" fill="#4d23cf"/>
+<path d="M59,1317V1295H81" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M81,1295V1317H59" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="70" y="1312" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
+<text x="93" y="1311" font-size="14" font-weight="700" fill="#4d23cf">BlitRotatedToRtv → Flush</text>
+<text x="93" y="1331" font-size="12" fill="#2a1f5e">One full-screen triangle; PSMain90 / PSMain270 Load() each texel 1:1, no scaling. Every D3D11 state it</text>
+<text x="93" y="1348" font-size="12" fill="#2a1f5e">touches is saved and restored.</text>
+<rect x="49" y="1369" width="700" height="91" fill="#f7e1fb"/>
+<path d="M49,1460V1369H749" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M749,1369V1460H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="59" y="1377" width="22" height="22" fill="#4d23cf"/>
+<path d="M59,1399V1377H81" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M81,1377V1399H59" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="70" y="1394" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">5</text>
+<text x="93" y="1393" font-size="14" font-weight="700" fill="#4d23cf">present</text>
+<rect x="701" y="1378" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="699" y="1376" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="704" y="1390" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<rect x="94" y="1407" width="4" height="4" fill="#eaa0e8"/>
+<text x="105" y="1413" font-size="12" fill="#2a1f5e">default: Present(1, 0), then wait on the waitable (not alertable)</text>
+<rect x="94" y="1424" width="4" height="4" fill="#eaa0e8"/>
+<text x="105" y="1430" font-size="12" fill="#2a1f5e">singularity_tearing=1: D3DKMTWaitForVerticalBlankEvent → Present(0, ALLOW_TEARING); if that fails,</text>
+<text x="105" y="1447" font-size="12" fill="#2a1f5e">Present(1, 0)</text>
+<rect x="49" y="1468" width="700" height="91" fill="#f7e1fb"/>
+<path d="M49,1559V1468H749" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M749,1468V1559H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="59" y="1476" width="22" height="22" fill="#4d23cf"/>
+<path d="M59,1498V1476H81" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M81,1476V1498H59" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="70" y="1493" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">6</text>
+<text x="93" y="1492" font-size="14" font-weight="700" fill="#4d23cf">guards</text>
+<rect x="701" y="1477" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="699" y="1475" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="704" y="1489" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<rect x="94" y="1506" width="4" height="4" fill="#eaa0e8"/>
+<text x="105" y="1512" font-size="12" fill="#2a1f5e">OCCLUDED → raise the portal, tell Unity S_OK</text>
+<rect x="94" y="1523" width="4" height="4" fill="#eaa0e8"/>
+<text x="105" y="1529" font-size="12" fill="#2a1f5e">60 failed presents in a row → TeardownSingularityPortal, back to the game's own chain</text>
+<rect x="94" y="1540" width="4" height="4" fill="#eaa0e8"/>
+<text x="105" y="1546" font-size="12" fill="#2a1f5e">LogFlush hits the disk only on warnings: zero I/O while playing</text>
+<rect x="49" y="1567" width="700" height="74" fill="#f7e1fb"/>
+<path d="M49,1641V1567H749" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M749,1567V1641H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="59" y="1575" width="22" height="22" fill="#4d23cf"/>
+<path d="M59,1597V1575H81" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M81,1575V1597H59" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="70" y="1592" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">7</text>
+<text x="93" y="1591" font-size="14" font-weight="700" fill="#4d23cf">fallback path</text>
+<text x="93" y="1611" font-size="12" fill="#2a1f5e">Before the portal, or on a landscape monitor: copy / resolve the shadow into the real back buffer, paced by</text>
+<text x="93" y="1628" font-size="12" fill="#2a1f5e">scanline, waitable or native.</text>
+<text x="773" y="1046" font-size="14" font-weight="700" fill="#6f6290">other methods</text>
+<rect x="773" y="1058" width="458" height="57" fill="#f7e1fb"/>
+<path d="M773,1115V1058H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,1058V1115H773" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="785" y="1082" font-size="14" font-weight="700" fill="#4d23cf">GetBuffer(0)</text>
+<text x="785" y="1102" font-size="12" fill="#2a1f5e">Hands Unity the shadow texture.</text>
+<rect x="773" y="1123" width="458" height="57" fill="#f7e1fb"/>
+<path d="M773,1180V1123H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,1123V1180H773" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="785" y="1147" font-size="14" font-weight="700" fill="#4d23cf">Present(DXGI_PRESENT_TEST)</text>
+<rect x="1183" y="1132" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="1181" y="1130" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="1186" y="1144" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="785" y="1167" font-size="12" fill="#2a1f5e">Asks the portal, not the game window buried under it.</text>
+<rect x="773" y="1188" width="458" height="57" fill="#f7e1fb"/>
+<path d="M773,1245V1188H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,1188V1245H773" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="785" y="1212" font-size="14" font-weight="700" fill="#4d23cf">GetDesc</text>
+<text x="785" y="1232" font-size="12" fill="#2a1f5e">Reports the original description, so Unity sees what it asked for.</text>
+<rect x="773" y="1253" width="458" height="74" fill="#f7e1fb"/>
+<path d="M773,1327V1253H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,1253V1327H773" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="785" y="1277" font-size="14" font-weight="700" fill="#4d23cf">ResizeBuffers</text>
+<text x="785" y="1297" font-size="12" fill="#2a1f5e">Ignores the width ↔ height flip the switch causes. A real resolution</text>
+<text x="785" y="1314" font-size="12" fill="#2a1f5e">change tears the portal down, then rebuilds the buffers and the shadow.</text>
+<rect x="773" y="1335" width="458" height="57" fill="#f7e1fb"/>
+<path d="M773,1392V1335H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,1335V1392H773" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="785" y="1359" font-size="14" font-weight="700" fill="#4d23cf">GetContainingOutput · GetFrameStatistics · GetLastPresentCount</text>
+<text x="785" y="1379" font-size="12" fill="#2a1f5e">Answered by the portal once it is live.</text>
+<rect x="773" y="1400" width="458" height="74" fill="#f7e1fb"/>
+<path d="M773,1474V1400H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,1400V1474H773" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="785" y="1424" font-size="14" font-weight="700" fill="#4d23cf">TeardownSingularityPortal</text>
+<text x="785" y="1444" font-size="12" fill="#2a1f5e">Release the portal chain, stop ⑤, remove ⑥,</text>
+<text x="785" y="1461" font-size="12" fill="#2a1f5e">RestoreDisplayOrientationOnce.</text>
+<rect x="258" y="1678" width="4" height="30" fill="#4d23cf"/>
+<rect x="253" y="1708" width="14" height="2" fill="#4d23cf"/>
+<rect x="255" y="1710" width="10" height="2" fill="#4d23cf"/>
+<rect x="257" y="1712" width="6" height="2" fill="#4d23cf"/>
+<rect x="259" y="1714" width="2" height="2" fill="#4d23cf"/>
+<text x="276" y="1701" font-size="12" fill="#6f6290">MaybeLaunchSingularityPortal → CreateThread</text>
+<rect x="34" y="1724" width="470" height="500" fill="rgba(77,35,207,.5)"/>
+<rect x="30" y="1720" width="470" height="500" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="35" y="1725" width="460" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M45.5,1734h1.5v1.5h-1.5zM47,1734h1.5v1.5h-1.5zM53,1734h1.5v1.5h-1.5zM54.5,1734h1.5v1.5h-1.5zM44,1735.5h1.5v1.5h-1.5zM45.5,1735.5h1.5v1.5h-1.5zM47,1735.5h1.5v1.5h-1.5zM48.5,1735.5h1.5v1.5h-1.5zM51.5,1735.5h1.5v1.5h-1.5zM53,1735.5h1.5v1.5h-1.5zM54.5,1735.5h1.5v1.5h-1.5zM56,1735.5h1.5v1.5h-1.5zM44,1737h1.5v1.5h-1.5zM45.5,1737h1.5v1.5h-1.5zM47,1737h1.5v1.5h-1.5zM48.5,1737h1.5v1.5h-1.5zM50,1737h1.5v1.5h-1.5zM51.5,1737h1.5v1.5h-1.5zM53,1737h1.5v1.5h-1.5zM54.5,1737h1.5v1.5h-1.5zM56,1737h1.5v1.5h-1.5zM44,1738.5h1.5v1.5h-1.5zM45.5,1738.5h1.5v1.5h-1.5zM47,1738.5h1.5v1.5h-1.5zM48.5,1738.5h1.5v1.5h-1.5zM50,1738.5h1.5v1.5h-1.5zM51.5,1738.5h1.5v1.5h-1.5zM53,1738.5h1.5v1.5h-1.5zM54.5,1738.5h1.5v1.5h-1.5zM56,1738.5h1.5v1.5h-1.5zM45.5,1740h1.5v1.5h-1.5zM47,1740h1.5v1.5h-1.5zM48.5,1740h1.5v1.5h-1.5zM50,1740h1.5v1.5h-1.5zM51.5,1740h1.5v1.5h-1.5zM53,1740h1.5v1.5h-1.5zM54.5,1740h1.5v1.5h-1.5zM47,1741.5h1.5v1.5h-1.5zM48.5,1741.5h1.5v1.5h-1.5zM50,1741.5h1.5v1.5h-1.5zM51.5,1741.5h1.5v1.5h-1.5zM53,1741.5h1.5v1.5h-1.5zM48.5,1743h1.5v1.5h-1.5zM50,1743h1.5v1.5h-1.5zM51.5,1743h1.5v1.5h-1.5zM50,1744.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="64" y="1746" font-size="16" font-weight="700" fill="#4d23cf">⑤ portal thread</text>
+<text x="204" y="1745" font-size="12" fill="#6f6290">pure Win32, never touches D3D</text>
+<rect x="471" y="1730" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M476,1735l10,10M486,1735l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="448" y="1730" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="453" y="1735" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="425" y="1730" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="430" y="1742" width="10" height="2" fill="#4d23cf"/>
+<rect x="35" y="1759" width="460" height="444" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="36" y="2209" width="61" height="7" fill="#eaa0e8"/>
+<rect x="100" y="2209" width="7" height="7" fill="#ff7fc4"/>
+<rect x="49" y="1773" width="432" height="57" fill="#f7e1fb"/>
+<path d="M49,1830V1773H481" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M481,1773V1830H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="1797" font-size="14" font-weight="700" fill="#4d23cf">EnumDisplaySettingsW</text>
+<text x="61" y="1817" font-size="12" fill="#2a1f5e">Snapshot the portrait mode.</text>
+<rect x="49" y="1838" width="432" height="74" fill="#f7e1fb"/>
+<path d="M49,1912V1838H481" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M481,1838V1912H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="1862" font-size="14" font-weight="700" fill="#4d23cf">SpawnRestoreWatchdog</text>
+<text x="61" y="1882" font-size="12" fill="#2a1f5e">Start ⑦ with an inheritable process handle. If that fails, abort:</text>
+<text x="61" y="1899" font-size="12" fill="#2a1f5e">never rotate without a guard.</text>
+<rect x="49" y="1920" width="432" height="57" fill="#f7e1fb"/>
+<path d="M49,1977V1920H481" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M481,1920V1977H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="1944" font-size="14" font-weight="700" fill="#4d23cf">InstallUnityShield</text>
+<text x="61" y="1964" font-size="12" fill="#2a1f5e">Subclass the game window (⑥).</text>
+<rect x="49" y="1985" width="432" height="57" fill="#f7e1fb"/>
+<path d="M49,2042V1985H481" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M481,1985V2042H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="2009" font-size="14" font-weight="700" fill="#4d23cf">ChangeDisplaySettingsExW</text>
+<text x="61" y="2029" font-size="12" fill="#2a1f5e">Orientation 0, width ↔ height. Settle 450 ms.</text>
+<rect x="49" y="2050" width="432" height="57" fill="#f7e1fb"/>
+<path d="M49,2107V2050H481" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M481,2050V2107H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="2074" font-size="14" font-weight="700" fill="#4d23cf">CreateWindowExW</text>
+<rect x="433" y="2059" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="431" y="2057" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="436" y="2071" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="61" y="2094" font-size="12" fill="#2a1f5e">A TOPMOST, NOACTIVATE popup over the whole panel; a 1 s timer.</text>
+<rect x="49" y="2115" width="432" height="74" fill="#f7e1fb"/>
+<path d="M49,2189V2115H481" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M481,2115V2189H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="2139" font-size="14" font-weight="700" fill="#4d23cf">PortalWndProc</text>
+<rect x="433" y="2124" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="431" y="2122" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="436" y="2136" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="61" y="2159" font-size="12" fill="#2a1f5e">RAISE or timer → EnsurePortalAboveUnity (Z-heal). Keys are</text>
+<text x="61" y="2176" font-size="12" fill="#2a1f5e">forwarded to Unity. QUIT → DestroyWindow.</text>
+<rect x="544" y="1724" width="340" height="500" fill="rgba(77,35,207,.5)"/>
+<rect x="540" y="1720" width="340" height="500" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="545" y="1725" width="330" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M555.5,1734h1.5v1.5h-1.5zM557,1734h1.5v1.5h-1.5zM563,1734h1.5v1.5h-1.5zM564.5,1734h1.5v1.5h-1.5zM554,1735.5h1.5v1.5h-1.5zM555.5,1735.5h1.5v1.5h-1.5zM557,1735.5h1.5v1.5h-1.5zM558.5,1735.5h1.5v1.5h-1.5zM561.5,1735.5h1.5v1.5h-1.5zM563,1735.5h1.5v1.5h-1.5zM564.5,1735.5h1.5v1.5h-1.5zM566,1735.5h1.5v1.5h-1.5zM554,1737h1.5v1.5h-1.5zM555.5,1737h1.5v1.5h-1.5zM557,1737h1.5v1.5h-1.5zM558.5,1737h1.5v1.5h-1.5zM560,1737h1.5v1.5h-1.5zM561.5,1737h1.5v1.5h-1.5zM563,1737h1.5v1.5h-1.5zM564.5,1737h1.5v1.5h-1.5zM566,1737h1.5v1.5h-1.5zM554,1738.5h1.5v1.5h-1.5zM555.5,1738.5h1.5v1.5h-1.5zM557,1738.5h1.5v1.5h-1.5zM558.5,1738.5h1.5v1.5h-1.5zM560,1738.5h1.5v1.5h-1.5zM561.5,1738.5h1.5v1.5h-1.5zM563,1738.5h1.5v1.5h-1.5zM564.5,1738.5h1.5v1.5h-1.5zM566,1738.5h1.5v1.5h-1.5zM555.5,1740h1.5v1.5h-1.5zM557,1740h1.5v1.5h-1.5zM558.5,1740h1.5v1.5h-1.5zM560,1740h1.5v1.5h-1.5zM561.5,1740h1.5v1.5h-1.5zM563,1740h1.5v1.5h-1.5zM564.5,1740h1.5v1.5h-1.5zM557,1741.5h1.5v1.5h-1.5zM558.5,1741.5h1.5v1.5h-1.5zM560,1741.5h1.5v1.5h-1.5zM561.5,1741.5h1.5v1.5h-1.5zM563,1741.5h1.5v1.5h-1.5zM558.5,1743h1.5v1.5h-1.5zM560,1743h1.5v1.5h-1.5zM561.5,1743h1.5v1.5h-1.5zM560,1744.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="574" y="1746" font-size="16" font-weight="700" fill="#4d23cf">⑥ UnityShieldWndProc</text>
+<rect x="851" y="1730" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M856,1735l10,10M866,1735l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="828" y="1730" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="833" y="1735" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="805" y="1730" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="810" y="1742" width="10" height="2" fill="#4d23cf"/>
+<rect x="545" y="1759" width="330" height="444" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="546" y="2209" width="61" height="7" fill="#eaa0e8"/>
+<rect x="610" y="2209" width="7" height="7" fill="#ff7fc4"/>
+<rect x="559" y="1773" width="302" height="91" fill="#f7e1fb"/>
+<path d="M559,1864V1773H861" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M861,1773V1864H559" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="571" y="1797" font-size="14" font-weight="700" fill="#4d23cf">swallow</text>
+<text x="571" y="1817" font-size="12" fill="#2a1f5e">WM_DISPLAYCHANGE, WM_DPICHANGED, and the width</text>
+<text x="571" y="1834" font-size="12" fill="#2a1f5e">↔ height WM_SIZE / WINDOWPOS storm of the</text>
+<text x="571" y="1851" font-size="12" fill="#2a1f5e">switch.</text>
+<rect x="559" y="1872" width="302" height="74" fill="#f7e1fb"/>
+<path d="M559,1946V1872H861" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M861,1872V1946H559" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="571" y="1896" font-size="14" font-weight="700" fill="#4d23cf">raise</text>
+<rect x="813" y="1881" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="811" y="1879" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="816" y="1893" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="571" y="1916" font-size="12" fill="#2a1f5e">On activate, focus or move: post RAISE to the</text>
+<text x="571" y="1933" font-size="12" fill="#2a1f5e">portal.</text>
+<rect x="559" y="1954" width="302" height="91" fill="#f7e1fb"/>
+<path d="M559,2045V1954H861" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M861,1954V2045H559" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="571" y="1978" font-size="14" font-weight="700" fill="#4d23cf">restore</text>
+<text x="571" y="1998" font-size="12" fill="#2a1f5e">WM_CLOSE / WM_DESTROY →</text>
+<text x="571" y="2015" font-size="12" fill="#2a1f5e">RestoreDisplayOrientationOnce</text>
+<text x="571" y="2032" font-size="12" fill="#2a1f5e">(compare-and-swap, 3 tries).</text>
+<rect x="924" y="1724" width="330" height="500" fill="rgba(77,35,207,.5)"/>
+<rect x="920" y="1720" width="330" height="500" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="925" y="1725" width="320" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M935.5,1734h1.5v1.5h-1.5zM937,1734h1.5v1.5h-1.5zM943,1734h1.5v1.5h-1.5zM944.5,1734h1.5v1.5h-1.5zM934,1735.5h1.5v1.5h-1.5zM935.5,1735.5h1.5v1.5h-1.5zM937,1735.5h1.5v1.5h-1.5zM938.5,1735.5h1.5v1.5h-1.5zM941.5,1735.5h1.5v1.5h-1.5zM943,1735.5h1.5v1.5h-1.5zM944.5,1735.5h1.5v1.5h-1.5zM946,1735.5h1.5v1.5h-1.5zM934,1737h1.5v1.5h-1.5zM935.5,1737h1.5v1.5h-1.5zM937,1737h1.5v1.5h-1.5zM938.5,1737h1.5v1.5h-1.5zM940,1737h1.5v1.5h-1.5zM941.5,1737h1.5v1.5h-1.5zM943,1737h1.5v1.5h-1.5zM944.5,1737h1.5v1.5h-1.5zM946,1737h1.5v1.5h-1.5zM934,1738.5h1.5v1.5h-1.5zM935.5,1738.5h1.5v1.5h-1.5zM937,1738.5h1.5v1.5h-1.5zM938.5,1738.5h1.5v1.5h-1.5zM940,1738.5h1.5v1.5h-1.5zM941.5,1738.5h1.5v1.5h-1.5zM943,1738.5h1.5v1.5h-1.5zM944.5,1738.5h1.5v1.5h-1.5zM946,1738.5h1.5v1.5h-1.5zM935.5,1740h1.5v1.5h-1.5zM937,1740h1.5v1.5h-1.5zM938.5,1740h1.5v1.5h-1.5zM940,1740h1.5v1.5h-1.5zM941.5,1740h1.5v1.5h-1.5zM943,1740h1.5v1.5h-1.5zM944.5,1740h1.5v1.5h-1.5zM937,1741.5h1.5v1.5h-1.5zM938.5,1741.5h1.5v1.5h-1.5zM940,1741.5h1.5v1.5h-1.5zM941.5,1741.5h1.5v1.5h-1.5zM943,1741.5h1.5v1.5h-1.5zM938.5,1743h1.5v1.5h-1.5zM940,1743h1.5v1.5h-1.5zM941.5,1743h1.5v1.5h-1.5zM940,1744.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="954" y="1746" font-size="16" font-weight="700" fill="#4d23cf">⑦ singularity_watchdog.exe</text>
+<rect x="1221" y="1730" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M1226,1735l10,10M1236,1735l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1198" y="1730" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1203" y="1735" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1175" y="1730" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1180" y="1742" width="10" height="2" fill="#4d23cf"/>
+<rect x="925" y="1759" width="320" height="444" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="926" y="2209" width="61" height="7" fill="#eaa0e8"/>
+<rect x="990" y="2209" width="7" height="7" fill="#ff7fc4"/>
+<rect x="939" y="1773" width="292" height="91" fill="#f7e1fb"/>
+<path d="M939,1864V1773H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,1773V1864H939" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="951" y="1797" font-size="14" font-weight="700" fill="#4d23cf">mainCRTStartup</text>
+<text x="951" y="1817" font-size="12" fill="#2a1f5e">A separate 3.5 KB process, no CRT. Args:</text>
+<text x="951" y="1834" font-size="12" fill="#2a1f5e">H:&lt;handle&gt; or PID, orientation, width,</text>
+<text x="951" y="1851" font-size="12" fill="#2a1f5e">height, Hz, device.</text>
+<rect x="939" y="1872" width="292" height="91" fill="#f7e1fb"/>
+<path d="M939,1963V1872H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,1872V1963H939" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="951" y="1896" font-size="14" font-weight="700" fill="#4d23cf">wait</text>
+<text x="951" y="1916" font-size="12" fill="#2a1f5e">Blocks until the game has really exited. If</text>
+<text x="951" y="1933" font-size="12" fill="#2a1f5e">the wait itself fails, it gives up instead</text>
+<text x="951" y="1950" font-size="12" fill="#2a1f5e">of touching a live game.</text>
+<rect x="939" y="1971" width="292" height="74" fill="#f7e1fb"/>
+<path d="M939,2045V1971H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,1971V2045H939" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="951" y="1995" font-size="14" font-weight="700" fill="#4d23cf">restore</text>
+<text x="951" y="2015" font-size="12" fill="#2a1f5e">Then up to 5 tries: ChangeDisplaySettingsExW</text>
+<text x="951" y="2032" font-size="12" fill="#2a1f5e">back to portrait.</text>
+<rect x="506" y="1868" width="24" height="4" fill="#4d23cf"/>
+<rect x="530" y="1863" width="2" height="14" fill="#4d23cf"/>
+<rect x="532" y="1865" width="2" height="10" fill="#4d23cf"/>
+<rect x="534" y="1867" width="2" height="6" fill="#4d23cf"/>
+<rect x="536" y="1869" width="2" height="2" fill="#4d23cf"/>
+<rect x="886" y="1868" width="24" height="4" fill="#4d23cf"/>
+<rect x="910" y="1863" width="2" height="14" fill="#4d23cf"/>
+<rect x="912" y="1865" width="2" height="10" fill="#4d23cf"/>
+<rect x="914" y="1867" width="2" height="6" fill="#4d23cf"/>
+<rect x="916" y="1869" width="2" height="2" fill="#4d23cf"/>
+<rect x="638" y="2226" width="4" height="30" fill="#4d23cf"/>
+<rect x="633" y="2256" width="14" height="2" fill="#4d23cf"/>
+<rect x="635" y="2258" width="10" height="2" fill="#4d23cf"/>
+<rect x="637" y="2260" width="6" height="2" fill="#4d23cf"/>
+<rect x="639" y="2262" width="2" height="2" fill="#4d23cf"/>
+<text x="656" y="2249" font-size="12" fill="#6f6290">started by ② ExoAudioInstallAsync, awaited by ③ ExoAudioEnsureReady</text>
+<rect x="34" y="2272" width="1220" height="226" fill="rgba(77,35,207,.5)"/>
+<rect x="30" y="2268" width="1220" height="226" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="35" y="2273" width="1210" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M53,2282h1.5v1.5h-1.5zM51.5,2283.5h1.5v1.5h-1.5zM53,2283.5h1.5v1.5h-1.5zM57.5,2283.5h1.5v1.5h-1.5zM50,2285h1.5v1.5h-1.5zM51.5,2285h1.5v1.5h-1.5zM53,2285h1.5v1.5h-1.5zM59,2285h1.5v1.5h-1.5zM44,2286.5h1.5v1.5h-1.5zM45.5,2286.5h1.5v1.5h-1.5zM47,2286.5h1.5v1.5h-1.5zM48.5,2286.5h1.5v1.5h-1.5zM50,2286.5h1.5v1.5h-1.5zM51.5,2286.5h1.5v1.5h-1.5zM53,2286.5h1.5v1.5h-1.5zM56,2286.5h1.5v1.5h-1.5zM60.5,2286.5h1.5v1.5h-1.5zM44,2288h1.5v1.5h-1.5zM45.5,2288h1.5v1.5h-1.5zM47,2288h1.5v1.5h-1.5zM48.5,2288h1.5v1.5h-1.5zM50,2288h1.5v1.5h-1.5zM51.5,2288h1.5v1.5h-1.5zM53,2288h1.5v1.5h-1.5zM57.5,2288h1.5v1.5h-1.5zM60.5,2288h1.5v1.5h-1.5zM44,2289.5h1.5v1.5h-1.5zM45.5,2289.5h1.5v1.5h-1.5zM47,2289.5h1.5v1.5h-1.5zM48.5,2289.5h1.5v1.5h-1.5zM50,2289.5h1.5v1.5h-1.5zM51.5,2289.5h1.5v1.5h-1.5zM53,2289.5h1.5v1.5h-1.5zM57.5,2289.5h1.5v1.5h-1.5zM60.5,2289.5h1.5v1.5h-1.5zM44,2291h1.5v1.5h-1.5zM45.5,2291h1.5v1.5h-1.5zM47,2291h1.5v1.5h-1.5zM48.5,2291h1.5v1.5h-1.5zM50,2291h1.5v1.5h-1.5zM51.5,2291h1.5v1.5h-1.5zM53,2291h1.5v1.5h-1.5zM56,2291h1.5v1.5h-1.5zM60.5,2291h1.5v1.5h-1.5zM50,2292.5h1.5v1.5h-1.5zM51.5,2292.5h1.5v1.5h-1.5zM53,2292.5h1.5v1.5h-1.5zM59,2292.5h1.5v1.5h-1.5zM51.5,2294h1.5v1.5h-1.5zM53,2294h1.5v1.5h-1.5zM57.5,2294h1.5v1.5h-1.5zM53,2295.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="64" y="2294" font-size="16" font-weight="700" fill="#4d23cf">⑧ audio</text>
+<text x="140" y="2293" font-size="12" fill="#6f6290">audio_exo.h, its own worker thread</text>
+<rect x="1221" y="2278" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M1226,2283l10,10M1236,2283l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1198" y="2278" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1203" y="2283" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1175" y="2278" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1180" y="2290" width="10" height="2" fill="#4d23cf"/>
+<rect x="35" y="2307" width="1210" height="170" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="36" y="2483" width="61" height="7" fill="#eaa0e8"/>
+<rect x="100" y="2483" width="7" height="7" fill="#ff7fc4"/>
+<rect x="49" y="2321" width="270" height="142" fill="#f7e1fb"/>
+<path d="M49,2463V2321H319" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M319,2321V2463H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="2345" font-size="14" font-weight="700" fill="#4d23cf">InstallAudioExoThreadProc</text>
+<text x="61" y="2365" font-size="12" fill="#2a1f5e">Pin MMDevApi.dll; patch</text>
+<text x="61" y="2382" font-size="12" fill="#2a1f5e">IMMDevice::Activate (slot 3) once,</text>
+<text x="61" y="2399" font-size="12" fill="#2a1f5e">process-wide.</text>
+<rect x="323" y="2390" width="20" height="4" fill="#4d23cf"/>
+<rect x="343" y="2385" width="2" height="14" fill="#4d23cf"/>
+<rect x="345" y="2387" width="2" height="10" fill="#4d23cf"/>
+<rect x="347" y="2389" width="2" height="6" fill="#4d23cf"/>
+<rect x="349" y="2391" width="2" height="2" fill="#4d23cf"/>
+<rect x="353" y="2321" width="270" height="142" fill="#f7e1fb"/>
+<path d="M353,2463V2321H623" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M623,2321V2463H353" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="365" y="2345" font-size="14" font-weight="700" fill="#4d23cf">Hooked_MMDevice_Activate</text>
+<text x="365" y="2365" font-size="12" fill="#2a1f5e">Output devices only: wrap the</text>
+<text x="365" y="2382" font-size="12" fill="#2a1f5e">IAudioClient the game asked for.</text>
+<rect x="627" y="2390" width="20" height="4" fill="#4d23cf"/>
+<rect x="647" y="2385" width="2" height="14" fill="#4d23cf"/>
+<rect x="649" y="2387" width="2" height="10" fill="#4d23cf"/>
+<rect x="651" y="2389" width="2" height="6" fill="#4d23cf"/>
+<rect x="653" y="2391" width="2" height="2" fill="#4d23cf"/>
+<rect x="657" y="2321" width="270" height="142" fill="#f7e1fb"/>
+<path d="M657,2463V2321H927" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M927,2321V2463H657" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="669" y="2345" font-size="14" font-weight="700" fill="#4d23cf">ExoAudioClient</text>
+<rect x="670" y="2359" width="4" height="4" fill="#eaa0e8"/>
+<text x="681" y="2365" font-size="12" fill="#2a1f5e">Initialize: exclusive 48 kHz 16-bit</text>
+<text x="681" y="2382" font-size="12" fill="#2a1f5e">PCM, 4 ms (3–20), alignment retry</text>
+<rect x="670" y="2393" width="4" height="4" fill="#eaa0e8"/>
+<text x="681" y="2399" font-size="12" fill="#2a1f5e">raw_shared: RAW stream option, skips</text>
+<text x="681" y="2416" font-size="12" fill="#2a1f5e">OEM effects</text>
+<rect x="670" y="2427" width="4" height="4" fill="#eaa0e8"/>
+<text x="681" y="2433" font-size="12" fill="#2a1f5e">IsFormatSupported: yes when the device</text>
+<text x="681" y="2450" font-size="12" fill="#2a1f5e">takes 16-bit exclusive</text>
+<rect x="931" y="2390" width="20" height="4" fill="#4d23cf"/>
+<rect x="951" y="2385" width="2" height="14" fill="#4d23cf"/>
+<rect x="953" y="2387" width="2" height="10" fill="#4d23cf"/>
+<rect x="955" y="2389" width="2" height="6" fill="#4d23cf"/>
+<rect x="957" y="2391" width="2" height="2" fill="#4d23cf"/>
+<rect x="961" y="2321" width="270" height="142" fill="#f7e1fb"/>
+<path d="M961,2463V2321H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,2321V2463H961" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="973" y="2345" font-size="14" font-weight="700" fill="#4d23cf">ExoAudioRenderClient</text>
+<rect x="974" y="2359" width="4" height="4" fill="#eaa0e8"/>
+<text x="985" y="2365" font-size="12" fill="#2a1f5e">GetBuffer: a staging buffer in the</text>
+<text x="985" y="2382" font-size="12" fill="#2a1f5e">game's own format</text>
+<rect x="974" y="2393" width="4" height="4" fill="#eaa0e8"/>
+<text x="985" y="2399" font-size="12" fill="#2a1f5e">ReleaseBuffer: SSE2 Float32 / Int32 /</text>
+<text x="985" y="2416" font-size="12" fill="#2a1f5e">Int24 → Int16; MMCSS “Pro Audio”</text>
+<rect x="34" y="2528" width="760" height="247" fill="rgba(77,35,207,.5)"/>
+<rect x="30" y="2524" width="760" height="247" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="35" y="2529" width="750" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M51.5,2538h1.5v1.5h-1.5zM51.5,2539.5h1.5v1.5h-1.5zM50,2541h1.5v1.5h-1.5zM51.5,2541h1.5v1.5h-1.5zM53,2541h1.5v1.5h-1.5zM44,2542.5h1.5v1.5h-1.5zM45.5,2542.5h1.5v1.5h-1.5zM47,2542.5h1.5v1.5h-1.5zM48.5,2542.5h1.5v1.5h-1.5zM50,2542.5h1.5v1.5h-1.5zM51.5,2542.5h1.5v1.5h-1.5zM53,2542.5h1.5v1.5h-1.5zM54.5,2542.5h1.5v1.5h-1.5zM56,2542.5h1.5v1.5h-1.5zM57.5,2542.5h1.5v1.5h-1.5zM59,2542.5h1.5v1.5h-1.5zM45.5,2544h1.5v1.5h-1.5zM47,2544h1.5v1.5h-1.5zM48.5,2544h1.5v1.5h-1.5zM50,2544h1.5v1.5h-1.5zM51.5,2544h1.5v1.5h-1.5zM53,2544h1.5v1.5h-1.5zM54.5,2544h1.5v1.5h-1.5zM56,2544h1.5v1.5h-1.5zM57.5,2544h1.5v1.5h-1.5zM47,2545.5h1.5v1.5h-1.5zM48.5,2545.5h1.5v1.5h-1.5zM50,2545.5h1.5v1.5h-1.5zM51.5,2545.5h1.5v1.5h-1.5zM53,2545.5h1.5v1.5h-1.5zM54.5,2545.5h1.5v1.5h-1.5zM56,2545.5h1.5v1.5h-1.5zM47,2547h1.5v1.5h-1.5zM48.5,2547h1.5v1.5h-1.5zM50,2547h1.5v1.5h-1.5zM53,2547h1.5v1.5h-1.5zM54.5,2547h1.5v1.5h-1.5zM56,2547h1.5v1.5h-1.5zM45.5,2548.5h1.5v1.5h-1.5zM47,2548.5h1.5v1.5h-1.5zM56,2548.5h1.5v1.5h-1.5zM57.5,2548.5h1.5v1.5h-1.5zM45.5,2550h1.5v1.5h-1.5zM57.5,2550h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="64" y="2550" font-size="16" font-weight="700" fill="#4d23cf">v5.3 · 2026-12-09</text>
+<text x="212" y="2549" font-size="12" fill="#6f6290">what the last update changed</text>
+<rect x="761" y="2534" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M766,2539l10,10M776,2539l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="738" y="2534" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="743" y="2539" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="715" y="2534" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="720" y="2546" width="10" height="2" fill="#4d23cf"/>
+<rect x="35" y="2563" width="750" height="191" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="36" y="2760" width="61" height="7" fill="#eaa0e8"/>
+<rect x="100" y="2760" width="7" height="7" fill="#ff7fc4"/>
+<rect x="49" y="2577" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="47" y="2575" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="52" y="2589" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="99" y="2589" font-size="12" fill="#2a1f5e">Default pacing: singularity_tearing 1 → 0 and the JIT delay off. Present(1, 0) + waitable, MaxFrameLatency 1.</text>
+<rect x="49" y="2602" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="47" y="2600" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="52" y="2614" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="99" y="2614" font-size="12" fill="#2a1f5e">Waits are no longer alertable; every initial waitable token is drained.</text>
+<rect x="49" y="2627" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="47" y="2625" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="52" y="2639" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="99" y="2639" font-size="12" fill="#2a1f5e">Z-heal: the shield and a 1 s timer raise the portal again if the game window jumps above it.</text>
+<rect x="49" y="2652" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="47" y="2650" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="52" y="2664" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="99" y="2664" font-size="12" fill="#2a1f5e">Present(DXGI_PRESENT_TEST) asks the portal.</text>
+<rect x="49" y="2677" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="47" y="2675" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="52" y="2689" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="99" y="2689" font-size="12" fill="#2a1f5e">Present failures: tearing falls back to Present(1, 0); OCCLUDED raises the portal; 60 failures hand back to the</text>
+<text x="99" y="2706" font-size="12" fill="#2a1f5e">game's chain.</text>
+<rect x="49" y="2719" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="47" y="2717" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="52" y="2731" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="99" y="2731" font-size="12" fill="#2a1f5e">LogFlush: warnings reach the disk at once; nothing is written during normal play.</text>
+<rect x="820" y="2524" width="430" height="247" fill="#e3e3e3" stroke="#4d23cf" stroke-width="2"/>
+<rect x="825" y="2529" width="420" height="30" fill="#e3e3e3" stroke="#4d23cf" stroke-width="2"/>
+<path d="M840,2538h1.5v1.5h-1.5zM844.5,2538h1.5v1.5h-1.5zM837,2539.5h1.5v1.5h-1.5zM838.5,2539.5h1.5v1.5h-1.5zM840,2539.5h1.5v1.5h-1.5zM841.5,2539.5h1.5v1.5h-1.5zM843,2539.5h1.5v1.5h-1.5zM844.5,2539.5h1.5v1.5h-1.5zM846,2539.5h1.5v1.5h-1.5zM847.5,2539.5h1.5v1.5h-1.5zM835.5,2541h1.5v1.5h-1.5zM837,2541h1.5v1.5h-1.5zM838.5,2541h1.5v1.5h-1.5zM840,2541h1.5v1.5h-1.5zM841.5,2541h1.5v1.5h-1.5zM843,2541h1.5v1.5h-1.5zM844.5,2541h1.5v1.5h-1.5zM846,2541h1.5v1.5h-1.5zM847.5,2541h1.5v1.5h-1.5zM849,2541h1.5v1.5h-1.5zM835.5,2542.5h1.5v1.5h-1.5zM837,2542.5h1.5v1.5h-1.5zM838.5,2542.5h1.5v1.5h-1.5zM846,2542.5h1.5v1.5h-1.5zM847.5,2542.5h1.5v1.5h-1.5zM849,2542.5h1.5v1.5h-1.5zM834,2544h1.5v1.5h-1.5zM835.5,2544h1.5v1.5h-1.5zM837,2544h1.5v1.5h-1.5zM847.5,2544h1.5v1.5h-1.5zM849,2544h1.5v1.5h-1.5zM850.5,2544h1.5v1.5h-1.5zM835.5,2545.5h1.5v1.5h-1.5zM837,2545.5h1.5v1.5h-1.5zM847.5,2545.5h1.5v1.5h-1.5zM849,2545.5h1.5v1.5h-1.5zM835.5,2547h1.5v1.5h-1.5zM837,2547h1.5v1.5h-1.5zM847.5,2547h1.5v1.5h-1.5zM849,2547h1.5v1.5h-1.5zM834,2548.5h1.5v1.5h-1.5zM835.5,2548.5h1.5v1.5h-1.5zM837,2548.5h1.5v1.5h-1.5zM847.5,2548.5h1.5v1.5h-1.5zM849,2548.5h1.5v1.5h-1.5zM850.5,2548.5h1.5v1.5h-1.5zM835.5,2550h1.5v1.5h-1.5zM837,2550h1.5v1.5h-1.5zM838.5,2550h1.5v1.5h-1.5zM846,2550h1.5v1.5h-1.5zM847.5,2550h1.5v1.5h-1.5zM849,2550h1.5v1.5h-1.5zM835.5,2551.5h1.5v1.5h-1.5zM837,2551.5h1.5v1.5h-1.5zM838.5,2551.5h1.5v1.5h-1.5zM840,2551.5h1.5v1.5h-1.5zM841.5,2551.5h1.5v1.5h-1.5zM843,2551.5h1.5v1.5h-1.5zM844.5,2551.5h1.5v1.5h-1.5zM846,2551.5h1.5v1.5h-1.5zM847.5,2551.5h1.5v1.5h-1.5zM849,2551.5h1.5v1.5h-1.5zM837,2553h1.5v1.5h-1.5zM838.5,2553h1.5v1.5h-1.5zM840,2553h1.5v1.5h-1.5zM841.5,2553h1.5v1.5h-1.5zM843,2553h1.5v1.5h-1.5zM844.5,2553h1.5v1.5h-1.5zM846,2553h1.5v1.5h-1.5zM847.5,2553h1.5v1.5h-1.5zM840,2554.5h1.5v1.5h-1.5zM844.5,2554.5h1.5v1.5h-1.5z" fill="#6f6290"/>
+<text x="854" y="2550" font-size="16" font-weight="700" fill="#4d23cf">shared helpers</text>
+<rect x="1221" y="2534" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M1226,2539l10,10M1236,2539l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1198" y="2534" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1203" y="2539" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1175" y="2534" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1180" y="2546" width="10" height="2" fill="#4d23cf"/>
+<rect x="825" y="2563" width="420" height="191" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="826" y="2760" width="61" height="7" fill="#eaa0e8"/>
+<rect x="890" y="2760" width="7" height="7" fill="#ff7fc4"/>
+<text x="839" y="2589" font-size="12" fill="#2a1f5e">RestoreDisplayOrientationOnce · EnsurePortalAboveUnity ·</text>
+<text x="839" y="2606" font-size="12" fill="#2a1f5e">AuditDesktopOverlaps · DetectMonitorRefreshPeriodUs ·</text>
+<text x="839" y="2623" font-size="12" fill="#2a1f5e">RefreshKmtMonitorBinding · CloseKmtAdapter · HighPrecisionDelayUs</text>
+<text x="839" y="2640" font-size="12" fill="#2a1f5e">· CheckTearingSupport · CreateShadowTextureAndSrv ·</text>
+<text x="839" y="2657" font-size="12" fill="#2a1f5e">RebuildCachedBackRtv · ToFlipCompatibleFormat · LogWindowGeometry</text>
+<text x="839" y="2674" font-size="12" fill="#2a1f5e">· LogRaw / LogFlush · zero-CRT memset / memcpy / new / delete</text>
+<rect x="0" y="2801" width="1280" height="40" fill="#f7e1fb"/>
+<rect x="0" y="2801" width="1280" height="2" fill="#4d23cf"/>
+<rect x="8" y="2808" width="92" height="27" fill="#f7e1fb"/>
+<path d="M8,2835V2808H100" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M100,2808V2835H8" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M21.5,2816h1.5v1.5h-1.5zM23,2816h1.5v1.5h-1.5zM29,2816h1.5v1.5h-1.5zM30.5,2816h1.5v1.5h-1.5zM20,2817.5h1.5v1.5h-1.5zM21.5,2817.5h1.5v1.5h-1.5zM23,2817.5h1.5v1.5h-1.5zM24.5,2817.5h1.5v1.5h-1.5zM27.5,2817.5h1.5v1.5h-1.5zM29,2817.5h1.5v1.5h-1.5zM30.5,2817.5h1.5v1.5h-1.5zM32,2817.5h1.5v1.5h-1.5zM20,2819h1.5v1.5h-1.5zM21.5,2819h1.5v1.5h-1.5zM23,2819h1.5v1.5h-1.5zM24.5,2819h1.5v1.5h-1.5zM26,2819h1.5v1.5h-1.5zM27.5,2819h1.5v1.5h-1.5zM29,2819h1.5v1.5h-1.5zM30.5,2819h1.5v1.5h-1.5zM32,2819h1.5v1.5h-1.5zM20,2820.5h1.5v1.5h-1.5zM21.5,2820.5h1.5v1.5h-1.5zM23,2820.5h1.5v1.5h-1.5zM24.5,2820.5h1.5v1.5h-1.5zM26,2820.5h1.5v1.5h-1.5zM27.5,2820.5h1.5v1.5h-1.5zM29,2820.5h1.5v1.5h-1.5zM30.5,2820.5h1.5v1.5h-1.5zM32,2820.5h1.5v1.5h-1.5zM21.5,2822h1.5v1.5h-1.5zM23,2822h1.5v1.5h-1.5zM24.5,2822h1.5v1.5h-1.5zM26,2822h1.5v1.5h-1.5zM27.5,2822h1.5v1.5h-1.5zM29,2822h1.5v1.5h-1.5zM30.5,2822h1.5v1.5h-1.5zM23,2823.5h1.5v1.5h-1.5zM24.5,2823.5h1.5v1.5h-1.5zM26,2823.5h1.5v1.5h-1.5zM27.5,2823.5h1.5v1.5h-1.5zM29,2823.5h1.5v1.5h-1.5zM24.5,2825h1.5v1.5h-1.5zM26,2825h1.5v1.5h-1.5zM27.5,2825h1.5v1.5h-1.5zM26,2826.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="40" y="2827" font-size="12" font-weight="700" fill="#4d23cf">start</text>
+<rect x="110" y="2808" width="130" height="27" fill="#ffffff"/>
+<path d="M110,2835V2808H240" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M240,2808V2835H110" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<text x="122" y="2827" font-size="12" font-weight="700" fill="#4d23cf">dxgi.dll</text>
+<rect x="248" y="2808" width="170" height="27" fill="#f7e1fb"/>
+<path d="M248,2835V2808H418" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M418,2808V2835H248" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="260" y="2827" font-size="12" fill="#6f6290">singularity_watchdog.exe</text>
+<rect x="1220" y="2808" width="52" height="27" fill="#f7e1fb"/>
+<path d="M1220,2835V2808H1272" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M1272,2808V2835H1220" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<text x="1246" y="2827" font-size="12" text-anchor="middle" fill="#4d23cf">v5.3</text>
+</svg>

@@ -1,0 +1,403 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="2121" viewBox="0 0 1280 2121" font-family="PixelM, 'Microsoft YaHei UI', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif"><style>@font-face{font-family:PixelM;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:PixelM;font-weight:700;src:url(data:font/woff2;base64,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) format('woff2')}</style>
+<rect x="0" y="0" width="1280" height="2121" fill="#f9e3ff"/>
+<rect x="915" y="14" width="40" height="10" fill="#fff6ff"/>
+<rect x="905" y="24" width="65" height="10" fill="#fff6ff"/>
+<rect x="900" y="34" width="90" height="10" fill="#fff6ff"/>
+<rect x="920" y="44" width="45" height="5" fill="#fff6ff"/>
+<rect x="1139" y="70" width="24" height="6" fill="#fff6ff"/>
+<rect x="1133" y="76" width="39" height="6" fill="#fff6ff"/>
+<rect x="1130" y="82" width="54" height="6" fill="#fff6ff"/>
+<rect x="1142" y="88" width="27" height="3" fill="#fff6ff"/>
+<rect x="632" y="1991" width="32" height="8" fill="#fff6ff"/>
+<rect x="624" y="1999" width="52" height="8" fill="#fff6ff"/>
+<rect x="620" y="2007" width="72" height="8" fill="#fff6ff"/>
+<rect x="636" y="2015" width="36" height="4" fill="#fff6ff"/>
+<rect x="69" y="2021" width="24" height="6" fill="#fff6ff"/>
+<rect x="63" y="2027" width="39" height="6" fill="#fff6ff"/>
+<rect x="60" y="2033" width="54" height="6" fill="#fff6ff"/>
+<rect x="72" y="2039" width="27" height="3" fill="#fff6ff"/>
+<rect x="1220" y="34" width="2" height="14" fill="#ffffff"/>
+<rect x="1214" y="40" width="14" height="2" fill="#ffffff"/>
+<rect x="860" y="90" width="2" height="14" fill="#ffffff"/>
+<rect x="854" y="96" width="14" height="2" fill="#ffffff"/>
+<rect x="640" y="2045" width="2" height="14" fill="#ffffff"/>
+<rect x="634" y="2051" width="14" height="2" fill="#ffffff"/>
+<rect x="1200" y="1965" width="2" height="14" fill="#ffffff"/>
+<rect x="1194" y="1971" width="14" height="2" fill="#ffffff"/>
+<text x="43" y="59" font-size="28" font-weight="700" fill="#eaa0e8">已经装好 amdaemon + MaiChartManager + AquaMai 那一套？</text>
+<text x="40" y="56" font-size="28" font-weight="700" fill="#4d23cf">已经装好 amdaemon + MaiChartManager + AquaMai 那一套？</text>
+<rect x="40" y="70" width="442" height="22" fill="#fffb83"/>
+<text x="48" y="86" font-size="12" fill="#2a1f5e">一样都不用动，把 EXOSKELETON 加进去：放三个文件、改四处设置、看一行日志</text>
+<rect x="40" y="116" width="560" height="84" fill="#cdecfd"/>
+<path d="M40,200V116H600" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M600,116V200H40" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M54,130h2v2h-2zM56,130h2v2h-2zM58,130h2v2h-2zM60,130h2v2h-2zM54,132h2v2h-2zM60,132h2v2h-2zM62,132h2v2h-2zM64,132h2v2h-2zM66,132h2v2h-2zM68,132h2v2h-2zM70,132h2v2h-2zM72,132h2v2h-2zM74,132h2v2h-2zM54,134h2v2h-2zM74,134h2v2h-2zM54,136h2v2h-2zM56,136h2v2h-2zM58,136h2v2h-2zM60,136h2v2h-2zM62,136h2v2h-2zM64,136h2v2h-2zM66,136h2v2h-2zM68,136h2v2h-2zM70,136h2v2h-2zM72,136h2v2h-2zM74,136h2v2h-2zM54,138h2v2h-2zM74,138h2v2h-2zM54,140h2v2h-2zM74,140h2v2h-2zM54,142h2v2h-2zM74,142h2v2h-2zM54,144h2v2h-2zM74,144h2v2h-2zM54,146h2v2h-2zM56,146h2v2h-2zM58,146h2v2h-2zM60,146h2v2h-2zM62,146h2v2h-2zM64,146h2v2h-2zM66,146h2v2h-2zM68,146h2v2h-2zM70,146h2v2h-2zM72,146h2v2h-2zM74,146h2v2h-2z" fill="#4d23cf"/>
+<text x="88" y="146" font-size="16" font-weight="700" fill="#4d23cf">你现在的这一套</text>
+<text x="88" y="168" font-size="12" fill="#2a1f5e">start.bat 先用 inject + mai2hook 拉起 amdaemon，再开 Sinmai.exe，里面跑着</text>
+<text x="88" y="185" font-size="12" fill="#2a1f5e">MelonLoader + AquaMai（+ MuMod）。谱面和 Mod 用 MaiChartManager 管。这些全都不用改。</text>
+<rect x="684" y="120" width="560" height="125" fill="rgba(77,35,207,.5)"/>
+<rect x="680" y="116" width="560" height="125" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="684" y="120" width="552" height="24" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M692,127h1v1h-1zM693,127h1v1h-1zM697,127h1v1h-1zM698,127h1v1h-1zM691,128h1v1h-1zM692,128h1v1h-1zM693,128h1v1h-1zM694,128h1v1h-1zM696,128h1v1h-1zM697,128h1v1h-1zM698,128h1v1h-1zM699,128h1v1h-1zM691,129h1v1h-1zM692,129h1v1h-1zM693,129h1v1h-1zM694,129h1v1h-1zM695,129h1v1h-1zM696,129h1v1h-1zM697,129h1v1h-1zM698,129h1v1h-1zM699,129h1v1h-1zM691,130h1v1h-1zM692,130h1v1h-1zM693,130h1v1h-1zM694,130h1v1h-1zM695,130h1v1h-1zM696,130h1v1h-1zM697,130h1v1h-1zM698,130h1v1h-1zM699,130h1v1h-1zM692,131h1v1h-1zM693,131h1v1h-1zM694,131h1v1h-1zM695,131h1v1h-1zM696,131h1v1h-1zM697,131h1v1h-1zM698,131h1v1h-1zM693,132h1v1h-1zM694,132h1v1h-1zM695,132h1v1h-1zM696,132h1v1h-1zM697,132h1v1h-1zM694,133h1v1h-1zM695,133h1v1h-1zM696,133h1v1h-1zM695,134h1v1h-1z" fill="#ff7fc4"/>
+<text x="706" y="137" font-size="12" font-weight="700" fill="#4d23cf">start.bat</text>
+<rect x="684" y="147" width="552" height="90" fill="#ffffff" stroke="#4d23cf" stroke-width="2"/>
+<text x="718" y="175" font-size="12" fill="#4d23cf">start /min inject -d -k mai2hook.dll amdaemon.exe ...</text>
+<text x="706" y="175" font-size="12" font-weight="700" text-anchor="end" fill="#48b75d"></text>
+<rect x="692" y="181" width="536" height="22" fill="#fffb83"/>
+<text x="718" y="197" font-size="12" font-weight="700" fill="#4d23cf">sinmai.exe -monitor 2</text>
+<text x="706" y="197" font-size="12" font-weight="700" text-anchor="end" fill="#48b75d"></text>
+<text x="718" y="219" font-size="12" fill="#4d23cf">taskkill /f /im amdaemon.exe</text>
+<text x="706" y="219" font-size="12" font-weight="700" text-anchor="end" fill="#48b75d"></text>
+<text x="684" y="263" font-size="12" fill="#6f6290">第 4 步还会用到这个 -monitor 编号</text>
+<path d="M604,144H674" fill="none" stroke="#4d23cf" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="98" y="204" width="4" height="30" fill="#4d23cf"/>
+<rect x="93" y="234" width="14" height="2" fill="#4d23cf"/>
+<rect x="95" y="236" width="10" height="2" fill="#4d23cf"/>
+<rect x="97" y="238" width="6" height="2" fill="#4d23cf"/>
+<rect x="99" y="240" width="2" height="2" fill="#4d23cf"/>
+<rect x="40" y="246" width="560" height="67" fill="#f7e1fb"/>
+<path d="M40,313V246H600" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M600,246V313H40" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="52" y="258" width="24" height="24" fill="#4d23cf"/>
+<path d="M52,282V258H76" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M76,258V282H52" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="64" y="276" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="88" y="276" font-size="16" font-weight="700" fill="#4d23cf">先关掉游戏和 amdaemon</text>
+<text x="88" y="298" font-size="12" fill="#2a1f5e">dxgi.dll 只在 Sinmai.exe 启动时加载。</text>
+<rect x="98" y="317" width="4" height="30" fill="#4d23cf"/>
+<rect x="93" y="347" width="14" height="2" fill="#4d23cf"/>
+<rect x="95" y="349" width="10" height="2" fill="#4d23cf"/>
+<rect x="97" y="351" width="6" height="2" fill="#4d23cf"/>
+<rect x="99" y="353" width="2" height="2" fill="#4d23cf"/>
+<rect x="44" y="363" width="560" height="139" fill="rgba(77,35,207,.5)"/>
+<rect x="40" y="359" width="560" height="139" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="44" y="363" width="552" height="24" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M52,370h1v1h-1zM53,370h1v1h-1zM57,370h1v1h-1zM58,370h1v1h-1zM51,371h1v1h-1zM52,371h1v1h-1zM53,371h1v1h-1zM54,371h1v1h-1zM56,371h1v1h-1zM57,371h1v1h-1zM58,371h1v1h-1zM59,371h1v1h-1zM51,372h1v1h-1zM52,372h1v1h-1zM53,372h1v1h-1zM54,372h1v1h-1zM55,372h1v1h-1zM56,372h1v1h-1zM57,372h1v1h-1zM58,372h1v1h-1zM59,372h1v1h-1zM51,373h1v1h-1zM52,373h1v1h-1zM53,373h1v1h-1zM54,373h1v1h-1zM55,373h1v1h-1zM56,373h1v1h-1zM57,373h1v1h-1zM58,373h1v1h-1zM59,373h1v1h-1zM52,374h1v1h-1zM53,374h1v1h-1zM54,374h1v1h-1zM55,374h1v1h-1zM56,374h1v1h-1zM57,374h1v1h-1zM58,374h1v1h-1zM53,375h1v1h-1zM54,375h1v1h-1zM55,375h1v1h-1zM56,375h1v1h-1zM57,375h1v1h-1zM54,376h1v1h-1zM55,376h1v1h-1zM56,376h1v1h-1zM55,377h1v1h-1z" fill="#ff7fc4"/>
+<text x="66" y="380" font-size="12" font-weight="700" fill="#4d23cf">?</text>
+<rect x="44" y="390" width="552" height="104" fill="#fdf1ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="58" y="404" width="34" height="34" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="75" y="428" font-size="24" font-weight="700" text-anchor="middle" fill="#4d23cf">?</text>
+<text x="108" y="418" font-size="14" font-weight="700" fill="#4d23cf">Sinmai.exe 旁边已经有一个 dxgi.dll 了？（ReShade、旧补丁、别的覆盖</text>
+<text x="108" y="437" font-size="14" font-weight="700" fill="#4d23cf">层）</text>
+<rect x="512" y="458" width="74" height="26" fill="#f7e1fb"/>
+<path d="M512,484V458H586" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M586,458V484H512" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="549" y="476" font-size="12" font-weight="700" text-anchor="middle" fill="#4d23cf">是</text>
+<rect x="428" y="458" width="74" height="26" fill="#f7e1fb"/>
+<path d="M428,484V458H502" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M502,458V484H428" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="465" y="476" font-size="12" font-weight="700" text-anchor="middle" fill="#4d23cf">否</text>
+<rect x="680" y="359" width="560" height="67" fill="#f7e1fb"/>
+<path d="M680,426V359H1240" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1240,359V426H680" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="694" y="389" font-size="16" font-weight="700" fill="#4d23cf">把它改名成 dxgi.dll.bak</text>
+<text x="694" y="411" font-size="12" fill="#2a1f5e">游戏目录里只能有一个 dxgi.dll 生效。想撤销就改回来。</text>
+<path d="M604,409 L668,409" fill="none" stroke="#4d23cf" stroke-width="4"/>
+<rect x="668" y="402" width="2" height="14" fill="#4d23cf"/>
+<rect x="670" y="404" width="2" height="10" fill="#4d23cf"/>
+<rect x="672" y="406" width="2" height="6" fill="#4d23cf"/>
+<rect x="674" y="408" width="2" height="2" fill="#4d23cf"/>
+<text x="640" y="401" font-size="12" font-weight="700" text-anchor="middle" fill="#4d23cf">是</text>
+<rect x="98" y="502" width="4" height="30" fill="#4d23cf"/>
+<rect x="93" y="532" width="14" height="2" fill="#4d23cf"/>
+<rect x="95" y="534" width="10" height="2" fill="#4d23cf"/>
+<rect x="97" y="536" width="6" height="2" fill="#4d23cf"/>
+<rect x="99" y="538" width="2" height="2" fill="#4d23cf"/>
+<text x="114" y="526" font-size="12" font-weight="700" fill="#6f6290">否</text>
+<rect x="40" y="544" width="560" height="84" fill="#f7e1fb"/>
+<path d="M40,628V544H600" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M600,544V628H40" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="52" y="556" width="24" height="24" fill="#4d23cf"/>
+<path d="M52,580V556H76" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M76,556V580H52" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="64" y="574" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<text x="88" y="574" font-size="16" font-weight="700" fill="#4d23cf">把三个文件放到 Sinmai.exe 旁边</text>
+<text x="88" y="596" font-size="12" fill="#2a1f5e">从 Release 压缩包里拿。MelonLoader 的 version.dll 和 dobby.dll 照旧；amdaemon、</text>
+<text x="88" y="613" font-size="12" fill="#2a1f5e">mai2hook、segatools 一个都不碰。</text>
+<rect x="684" y="548" width="560" height="213" fill="rgba(77,35,207,.5)"/>
+<rect x="680" y="544" width="560" height="213" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="684" y="548" width="552" height="24" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M692,555h1v1h-1zM693,555h1v1h-1zM697,555h1v1h-1zM698,555h1v1h-1zM691,556h1v1h-1zM692,556h1v1h-1zM693,556h1v1h-1zM694,556h1v1h-1zM696,556h1v1h-1zM697,556h1v1h-1zM698,556h1v1h-1zM699,556h1v1h-1zM691,557h1v1h-1zM692,557h1v1h-1zM693,557h1v1h-1zM694,557h1v1h-1zM695,557h1v1h-1zM696,557h1v1h-1zM697,557h1v1h-1zM698,557h1v1h-1zM699,557h1v1h-1zM691,558h1v1h-1zM692,558h1v1h-1zM693,558h1v1h-1zM694,558h1v1h-1zM695,558h1v1h-1zM696,558h1v1h-1zM697,558h1v1h-1zM698,558h1v1h-1zM699,558h1v1h-1zM692,559h1v1h-1zM693,559h1v1h-1zM694,559h1v1h-1zM695,559h1v1h-1zM696,559h1v1h-1zM697,559h1v1h-1zM698,559h1v1h-1zM693,560h1v1h-1zM694,560h1v1h-1zM695,560h1v1h-1zM696,560h1v1h-1zM697,560h1v1h-1zM694,561h1v1h-1zM695,561h1v1h-1zM696,561h1v1h-1zM695,562h1v1h-1z" fill="#ff7fc4"/>
+<text x="706" y="565" font-size="12" font-weight="700" fill="#4d23cf">Package\</text>
+<rect x="684" y="575" width="552" height="178" fill="#ffffff" stroke="#4d23cf" stroke-width="2"/>
+<text x="718" y="603" font-size="12" fill="#4d23cf">Sinmai.exe</text>
+<text x="706" y="603" font-size="12" font-weight="700" text-anchor="end" fill="#48b75d"></text>
+<text x="718" y="625" font-size="12" fill="#6f6290">version.dll   MelonLoader</text>
+<text x="706" y="625" font-size="12" font-weight="700" text-anchor="end" fill="#48b75d"></text>
+<text x="718" y="647" font-size="12" fill="#6f6290">dobby.dll     MelonLoader</text>
+<text x="706" y="647" font-size="12" font-weight="700" text-anchor="end" fill="#48b75d"></text>
+<text x="718" y="669" font-size="12" fill="#6f6290">Mods\AquaMai.dll</text>
+<text x="706" y="669" font-size="12" font-weight="700" text-anchor="end" fill="#48b75d"></text>
+<rect x="1182" y="679" width="28" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="1180" y="677" width="28" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="1185" y="691" font-size="12" font-weight="700" fill="#4d23cf">NEW</text>
+<text x="718" y="691" font-size="12" font-weight="700" fill="#4d23cf">dxgi.dll</text>
+<text x="706" y="691" font-size="12" font-weight="700" text-anchor="end" fill="#48b75d">+</text>
+<rect x="1182" y="701" width="28" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="1180" y="699" width="28" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="1185" y="713" font-size="12" font-weight="700" fill="#4d23cf">NEW</text>
+<text x="718" y="713" font-size="12" font-weight="700" fill="#4d23cf">singularity_watchdog.exe</text>
+<text x="706" y="713" font-size="12" font-weight="700" text-anchor="end" fill="#48b75d">+</text>
+<rect x="1182" y="723" width="28" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="1180" y="721" width="28" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="1185" y="735" font-size="12" font-weight="700" fill="#4d23cf">NEW</text>
+<text x="718" y="735" font-size="12" font-weight="700" fill="#4d23cf">SinmaiFlip.ini</text>
+<text x="706" y="735" font-size="12" font-weight="700" text-anchor="end" fill="#48b75d">+</text>
+<path d="M604,572H674" fill="none" stroke="#4d23cf" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="98" y="632" width="4" height="143" fill="#4d23cf"/>
+<rect x="93" y="775" width="14" height="2" fill="#4d23cf"/>
+<rect x="95" y="777" width="10" height="2" fill="#4d23cf"/>
+<rect x="97" y="779" width="6" height="2" fill="#4d23cf"/>
+<rect x="99" y="781" width="2" height="2" fill="#4d23cf"/>
+<rect x="44" y="791" width="560" height="137" fill="rgba(77,35,207,.5)"/>
+<rect x="40" y="787" width="560" height="137" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="44" y="791" width="552" height="24" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M52,798h1v1h-1zM53,798h1v1h-1zM57,798h1v1h-1zM58,798h1v1h-1zM51,799h1v1h-1zM52,799h1v1h-1zM53,799h1v1h-1zM54,799h1v1h-1zM56,799h1v1h-1zM57,799h1v1h-1zM58,799h1v1h-1zM59,799h1v1h-1zM51,800h1v1h-1zM52,800h1v1h-1zM53,800h1v1h-1zM54,800h1v1h-1zM55,800h1v1h-1zM56,800h1v1h-1zM57,800h1v1h-1zM58,800h1v1h-1zM59,800h1v1h-1zM51,801h1v1h-1zM52,801h1v1h-1zM53,801h1v1h-1zM54,801h1v1h-1zM55,801h1v1h-1zM56,801h1v1h-1zM57,801h1v1h-1zM58,801h1v1h-1zM59,801h1v1h-1zM52,802h1v1h-1zM53,802h1v1h-1zM54,802h1v1h-1zM55,802h1v1h-1zM56,802h1v1h-1zM57,802h1v1h-1zM58,802h1v1h-1zM53,803h1v1h-1zM54,803h1v1h-1zM55,803h1v1h-1zM56,803h1v1h-1zM57,803h1v1h-1zM54,804h1v1h-1zM55,804h1v1h-1zM56,804h1v1h-1zM55,805h1v1h-1z" fill="#ff7fc4"/>
+<text x="66" y="808" font-size="12" font-weight="700" fill="#4d23cf">?</text>
+<rect x="44" y="818" width="552" height="102" fill="#fdf1ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="58" y="832" width="34" height="34" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="75" y="856" font-size="24" font-weight="700" text-anchor="middle" fill="#4d23cf">?</text>
+<text x="108" y="846" font-size="14" font-weight="700" fill="#4d23cf">Windows 显示设置里，这块屏转成竖屏了吗（90° 或 270°）？</text>
+<rect x="512" y="884" width="74" height="26" fill="#f7e1fb"/>
+<path d="M512,910V884H586" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M586,884V910H512" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="549" y="902" font-size="12" font-weight="700" text-anchor="middle" fill="#4d23cf">否</text>
+<rect x="428" y="884" width="74" height="26" fill="#f7e1fb"/>
+<path d="M428,910V884H502" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M502,884V910H428" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="465" y="902" font-size="12" font-weight="700" text-anchor="middle" fill="#4d23cf">是</text>
+<rect x="680" y="787" width="560" height="67" fill="#f7e1fb"/>
+<path d="M680,854V787H1240" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1240,787V854H680" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="694" y="817" font-size="16" font-weight="700" fill="#4d23cf">那就没什么要转的</text>
+<text x="694" y="839" font-size="12" fill="#2a1f5e">传送门这一步会跳过，日志写“not portrait”。游戏照样跑在升级后的翻转模型交换链上。</text>
+<path d="M604,837 L668,837" fill="none" stroke="#4d23cf" stroke-width="4"/>
+<rect x="668" y="830" width="2" height="14" fill="#4d23cf"/>
+<rect x="670" y="832" width="2" height="10" fill="#4d23cf"/>
+<rect x="672" y="834" width="2" height="6" fill="#4d23cf"/>
+<rect x="674" y="836" width="2" height="2" fill="#4d23cf"/>
+<text x="640" y="829" font-size="12" font-weight="700" text-anchor="middle" fill="#4d23cf">否</text>
+<rect x="98" y="928" width="4" height="30" fill="#4d23cf"/>
+<rect x="93" y="958" width="14" height="2" fill="#4d23cf"/>
+<rect x="95" y="960" width="10" height="2" fill="#4d23cf"/>
+<rect x="97" y="962" width="6" height="2" fill="#4d23cf"/>
+<rect x="99" y="964" width="2" height="2" fill="#4d23cf"/>
+<text x="114" y="952" font-size="12" font-weight="700" fill="#6f6290">是</text>
+<rect x="40" y="970" width="560" height="84" fill="#f7e1fb"/>
+<path d="M40,1054V970H600" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M600,970V1054H40" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="52" y="982" width="24" height="24" fill="#4d23cf"/>
+<path d="M52,1006V982H76" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M76,982V1006H52" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="64" y="1000" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="88" y="1000" font-size="16" font-weight="700" fill="#4d23cf">AquaMai：全屏窗口，分辨率等于屏幕</text>
+<text x="88" y="1022" font-size="12" fill="#2a1f5e">EXOSKELETON 只接管窗口模式的交换链，而且按像素 1:1 旋转，所以游戏的渲染分辨率必须正</text>
+<text x="88" y="1039" font-size="12" fill="#2a1f5e">好是竖屏分辨率。独占全屏会被原样放行，等于没装。</text>
+<rect x="684" y="974" width="560" height="169" fill="rgba(77,35,207,.5)"/>
+<rect x="680" y="970" width="560" height="169" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="684" y="974" width="552" height="24" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M692,981h1v1h-1zM693,981h1v1h-1zM697,981h1v1h-1zM698,981h1v1h-1zM691,982h1v1h-1zM692,982h1v1h-1zM693,982h1v1h-1zM694,982h1v1h-1zM696,982h1v1h-1zM697,982h1v1h-1zM698,982h1v1h-1zM699,982h1v1h-1zM691,983h1v1h-1zM692,983h1v1h-1zM693,983h1v1h-1zM694,983h1v1h-1zM695,983h1v1h-1zM696,983h1v1h-1zM697,983h1v1h-1zM698,983h1v1h-1zM699,983h1v1h-1zM691,984h1v1h-1zM692,984h1v1h-1zM693,984h1v1h-1zM694,984h1v1h-1zM695,984h1v1h-1zM696,984h1v1h-1zM697,984h1v1h-1zM698,984h1v1h-1zM699,984h1v1h-1zM692,985h1v1h-1zM693,985h1v1h-1zM694,985h1v1h-1zM695,985h1v1h-1zM696,985h1v1h-1zM697,985h1v1h-1zM698,985h1v1h-1zM693,986h1v1h-1zM694,986h1v1h-1zM695,986h1v1h-1zM696,986h1v1h-1zM697,986h1v1h-1zM694,987h1v1h-1zM695,987h1v1h-1zM696,987h1v1h-1zM695,988h1v1h-1z" fill="#ff7fc4"/>
+<text x="706" y="991" font-size="12" font-weight="700" fill="#4d23cf">AquaMai.toml</text>
+<rect x="684" y="1001" width="552" height="134" fill="#ffffff" stroke="#4d23cf" stroke-width="2"/>
+<text x="718" y="1029" font-size="12" fill="#4d23cf">[GameSystem.Window]</text>
+<text x="706" y="1029" font-size="12" font-weight="700" text-anchor="end" fill="#48b75d"></text>
+<rect x="692" y="1035" width="536" height="22" fill="#fffb83"/>
+<text x="718" y="1051" font-size="12" font-weight="700" fill="#4d23cf">Windowed = false</text>
+<text x="706" y="1051" font-size="12" font-weight="700" text-anchor="end" fill="#48b75d"></text>
+<rect x="692" y="1057" width="536" height="22" fill="#fffb83"/>
+<text x="718" y="1073" font-size="12" font-weight="700" fill="#4d23cf">Width = 2160      ## 你的屏幕，竖着量</text>
+<text x="706" y="1073" font-size="12" font-weight="700" text-anchor="end" fill="#48b75d"></text>
+<rect x="692" y="1079" width="536" height="22" fill="#fffb83"/>
+<text x="718" y="1095" font-size="12" font-weight="700" fill="#4d23cf">Height = 3840</text>
+<text x="706" y="1095" font-size="12" font-weight="700" text-anchor="end" fill="#48b75d"></text>
+<text x="718" y="1117" font-size="12" fill="#6f6290">#ExclusiveFullscreen = false</text>
+<text x="706" y="1117" font-size="12" font-weight="700" text-anchor="end" fill="#48b75d"></text>
+<text x="684" y="1161" font-size="12" fill="#6f6290">在 Sinmai.exe 旁边；用 MaiChartManager 的 AquaMai 设置改也是同几项</text>
+<path d="M604,998H674" fill="none" stroke="#4d23cf" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="98" y="1058" width="4" height="30" fill="#4d23cf"/>
+<rect x="93" y="1088" width="14" height="2" fill="#4d23cf"/>
+<rect x="95" y="1090" width="10" height="2" fill="#4d23cf"/>
+<rect x="97" y="1092" width="6" height="2" fill="#4d23cf"/>
+<rect x="99" y="1094" width="2" height="2" fill="#4d23cf"/>
+<rect x="40" y="1100" width="560" height="67" fill="#f7e1fb"/>
+<path d="M40,1167V1100H600" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M600,1100V1167H40" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="52" y="1112" width="24" height="24" fill="#4d23cf"/>
+<path d="M52,1136V1112H76" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M76,1112V1136H52" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="64" y="1130" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
+<text x="88" y="1130" font-size="16" font-weight="700" fill="#4d23cf">让 -monitor 指向竖屏</text>
+<text x="88" y="1152" font-size="12" fill="#2a1f5e">start.bat 里 sinmai.exe -monitor N，N 是那块竖屏，从 1 开始数。</text>
+<rect x="98" y="1171" width="4" height="30" fill="#4d23cf"/>
+<rect x="93" y="1201" width="14" height="2" fill="#4d23cf"/>
+<rect x="95" y="1203" width="10" height="2" fill="#4d23cf"/>
+<rect x="97" y="1205" width="6" height="2" fill="#4d23cf"/>
+<rect x="99" y="1207" width="2" height="2" fill="#4d23cf"/>
+<rect x="44" y="1217" width="560" height="139" fill="rgba(77,35,207,.5)"/>
+<rect x="40" y="1213" width="560" height="139" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="44" y="1217" width="552" height="24" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M52,1224h1v1h-1zM53,1224h1v1h-1zM57,1224h1v1h-1zM58,1224h1v1h-1zM51,1225h1v1h-1zM52,1225h1v1h-1zM53,1225h1v1h-1zM54,1225h1v1h-1zM56,1225h1v1h-1zM57,1225h1v1h-1zM58,1225h1v1h-1zM59,1225h1v1h-1zM51,1226h1v1h-1zM52,1226h1v1h-1zM53,1226h1v1h-1zM54,1226h1v1h-1zM55,1226h1v1h-1zM56,1226h1v1h-1zM57,1226h1v1h-1zM58,1226h1v1h-1zM59,1226h1v1h-1zM51,1227h1v1h-1zM52,1227h1v1h-1zM53,1227h1v1h-1zM54,1227h1v1h-1zM55,1227h1v1h-1zM56,1227h1v1h-1zM57,1227h1v1h-1zM58,1227h1v1h-1zM59,1227h1v1h-1zM52,1228h1v1h-1zM53,1228h1v1h-1zM54,1228h1v1h-1zM55,1228h1v1h-1zM56,1228h1v1h-1zM57,1228h1v1h-1zM58,1228h1v1h-1zM53,1229h1v1h-1zM54,1229h1v1h-1zM55,1229h1v1h-1zM56,1229h1v1h-1zM57,1229h1v1h-1zM54,1230h1v1h-1zM55,1230h1v1h-1zM56,1230h1v1h-1zM55,1231h1v1h-1z" fill="#ff7fc4"/>
+<text x="66" y="1234" font-size="12" font-weight="700" fill="#4d23cf">?</text>
+<rect x="44" y="1244" width="552" height="104" fill="#fdf1ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="58" y="1258" width="34" height="34" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="75" y="1282" font-size="24" font-weight="700" text-anchor="middle" fill="#4d23cf">?</text>
+<text x="108" y="1272" font-size="14" font-weight="700" fill="#4d23cf">AquaMai 已经独占声卡了吗？（[GameSystem.Sound] EnableExclusive =</text>
+<text x="108" y="1291" font-size="14" font-weight="700" fill="#4d23cf">true）</text>
+<rect x="512" y="1312" width="74" height="26" fill="#f7e1fb"/>
+<path d="M512,1338V1312H586" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M586,1312V1338H512" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="549" y="1330" font-size="12" font-weight="700" text-anchor="middle" fill="#4d23cf">是</text>
+<rect x="428" y="1312" width="74" height="26" fill="#f7e1fb"/>
+<path d="M428,1338V1312H502" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M502,1312V1338H428" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="465" y="1330" font-size="12" font-weight="700" text-anchor="middle" fill="#4d23cf">否</text>
+<rect x="684" y="1217" width="560" height="103" fill="rgba(77,35,207,.5)"/>
+<rect x="680" y="1213" width="560" height="103" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="684" y="1217" width="552" height="24" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M692,1224h1v1h-1zM693,1224h1v1h-1zM697,1224h1v1h-1zM698,1224h1v1h-1zM691,1225h1v1h-1zM692,1225h1v1h-1zM693,1225h1v1h-1zM694,1225h1v1h-1zM696,1225h1v1h-1zM697,1225h1v1h-1zM698,1225h1v1h-1zM699,1225h1v1h-1zM691,1226h1v1h-1zM692,1226h1v1h-1zM693,1226h1v1h-1zM694,1226h1v1h-1zM695,1226h1v1h-1zM696,1226h1v1h-1zM697,1226h1v1h-1zM698,1226h1v1h-1zM699,1226h1v1h-1zM691,1227h1v1h-1zM692,1227h1v1h-1zM693,1227h1v1h-1zM694,1227h1v1h-1zM695,1227h1v1h-1zM696,1227h1v1h-1zM697,1227h1v1h-1zM698,1227h1v1h-1zM699,1227h1v1h-1zM692,1228h1v1h-1zM693,1228h1v1h-1zM694,1228h1v1h-1zM695,1228h1v1h-1zM696,1228h1v1h-1zM697,1228h1v1h-1zM698,1228h1v1h-1zM693,1229h1v1h-1zM694,1229h1v1h-1zM695,1229h1v1h-1zM696,1229h1v1h-1zM697,1229h1v1h-1zM694,1230h1v1h-1zM695,1230h1v1h-1zM696,1230h1v1h-1zM695,1231h1v1h-1z" fill="#ff7fc4"/>
+<text x="706" y="1234" font-size="12" font-weight="700" fill="#4d23cf">SinmaiFlip.ini</text>
+<rect x="684" y="1244" width="552" height="68" fill="#ffffff" stroke="#4d23cf" stroke-width="2"/>
+<text x="718" y="1272" font-size="12" fill="#4d23cf">[SinmaiFlip]</text>
+<text x="706" y="1272" font-size="12" font-weight="700" text-anchor="end" fill="#48b75d"></text>
+<rect x="692" y="1278" width="536" height="22" fill="#fffb83"/>
+<text x="718" y="1294" font-size="12" font-weight="700" fill="#4d23cf">audio_mode=off</text>
+<text x="706" y="1294" font-size="12" font-weight="700" text-anchor="end" fill="#48b75d"></text>
+<text x="684" y="1338" font-size="12" fill="#6f6290">一块声卡只留一个主人。选“否”就保持 audio_mode=exclusive：48 kHz、16-bit、4 ms</text>
+<path d="M604,1263 L668,1263" fill="none" stroke="#4d23cf" stroke-width="4"/>
+<rect x="668" y="1256" width="2" height="14" fill="#4d23cf"/>
+<rect x="670" y="1258" width="2" height="10" fill="#4d23cf"/>
+<rect x="672" y="1260" width="2" height="6" fill="#4d23cf"/>
+<rect x="674" y="1262" width="2" height="2" fill="#4d23cf"/>
+<text x="640" y="1255" font-size="12" font-weight="700" text-anchor="middle" fill="#4d23cf">是</text>
+<rect x="98" y="1356" width="4" height="30" fill="#4d23cf"/>
+<rect x="93" y="1386" width="14" height="2" fill="#4d23cf"/>
+<rect x="95" y="1388" width="10" height="2" fill="#4d23cf"/>
+<rect x="97" y="1390" width="6" height="2" fill="#4d23cf"/>
+<rect x="99" y="1392" width="2" height="2" fill="#4d23cf"/>
+<text x="114" y="1380" font-size="12" font-weight="700" fill="#6f6290">否</text>
+<rect x="40" y="1398" width="560" height="84" fill="#f7e1fb"/>
+<path d="M40,1482V1398H600" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M600,1398V1482H40" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="52" y="1410" width="24" height="24" fill="#4d23cf"/>
+<path d="M52,1434V1410H76" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M76,1410V1434H52" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="64" y="1428" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">5</text>
+<text x="88" y="1428" font-size="16" font-weight="700" fill="#4d23cf">AquaMai 的锁帧保持注释</text>
+<text x="88" y="1450" font-size="12" fill="#2a1f5e">#[Tweaks.LockFrameRate] 别打开。EXOSKELETON 已经按屏幕节拍送每一帧，两个节拍器会打</text>
+<text x="88" y="1467" font-size="12" fill="#2a1f5e">架。</text>
+<rect x="98" y="1486" width="4" height="30" fill="#4d23cf"/>
+<rect x="93" y="1516" width="14" height="2" fill="#4d23cf"/>
+<rect x="95" y="1518" width="10" height="2" fill="#4d23cf"/>
+<rect x="97" y="1520" width="6" height="2" fill="#4d23cf"/>
+<rect x="99" y="1522" width="2" height="2" fill="#4d23cf"/>
+<rect x="40" y="1528" width="560" height="84" fill="#f7e1fb"/>
+<path d="M40,1612V1528H600" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M600,1528V1612H40" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="52" y="1540" width="24" height="24" fill="#4d23cf"/>
+<path d="M52,1564V1540H76" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M76,1540V1564H52" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="64" y="1558" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">6</text>
+<text x="88" y="1558" font-size="16" font-weight="700" fill="#4d23cf">双显卡笔记本？（可选）</text>
+<text x="88" y="1580" font-size="12" fill="#2a1f5e">Windows 设置 → 显示 → 显示卡 → Sinmai.exe → 选接着这块屏的那张显卡。AquaMai 自</text>
+<text x="88" y="1597" font-size="12" fill="#2a1f5e">己的说明也是这么要求的。</text>
+<rect x="98" y="1616" width="4" height="30" fill="#4d23cf"/>
+<rect x="93" y="1646" width="14" height="2" fill="#4d23cf"/>
+<rect x="95" y="1648" width="10" height="2" fill="#4d23cf"/>
+<rect x="97" y="1650" width="6" height="2" fill="#4d23cf"/>
+<rect x="99" y="1652" width="2" height="2" fill="#4d23cf"/>
+<rect x="40" y="1658" width="560" height="84" fill="#f7e1fb"/>
+<path d="M40,1742V1658H600" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M600,1658V1742H40" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="52" y="1670" width="24" height="24" fill="#4d23cf"/>
+<path d="M52,1694V1670H76" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M76,1670V1694H52" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="64" y="1688" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">7</text>
+<text x="88" y="1688" font-size="16" font-weight="700" fill="#4d23cf">照常运行 start.bat</text>
+<text x="88" y="1710" font-size="12" fill="#2a1f5e">amdaemon 还是先起来，和以前一模一样。进游戏约 1.5 秒（第 90 帧）屏幕会闪一下：显示</text>
+<text x="88" y="1727" font-size="12" fill="#2a1f5e">器切回原生横向扫描，传送门窗口盖上来。</text>
+<rect x="98" y="1746" width="4" height="30" fill="#4d23cf"/>
+<rect x="93" y="1776" width="14" height="2" fill="#4d23cf"/>
+<rect x="95" y="1778" width="10" height="2" fill="#4d23cf"/>
+<rect x="97" y="1780" width="6" height="2" fill="#4d23cf"/>
+<rect x="99" y="1782" width="2" height="2" fill="#4d23cf"/>
+<rect x="44" y="1792" width="560" height="137" fill="rgba(77,35,207,.5)"/>
+<rect x="40" y="1788" width="560" height="137" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="44" y="1792" width="552" height="24" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M52,1799h1v1h-1zM53,1799h1v1h-1zM57,1799h1v1h-1zM58,1799h1v1h-1zM51,1800h1v1h-1zM52,1800h1v1h-1zM53,1800h1v1h-1zM54,1800h1v1h-1zM56,1800h1v1h-1zM57,1800h1v1h-1zM58,1800h1v1h-1zM59,1800h1v1h-1zM51,1801h1v1h-1zM52,1801h1v1h-1zM53,1801h1v1h-1zM54,1801h1v1h-1zM55,1801h1v1h-1zM56,1801h1v1h-1zM57,1801h1v1h-1zM58,1801h1v1h-1zM59,1801h1v1h-1zM51,1802h1v1h-1zM52,1802h1v1h-1zM53,1802h1v1h-1zM54,1802h1v1h-1zM55,1802h1v1h-1zM56,1802h1v1h-1zM57,1802h1v1h-1zM58,1802h1v1h-1zM59,1802h1v1h-1zM52,1803h1v1h-1zM53,1803h1v1h-1zM54,1803h1v1h-1zM55,1803h1v1h-1zM56,1803h1v1h-1zM57,1803h1v1h-1zM58,1803h1v1h-1zM53,1804h1v1h-1zM54,1804h1v1h-1zM55,1804h1v1h-1zM56,1804h1v1h-1zM57,1804h1v1h-1zM54,1805h1v1h-1zM55,1805h1v1h-1zM56,1805h1v1h-1zM55,1806h1v1h-1z" fill="#ff7fc4"/>
+<text x="66" y="1809" font-size="12" font-weight="700" fill="#4d23cf">?</text>
+<rect x="44" y="1819" width="552" height="102" fill="#fdf1ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="58" y="1833" width="34" height="34" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="75" y="1857" font-size="24" font-weight="700" text-anchor="middle" fill="#4d23cf">?</text>
+<text x="108" y="1847" font-size="14" font-weight="700" fill="#4d23cf">SinmaiFlip.log 里有“&gt;&gt;&gt; PROJECT SINGULARITY ACTIVE!”这一行吗？</text>
+<rect x="512" y="1885" width="74" height="26" fill="#f7e1fb"/>
+<path d="M512,1911V1885H586" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M586,1885V1911H512" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="549" y="1903" font-size="12" font-weight="700" text-anchor="middle" fill="#4d23cf">否</text>
+<rect x="428" y="1885" width="74" height="26" fill="#f7e1fb"/>
+<path d="M428,1911V1885H502" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M502,1885V1911H428" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="465" y="1903" font-size="12" font-weight="700" text-anchor="middle" fill="#4d23cf">是</text>
+<rect x="684" y="1792" width="560" height="204" fill="rgba(77,35,207,.5)"/>
+<rect x="680" y="1788" width="560" height="204" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="684" y="1792" width="552" height="24" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M692,1799h1v1h-1zM693,1799h1v1h-1zM697,1799h1v1h-1zM698,1799h1v1h-1zM691,1800h1v1h-1zM692,1800h1v1h-1zM693,1800h1v1h-1zM694,1800h1v1h-1zM696,1800h1v1h-1zM697,1800h1v1h-1zM698,1800h1v1h-1zM699,1800h1v1h-1zM691,1801h1v1h-1zM692,1801h1v1h-1zM693,1801h1v1h-1zM694,1801h1v1h-1zM695,1801h1v1h-1zM696,1801h1v1h-1zM697,1801h1v1h-1zM698,1801h1v1h-1zM699,1801h1v1h-1zM691,1802h1v1h-1zM692,1802h1v1h-1zM693,1802h1v1h-1zM694,1802h1v1h-1zM695,1802h1v1h-1zM696,1802h1v1h-1zM697,1802h1v1h-1zM698,1802h1v1h-1zM699,1802h1v1h-1zM692,1803h1v1h-1zM693,1803h1v1h-1zM694,1803h1v1h-1zM695,1803h1v1h-1zM696,1803h1v1h-1zM697,1803h1v1h-1zM698,1803h1v1h-1zM693,1804h1v1h-1zM694,1804h1v1h-1zM695,1804h1v1h-1zM696,1804h1v1h-1zM697,1804h1v1h-1zM694,1805h1v1h-1zM695,1805h1v1h-1zM696,1805h1v1h-1zM695,1806h1v1h-1z" fill="#ff7fc4"/>
+<text x="706" y="1809" font-size="12" font-weight="700" fill="#4d23cf">SinmaiFlip.log 里写的是：</text>
+<rect x="684" y="1819" width="552" height="169" fill="#ffffff" stroke="#4d23cf" stroke-width="2"/>
+<text x="696" y="1845" font-size="12" font-weight="700" fill="#e75252">... not portrait 90/270</text>
+<text x="884" y="1845" font-size="12" fill="#6f6290">→</text>
+<text x="904" y="1845" font-size="12" fill="#2a1f5e">去 Windows 里把屏转成竖屏，或 -monitor 指错了屏</text>
+<rect x="692" y="1859" width="536" height="2" fill="#f7e1fb"/>
+<text x="696" y="1876" font-size="12" font-weight="700" fill="#e75252">没有“UPGRADED v5.3 OK!”</text>
+<text x="884" y="1876" font-size="12" fill="#6f6290">→</text>
+<text x="904" y="1876" font-size="12" fill="#2a1f5e">开着独占全屏，或者 exe 不叫 Sinmai.exe</text>
+<rect x="692" y="1890" width="536" height="2" fill="#f7e1fb"/>
+<text x="696" y="1907" font-size="12" font-weight="700" fill="#e75252">Watchdog failed to spawn</text>
+<text x="884" y="1907" font-size="12" fill="#6f6290">→</text>
+<text x="904" y="1907" font-size="12" fill="#2a1f5e">dxgi.dll 旁边缺 singularity_watchdog.exe</text>
+<rect x="692" y="1921" width="536" height="2" fill="#f7e1fb"/>
+<text x="696" y="1938" font-size="12" font-weight="700" fill="#e75252">有 ACTIVE，但画面小或偏</text>
+<text x="884" y="1938" font-size="12" fill="#6f6290">→</text>
+<text x="904" y="1938" font-size="12" fill="#2a1f5e">Width / Height 和屏幕分辨率对不上</text>
+<rect x="692" y="1952" width="536" height="2" fill="#f7e1fb"/>
+<text x="696" y="1969" font-size="12" font-weight="700" fill="#e75252">有 ACTIVE，但画面倒了</text>
+<text x="884" y="1969" font-size="12" fill="#6f6290">→</text>
+<text x="904" y="1969" font-size="12" fill="#2a1f5e">SinmaiFlip.ini 里 rotate_flip180=1</text>
+<path d="M604,1838 L668,1838" fill="none" stroke="#4d23cf" stroke-width="4"/>
+<rect x="668" y="1831" width="2" height="14" fill="#4d23cf"/>
+<rect x="670" y="1833" width="2" height="10" fill="#4d23cf"/>
+<rect x="672" y="1835" width="2" height="6" fill="#4d23cf"/>
+<rect x="674" y="1837" width="2" height="2" fill="#4d23cf"/>
+<text x="640" y="1830" font-size="12" font-weight="700" text-anchor="middle" fill="#4d23cf">否</text>
+<rect x="98" y="1929" width="4" height="30" fill="#4d23cf"/>
+<rect x="93" y="1959" width="14" height="2" fill="#4d23cf"/>
+<rect x="95" y="1961" width="10" height="2" fill="#4d23cf"/>
+<rect x="97" y="1963" width="6" height="2" fill="#4d23cf"/>
+<rect x="99" y="1965" width="2" height="2" fill="#4d23cf"/>
+<text x="114" y="1953" font-size="12" font-weight="700" fill="#6f6290">是</text>
+<rect x="40" y="1971" width="560" height="84" fill="#4d23cf"/>
+<path d="M40,2055V1971H600" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M600,1971V2055H40" fill="none" stroke="#160a3c" stroke-width="2"/>
+<path d="M56,1985h2v2h-2zM58,1985h2v2h-2zM66,1985h2v2h-2zM68,1985h2v2h-2zM54,1987h2v2h-2zM56,1987h2v2h-2zM58,1987h2v2h-2zM60,1987h2v2h-2zM64,1987h2v2h-2zM66,1987h2v2h-2zM68,1987h2v2h-2zM70,1987h2v2h-2zM54,1989h2v2h-2zM56,1989h2v2h-2zM58,1989h2v2h-2zM60,1989h2v2h-2zM62,1989h2v2h-2zM64,1989h2v2h-2zM66,1989h2v2h-2zM68,1989h2v2h-2zM70,1989h2v2h-2zM54,1991h2v2h-2zM56,1991h2v2h-2zM58,1991h2v2h-2zM60,1991h2v2h-2zM62,1991h2v2h-2zM64,1991h2v2h-2zM66,1991h2v2h-2zM68,1991h2v2h-2zM70,1991h2v2h-2zM56,1993h2v2h-2zM58,1993h2v2h-2zM60,1993h2v2h-2zM62,1993h2v2h-2zM64,1993h2v2h-2zM66,1993h2v2h-2zM68,1993h2v2h-2zM58,1995h2v2h-2zM60,1995h2v2h-2zM62,1995h2v2h-2zM64,1995h2v2h-2zM66,1995h2v2h-2zM60,1997h2v2h-2zM62,1997h2v2h-2zM64,1997h2v2h-2zM62,1999h2v2h-2z" fill="#ff7fc4"/>
+<text x="88" y="2001" font-size="16" font-weight="700" fill="#ffffff">开玩</text>
+<text x="88" y="2023" font-size="12" fill="#e6dcff">游戏退出时，哪怕是被强杀，看门狗都会把屏幕转回竖屏。卸载：删掉 dxgi.dll（之前有</text>
+<text x="88" y="2040" font-size="12" fill="#e6dcff">.bak 的改回来）。</text>
+<rect x="0" y="2081" width="1280" height="40" fill="#f7e1fb"/>
+<rect x="0" y="2081" width="1280" height="2" fill="#4d23cf"/>
+<rect x="8" y="2088" width="92" height="27" fill="#f7e1fb"/>
+<path d="M8,2115V2088H100" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M100,2088V2115H8" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M21.5,2096h1.5v1.5h-1.5zM23,2096h1.5v1.5h-1.5zM29,2096h1.5v1.5h-1.5zM30.5,2096h1.5v1.5h-1.5zM20,2097.5h1.5v1.5h-1.5zM21.5,2097.5h1.5v1.5h-1.5zM23,2097.5h1.5v1.5h-1.5zM24.5,2097.5h1.5v1.5h-1.5zM27.5,2097.5h1.5v1.5h-1.5zM29,2097.5h1.5v1.5h-1.5zM30.5,2097.5h1.5v1.5h-1.5zM32,2097.5h1.5v1.5h-1.5zM20,2099h1.5v1.5h-1.5zM21.5,2099h1.5v1.5h-1.5zM23,2099h1.5v1.5h-1.5zM24.5,2099h1.5v1.5h-1.5zM26,2099h1.5v1.5h-1.5zM27.5,2099h1.5v1.5h-1.5zM29,2099h1.5v1.5h-1.5zM30.5,2099h1.5v1.5h-1.5zM32,2099h1.5v1.5h-1.5zM20,2100.5h1.5v1.5h-1.5zM21.5,2100.5h1.5v1.5h-1.5zM23,2100.5h1.5v1.5h-1.5zM24.5,2100.5h1.5v1.5h-1.5zM26,2100.5h1.5v1.5h-1.5zM27.5,2100.5h1.5v1.5h-1.5zM29,2100.5h1.5v1.5h-1.5zM30.5,2100.5h1.5v1.5h-1.5zM32,2100.5h1.5v1.5h-1.5zM21.5,2102h1.5v1.5h-1.5zM23,2102h1.5v1.5h-1.5zM24.5,2102h1.5v1.5h-1.5zM26,2102h1.5v1.5h-1.5zM27.5,2102h1.5v1.5h-1.5zM29,2102h1.5v1.5h-1.5zM30.5,2102h1.5v1.5h-1.5zM23,2103.5h1.5v1.5h-1.5zM24.5,2103.5h1.5v1.5h-1.5zM26,2103.5h1.5v1.5h-1.5zM27.5,2103.5h1.5v1.5h-1.5zM29,2103.5h1.5v1.5h-1.5zM24.5,2105h1.5v1.5h-1.5zM26,2105h1.5v1.5h-1.5zM27.5,2105h1.5v1.5h-1.5zM26,2106.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="40" y="2107" font-size="12" font-weight="700" fill="#4d23cf">start</text>
+<rect x="110" y="2088" width="130" height="27" fill="#f7e1fb"/>
+<path d="M110,2115V2088H240" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M240,2088V2115H110" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="122" y="2107" font-size="12" fill="#6f6290">start.bat</text>
+<rect x="248" y="2088" width="130" height="27" fill="#ffffff"/>
+<path d="M248,2115V2088H378" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M378,2088V2115H248" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<text x="260" y="2107" font-size="12" font-weight="700" fill="#4d23cf">Sinmai.exe</text>
+<rect x="1214" y="2088" width="58" height="27" fill="#f7e1fb"/>
+<path d="M1214,2115V2088H1272" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M1272,2088V2115H1214" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<text x="1243" y="2107" font-size="12" text-anchor="middle" fill="#4d23cf">setup</text>
+</svg>

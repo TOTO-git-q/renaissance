@@ -1,0 +1,614 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="2688" viewBox="0 0 1280 2688" font-family="PixelM, 'Microsoft YaHei UI', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif"><style>@font-face{font-family:PixelM;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:PixelM;font-weight:700;src:url(data:font/woff2;base64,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) format('woff2')}</style>
+<rect x="0" y="0" width="1280" height="2688" fill="#f9e3ff"/>
+<rect x="915" y="10" width="40" height="10" fill="#fff6ff"/>
+<rect x="905" y="20" width="65" height="10" fill="#fff6ff"/>
+<rect x="900" y="30" width="90" height="10" fill="#fff6ff"/>
+<rect x="920" y="40" width="45" height="5" fill="#fff6ff"/>
+<rect x="1129" y="60" width="24" height="6" fill="#fff6ff"/>
+<rect x="1123" y="66" width="39" height="6" fill="#fff6ff"/>
+<rect x="1120" y="72" width="54" height="6" fill="#fff6ff"/>
+<rect x="1132" y="78" width="27" height="3" fill="#fff6ff"/>
+<rect x="52" y="2568" width="32" height="8" fill="#fff6ff"/>
+<rect x="44" y="2576" width="52" height="8" fill="#fff6ff"/>
+<rect x="40" y="2584" width="72" height="8" fill="#fff6ff"/>
+<rect x="56" y="2592" width="36" height="4" fill="#fff6ff"/>
+<rect x="709" y="2598" width="24" height="6" fill="#fff6ff"/>
+<rect x="703" y="2604" width="39" height="6" fill="#fff6ff"/>
+<rect x="700" y="2610" width="54" height="6" fill="#fff6ff"/>
+<rect x="712" y="2616" width="27" height="3" fill="#fff6ff"/>
+<rect x="1220" y="34" width="2" height="14" fill="#ffffff"/>
+<rect x="1214" y="40" width="14" height="2" fill="#ffffff"/>
+<rect x="860" y="84" width="2" height="14" fill="#ffffff"/>
+<rect x="854" y="90" width="14" height="2" fill="#ffffff"/>
+<rect x="640" y="2612" width="2" height="14" fill="#ffffff"/>
+<rect x="634" y="2618" width="14" height="2" fill="#ffffff"/>
+<text x="43" y="59" font-size="28" font-weight="700" fill="#eaa0e8">EXOSKELETON v5.3：每个函数都在这</text>
+<text x="40" y="56" font-size="28" font-weight="700" fill="#4d23cf">EXOSKELETON v5.3：每个函数都在这</text>
+<rect x="40" y="70" width="856" height="22" fill="#fffb83"/>
+<text x="48" y="86" font-size="12" fill="#2a1f5e">src/exoskeleton.cpp（2,427 行）· audio_exo.h（705 行）· singularity_watchdog.cpp（119 行）· 黄色 v5.3 = 最后一次更新（2026-12-09）改过的地方</text>
+<rect x="34" y="112" width="590" height="466" fill="rgba(77,35,207,.5)"/>
+<rect x="30" y="108" width="590" height="466" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="35" y="113" width="580" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M45.5,122h1.5v1.5h-1.5zM47,122h1.5v1.5h-1.5zM53,122h1.5v1.5h-1.5zM54.5,122h1.5v1.5h-1.5zM44,123.5h1.5v1.5h-1.5zM45.5,123.5h1.5v1.5h-1.5zM47,123.5h1.5v1.5h-1.5zM48.5,123.5h1.5v1.5h-1.5zM51.5,123.5h1.5v1.5h-1.5zM53,123.5h1.5v1.5h-1.5zM54.5,123.5h1.5v1.5h-1.5zM56,123.5h1.5v1.5h-1.5zM44,125h1.5v1.5h-1.5zM45.5,125h1.5v1.5h-1.5zM47,125h1.5v1.5h-1.5zM48.5,125h1.5v1.5h-1.5zM50,125h1.5v1.5h-1.5zM51.5,125h1.5v1.5h-1.5zM53,125h1.5v1.5h-1.5zM54.5,125h1.5v1.5h-1.5zM56,125h1.5v1.5h-1.5zM44,126.5h1.5v1.5h-1.5zM45.5,126.5h1.5v1.5h-1.5zM47,126.5h1.5v1.5h-1.5zM48.5,126.5h1.5v1.5h-1.5zM50,126.5h1.5v1.5h-1.5zM51.5,126.5h1.5v1.5h-1.5zM53,126.5h1.5v1.5h-1.5zM54.5,126.5h1.5v1.5h-1.5zM56,126.5h1.5v1.5h-1.5zM45.5,128h1.5v1.5h-1.5zM47,128h1.5v1.5h-1.5zM48.5,128h1.5v1.5h-1.5zM50,128h1.5v1.5h-1.5zM51.5,128h1.5v1.5h-1.5zM53,128h1.5v1.5h-1.5zM54.5,128h1.5v1.5h-1.5zM47,129.5h1.5v1.5h-1.5zM48.5,129.5h1.5v1.5h-1.5zM50,129.5h1.5v1.5h-1.5zM51.5,129.5h1.5v1.5h-1.5zM53,129.5h1.5v1.5h-1.5zM48.5,131h1.5v1.5h-1.5zM50,131h1.5v1.5h-1.5zM51.5,131h1.5v1.5h-1.5zM50,132.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="64" y="134" font-size="16" font-weight="700" fill="#4d23cf">① dxgi.dll 导出</text>
+<text x="204" y="133" font-size="12" fill="#6f6290">Windows 和 Mod 直接调用的入口</text>
+<rect x="591" y="118" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M596,123l10,10M606,123l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="568" y="118" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="573" y="123" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="545" y="118" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="550" y="130" width="10" height="2" fill="#4d23cf"/>
+<rect x="35" y="147" width="580" height="410" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="36" y="563" width="61" height="7" fill="#eaa0e8"/>
+<rect x="100" y="563" width="7" height="7" fill="#ff7fc4"/>
+<rect x="49" y="161" width="552" height="57" fill="#f7e1fb"/>
+<path d="M49,218V161H601" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M601,161V218H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="185" font-size="14" font-weight="700" fill="#4d23cf">DllMain</text>
+<text x="61" y="205" font-size="12" fill="#2a1f5e">只建一把锁。这里拿着加载器锁，绝不动显示器。</text>
+<rect x="49" y="226" width="552" height="57" fill="#f7e1fb"/>
+<path d="M49,283V226H601" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M601,226V283H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="250" font-size="14" font-weight="700" fill="#4d23cf">_fwd_* × 17</text>
+<text x="61" y="270" font-size="12" fill="#2a1f5e">17 个裸汇编转发：第一次调用时加载 System32 里的真 dxgi.dll，之后直接跳到原函数。</text>
+<rect x="49" y="291" width="552" height="57" fill="#f7e1fb"/>
+<path d="M49,348V291H601" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M601,291V348H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="315" font-size="14" font-weight="700" fill="#4d23cf">_hook_CreateDXGIFactory / 1 / 2</text>
+<text x="61" y="335" font-size="12" fill="#2a1f5e">先造出真工厂，再交给 PatchFactoryVTable（③）。</text>
+<rect x="49" y="356" width="552" height="57" fill="#f7e1fb"/>
+<path d="M49,413V356H601" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M601,356V413H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="380" font-size="14" font-weight="700" fill="#4d23cf">ExoskeletonQueryState  @21</text>
+<text x="61" y="400" font-size="12" fill="#2a1f5e">给 Mod 读的 64 字节实时状态：画面接管、传送门、音频独占、RT 加速、撕裂、提交帧数。</text>
+<rect x="49" y="421" width="552" height="57" fill="#f7e1fb"/>
+<path d="M49,478V421H601" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M601,421V478H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="445" font-size="14" font-weight="700" fill="#4d23cf">ExoskeletonSetBootHold  @22</text>
+<text x="61" y="465" font-size="12" fill="#2a1f5e">启动动画可以先按住传送门：一松开就启动，最多按住 5,400 帧。</text>
+<rect x="674" y="112" width="580" height="466" fill="rgba(77,35,207,.5)"/>
+<rect x="670" y="108" width="580" height="466" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="675" y="113" width="570" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M685.5,122h1.5v1.5h-1.5zM687,122h1.5v1.5h-1.5zM693,122h1.5v1.5h-1.5zM694.5,122h1.5v1.5h-1.5zM684,123.5h1.5v1.5h-1.5zM685.5,123.5h1.5v1.5h-1.5zM687,123.5h1.5v1.5h-1.5zM688.5,123.5h1.5v1.5h-1.5zM691.5,123.5h1.5v1.5h-1.5zM693,123.5h1.5v1.5h-1.5zM694.5,123.5h1.5v1.5h-1.5zM696,123.5h1.5v1.5h-1.5zM684,125h1.5v1.5h-1.5zM685.5,125h1.5v1.5h-1.5zM687,125h1.5v1.5h-1.5zM688.5,125h1.5v1.5h-1.5zM690,125h1.5v1.5h-1.5zM691.5,125h1.5v1.5h-1.5zM693,125h1.5v1.5h-1.5zM694.5,125h1.5v1.5h-1.5zM696,125h1.5v1.5h-1.5zM684,126.5h1.5v1.5h-1.5zM685.5,126.5h1.5v1.5h-1.5zM687,126.5h1.5v1.5h-1.5zM688.5,126.5h1.5v1.5h-1.5zM690,126.5h1.5v1.5h-1.5zM691.5,126.5h1.5v1.5h-1.5zM693,126.5h1.5v1.5h-1.5zM694.5,126.5h1.5v1.5h-1.5zM696,126.5h1.5v1.5h-1.5zM685.5,128h1.5v1.5h-1.5zM687,128h1.5v1.5h-1.5zM688.5,128h1.5v1.5h-1.5zM690,128h1.5v1.5h-1.5zM691.5,128h1.5v1.5h-1.5zM693,128h1.5v1.5h-1.5zM694.5,128h1.5v1.5h-1.5zM687,129.5h1.5v1.5h-1.5zM688.5,129.5h1.5v1.5h-1.5zM690,129.5h1.5v1.5h-1.5zM691.5,129.5h1.5v1.5h-1.5zM693,129.5h1.5v1.5h-1.5zM688.5,131h1.5v1.5h-1.5zM690,131h1.5v1.5h-1.5zM691.5,131h1.5v1.5h-1.5zM690,132.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="704" y="134" font-size="16" font-weight="700" fill="#4d23cf">② 第一次调用 · 初始化</text>
+<text x="892" y="133" font-size="12" fill="#6f6290">只跑一次，在临界区里</text>
+<rect x="1221" y="118" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M1226,123l10,10M1236,123l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1198" y="118" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1203" y="123" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1175" y="118" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1180" y="130" width="10" height="2" fill="#4d23cf"/>
+<rect x="675" y="147" width="570" height="410" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="676" y="563" width="61" height="7" fill="#eaa0e8"/>
+<rect x="740" y="563" width="7" height="7" fill="#ff7fc4"/>
+<rect x="689" y="161" width="542" height="57" fill="#f7e1fb"/>
+<path d="M689,218V161H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,161V218H689" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="701" y="185" font-size="14" font-weight="700" fill="#4d23cf">EnsureRealDxgiLoaded</text>
+<text x="701" y="205" font-size="12" fill="#2a1f5e">加载 System32\dxgi.dll，解析全部 20 个原函数。</text>
+<rect x="689" y="226" width="542" height="57" fill="#f7e1fb"/>
+<path d="M689,283V226H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,226V283H689" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="701" y="250" font-size="14" font-weight="700" fill="#4d23cf">LoadConfigAndOpenLog</text>
+<text x="701" y="270" font-size="12" fill="#2a1f5e">读 SinmaiFlip.ini。只在 Sinmai.exe（或 any_process=1）里启用，打开 SinmaiFlip.log。</text>
+<rect x="689" y="291" width="542" height="57" fill="#f7e1fb"/>
+<path d="M689,348V291H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,291V348H689" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="701" y="315" font-size="14" font-weight="700" fill="#4d23cf">LoadDynamicOsApis</text>
+<text x="701" y="335" font-size="12" fill="#2a1f5e">运行时才去找 D3DKMT 垂直同步与扫描线、NtSetTimerResolution、MMCSS 和 DWM。</text>
+<rect x="689" y="356" width="542" height="57" fill="#f7e1fb"/>
+<path d="M689,413V356H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,356V413H689" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="701" y="380" font-size="14" font-weight="700" fill="#4d23cf">ApplyProcessRtBoost</text>
+<text x="701" y="400" font-size="12" fill="#2a1f5e">系统计时器调到 0.5 ms，进程优先级调到 HIGH。</text>
+<rect x="689" y="421" width="542" height="57" fill="#f7e1fb"/>
+<path d="M689,478V421H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,421V478H689" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="701" y="445" font-size="14" font-weight="700" fill="#4d23cf">ExoAudioInstallAsync</text>
+<text x="701" y="465" font-size="12" fill="#2a1f5e">启动音频钩子的工作线程（⑧）。</text>
+<rect x="689" y="486" width="542" height="57" fill="#f7e1fb"/>
+<path d="M689,543V486H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,486V543H689" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="701" y="510" font-size="14" font-weight="700" fill="#4d23cf">开机自愈</text>
+<text x="701" y="530" font-size="12" fill="#2a1f5e">如果上次崩溃把 target_display 留在了横屏，在 Unity 读屏幕尺寸之前先转回竖屏。</text>
+<rect x="628" y="176" width="30" height="4" fill="#4d23cf"/>
+<rect x="658" y="171" width="2" height="14" fill="#4d23cf"/>
+<rect x="660" y="173" width="2" height="10" fill="#4d23cf"/>
+<rect x="662" y="175" width="2" height="6" fill="#4d23cf"/>
+<rect x="664" y="177" width="2" height="2" fill="#4d23cf"/>
+<rect x="328" y="580" width="4" height="30" fill="#4d23cf"/>
+<rect x="323" y="610" width="14" height="2" fill="#4d23cf"/>
+<rect x="325" y="612" width="10" height="2" fill="#4d23cf"/>
+<rect x="327" y="614" width="6" height="2" fill="#4d23cf"/>
+<rect x="329" y="616" width="2" height="2" fill="#4d23cf"/>
+<text x="346" y="603" font-size="12" fill="#6f6290">_hook_* → PatchFactoryVTable</text>
+<rect x="34" y="626" width="1220" height="243" fill="rgba(77,35,207,.5)"/>
+<rect x="30" y="622" width="1220" height="243" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="35" y="627" width="1210" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M45.5,636h1.5v1.5h-1.5zM47,636h1.5v1.5h-1.5zM53,636h1.5v1.5h-1.5zM54.5,636h1.5v1.5h-1.5zM44,637.5h1.5v1.5h-1.5zM45.5,637.5h1.5v1.5h-1.5zM47,637.5h1.5v1.5h-1.5zM48.5,637.5h1.5v1.5h-1.5zM51.5,637.5h1.5v1.5h-1.5zM53,637.5h1.5v1.5h-1.5zM54.5,637.5h1.5v1.5h-1.5zM56,637.5h1.5v1.5h-1.5zM44,639h1.5v1.5h-1.5zM45.5,639h1.5v1.5h-1.5zM47,639h1.5v1.5h-1.5zM48.5,639h1.5v1.5h-1.5zM50,639h1.5v1.5h-1.5zM51.5,639h1.5v1.5h-1.5zM53,639h1.5v1.5h-1.5zM54.5,639h1.5v1.5h-1.5zM56,639h1.5v1.5h-1.5zM44,640.5h1.5v1.5h-1.5zM45.5,640.5h1.5v1.5h-1.5zM47,640.5h1.5v1.5h-1.5zM48.5,640.5h1.5v1.5h-1.5zM50,640.5h1.5v1.5h-1.5zM51.5,640.5h1.5v1.5h-1.5zM53,640.5h1.5v1.5h-1.5zM54.5,640.5h1.5v1.5h-1.5zM56,640.5h1.5v1.5h-1.5zM45.5,642h1.5v1.5h-1.5zM47,642h1.5v1.5h-1.5zM48.5,642h1.5v1.5h-1.5zM50,642h1.5v1.5h-1.5zM51.5,642h1.5v1.5h-1.5zM53,642h1.5v1.5h-1.5zM54.5,642h1.5v1.5h-1.5zM47,643.5h1.5v1.5h-1.5zM48.5,643.5h1.5v1.5h-1.5zM50,643.5h1.5v1.5h-1.5zM51.5,643.5h1.5v1.5h-1.5zM53,643.5h1.5v1.5h-1.5zM48.5,645h1.5v1.5h-1.5zM50,645h1.5v1.5h-1.5zM51.5,645h1.5v1.5h-1.5zM50,646.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="64" y="648" font-size="16" font-weight="700" fill="#4d23cf">③ 交换链工厂</text>
+<text x="180" y="647" font-size="12" fill="#6f6290">游戏建设备的线程，只走一次</text>
+<rect x="1221" y="632" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M1226,637l10,10M1236,637l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1198" y="632" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1203" y="637" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1175" y="632" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1180" y="644" width="10" height="2" fill="#4d23cf"/>
+<rect x="35" y="661" width="1210" height="187" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="36" y="854" width="61" height="7" fill="#eaa0e8"/>
+<rect x="100" y="854" width="7" height="7" fill="#ff7fc4"/>
+<rect x="49" y="675" width="270" height="159" fill="#f7e1fb"/>
+<path d="M49,834V675H319" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M319,675V834H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="699" font-size="14" font-weight="700" fill="#4d23cf">PatchFactoryVTable</text>
+<rect x="62" y="713" width="4" height="4" fill="#eaa0e8"/>
+<text x="73" y="719" font-size="12" fill="#2a1f5e">IDXGIFactory 第 10 格 →</text>
+<text x="73" y="736" font-size="12" fill="#2a1f5e">Hooked_CreateSwapChain</text>
+<rect x="62" y="747" width="4" height="4" fill="#eaa0e8"/>
+<text x="73" y="753" font-size="12" fill="#2a1f5e">IDXGIFactory2 第 15 格 →</text>
+<text x="73" y="770" font-size="12" fill="#2a1f5e">Hooked_CreateSwapChainForHwnd</text>
+<rect x="323" y="752.5" width="20" height="4" fill="#4d23cf"/>
+<rect x="343" y="747.5" width="2" height="14" fill="#4d23cf"/>
+<rect x="345" y="749.5" width="2" height="10" fill="#4d23cf"/>
+<rect x="347" y="751.5" width="2" height="6" fill="#4d23cf"/>
+<rect x="349" y="753.5" width="2" height="2" fill="#4d23cf"/>
+<rect x="353" y="675" width="270" height="159" fill="#f7e1fb"/>
+<path d="M353,834V675H623" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M623,675V834H353" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="365" y="699" font-size="14" font-weight="700" fill="#4d23cf">Hooked_CreateSwapChain (ForHwnd)</text>
+<text x="365" y="719" font-size="12" fill="#2a1f5e">只在启用的进程里、只接窗口模式的请求。独</text>
+<text x="365" y="736" font-size="12" fill="#2a1f5e">占全屏原样放行。</text>
+<rect x="627" y="752.5" width="20" height="4" fill="#4d23cf"/>
+<rect x="647" y="747.5" width="2" height="14" fill="#4d23cf"/>
+<rect x="649" y="749.5" width="2" height="10" fill="#4d23cf"/>
+<rect x="651" y="751.5" width="2" height="6" fill="#4d23cf"/>
+<rect x="653" y="753.5" width="2" height="2" fill="#4d23cf"/>
+<rect x="657" y="675" width="270" height="159" fill="#f7e1fb"/>
+<path d="M657,834V675H927" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M927,675V834H657" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="669" y="699" font-size="14" font-weight="700" fill="#4d23cf">CreateUpgradedFlipSwapChain</text>
+<rect x="670" y="713" width="4" height="4" fill="#eaa0e8"/>
+<text x="681" y="719" font-size="12" fill="#2a1f5e">先 ExoAudioEnsureReady（最多等 150 ms），</text>
+<text x="681" y="736" font-size="12" fill="#2a1f5e">赶在 CRIWare 开音频之前</text>
+<rect x="670" y="747" width="4" height="4" fill="#eaa0e8"/>
+<text x="681" y="753" font-size="12" fill="#2a1f5e">调用它的 UI / 判定线程挂上 MMCSS</text>
+<text x="681" y="770" font-size="12" fill="#2a1f5e">“Games”</text>
+<rect x="670" y="781" width="4" height="4" fill="#eaa0e8"/>
+<text x="681" y="787" font-size="12" fill="#2a1f5e">真交换链：FLIP_DISCARD × 3、可等待对象、</text>
+<text x="681" y="804" font-size="12" fill="#2a1f5e">支持就开撕裂，每一步都有退路</text>
+<rect x="670" y="815" width="4" height="4" fill="#eaa0e8"/>
+<text x="681" y="821" font-size="12" fill="#2a1f5e">建一张影子纹理 + SRV，让游戏往里画</text>
+<rect x="931" y="752.5" width="20" height="4" fill="#4d23cf"/>
+<rect x="951" y="747.5" width="2" height="14" fill="#4d23cf"/>
+<rect x="953" y="749.5" width="2" height="10" fill="#4d23cf"/>
+<rect x="955" y="751.5" width="2" height="6" fill="#4d23cf"/>
+<rect x="957" y="753.5" width="2" height="2" fill="#4d23cf"/>
+<rect x="961" y="675" width="270" height="159" fill="#4d23cf"/>
+<path d="M961,834V675H1231" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M1231,675V834H961" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="973" y="699" font-size="14" font-weight="700" fill="#ffffff">ShadowFlipSwapChain</text>
+<text x="973" y="721" font-size="12" fill="#e6dcff">以 IDXGISwapChain3 的身份交还给 Unity</text>
+<rect x="948" y="871" width="4" height="30" fill="#4d23cf"/>
+<rect x="943" y="901" width="14" height="2" fill="#4d23cf"/>
+<rect x="945" y="903" width="10" height="2" fill="#4d23cf"/>
+<rect x="947" y="905" width="6" height="2" fill="#4d23cf"/>
+<rect x="949" y="907" width="2" height="2" fill="#4d23cf"/>
+<text x="966" y="894" font-size="12" fill="#6f6290">Unity 往影子纹理里画，画完调用 Present</text>
+<rect x="34" y="917" width="1220" height="657" fill="rgba(77,35,207,.5)"/>
+<rect x="30" y="913" width="1220" height="657" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="35" y="918" width="1210" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M45.5,927h1.5v1.5h-1.5zM47,927h1.5v1.5h-1.5zM53,927h1.5v1.5h-1.5zM54.5,927h1.5v1.5h-1.5zM44,928.5h1.5v1.5h-1.5zM45.5,928.5h1.5v1.5h-1.5zM47,928.5h1.5v1.5h-1.5zM48.5,928.5h1.5v1.5h-1.5zM51.5,928.5h1.5v1.5h-1.5zM53,928.5h1.5v1.5h-1.5zM54.5,928.5h1.5v1.5h-1.5zM56,928.5h1.5v1.5h-1.5zM44,930h1.5v1.5h-1.5zM45.5,930h1.5v1.5h-1.5zM47,930h1.5v1.5h-1.5zM48.5,930h1.5v1.5h-1.5zM50,930h1.5v1.5h-1.5zM51.5,930h1.5v1.5h-1.5zM53,930h1.5v1.5h-1.5zM54.5,930h1.5v1.5h-1.5zM56,930h1.5v1.5h-1.5zM44,931.5h1.5v1.5h-1.5zM45.5,931.5h1.5v1.5h-1.5zM47,931.5h1.5v1.5h-1.5zM48.5,931.5h1.5v1.5h-1.5zM50,931.5h1.5v1.5h-1.5zM51.5,931.5h1.5v1.5h-1.5zM53,931.5h1.5v1.5h-1.5zM54.5,931.5h1.5v1.5h-1.5zM56,931.5h1.5v1.5h-1.5zM45.5,933h1.5v1.5h-1.5zM47,933h1.5v1.5h-1.5zM48.5,933h1.5v1.5h-1.5zM50,933h1.5v1.5h-1.5zM51.5,933h1.5v1.5h-1.5zM53,933h1.5v1.5h-1.5zM54.5,933h1.5v1.5h-1.5zM47,934.5h1.5v1.5h-1.5zM48.5,934.5h1.5v1.5h-1.5zM50,934.5h1.5v1.5h-1.5zM51.5,934.5h1.5v1.5h-1.5zM53,934.5h1.5v1.5h-1.5zM48.5,936h1.5v1.5h-1.5zM50,936h1.5v1.5h-1.5zM51.5,936h1.5v1.5h-1.5zM50,937.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="64" y="939" font-size="16" font-weight="700" fill="#4d23cf">④ ShadowFlipSwapChain</text>
+<text x="252" y="938" font-size="12" fill="#6f6290">游戏渲染线程，每帧都走</text>
+<rect x="1221" y="923" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M1226,928l10,10M1236,928l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1198" y="923" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1203" y="928" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1175" y="923" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1180" y="935" width="10" height="2" fill="#4d23cf"/>
+<rect x="35" y="952" width="1210" height="601" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="36" y="1559" width="61" height="7" fill="#eaa0e8"/>
+<rect x="100" y="1559" width="7" height="7" fill="#ff7fc4"/>
+<text x="49" y="978" font-size="14" font-weight="700" fill="#6f6290">Present / Present1 → DoPresent</text>
+<rect x="49" y="990" width="700" height="57" fill="#f7e1fb"/>
+<path d="M49,1047V990H749" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M749,990V1047H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="59" y="998" width="22" height="22" fill="#4d23cf"/>
+<path d="M59,1020V998H81" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M81,998V1020H59" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="70" y="1015" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="93" y="1014" font-size="14" font-weight="700" fill="#4d23cf">EnsureRenderThreadMmcss</text>
+<text x="93" y="1034" font-size="12" fill="#2a1f5e">渲染线程挂上 MMCSS “Games”，只做一次。</text>
+<rect x="49" y="1055" width="700" height="74" fill="#f7e1fb"/>
+<path d="M49,1129V1055H749" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M749,1055V1129H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="59" y="1063" width="22" height="22" fill="#4d23cf"/>
+<path d="M59,1085V1063H81" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M81,1063V1085H59" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="70" y="1080" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<text x="93" y="1079" font-size="14" font-weight="700" fill="#4d23cf">MaybeLaunchSingularityPortal</text>
+<text x="93" y="1099" font-size="12" fill="#2a1f5e">从第 90 帧起（singularity_delay_frames）。显示器必须是转了 90° 或 270° 的竖屏（DetectMonitorDxgiRotation）。</text>
+<text x="93" y="1116" font-size="12" fill="#2a1f5e">先编译旋转着色器，再启动传送门线程（⑤）。</text>
+<rect x="49" y="1137" width="700" height="74" fill="#f7e1fb"/>
+<path d="M49,1211V1137H749" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M749,1137V1211H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="59" y="1145" width="22" height="22" fill="#4d23cf"/>
+<path d="M59,1167V1145H81" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M81,1145V1167H59" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="70" y="1162" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="93" y="1161" font-size="14" font-weight="700" fill="#4d23cf">MaybeFinalizeSingularitySwapChain</text>
+<rect x="701" y="1146" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="699" y="1144" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="704" y="1158" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="93" y="1181" font-size="12" fill="#2a1f5e">⑤ 就绪后：在传送门窗口上 CreateSwapChainForHwnd，3840×2160，FLIP_DISCARD + SCALING_NONE。MaxFrameLatency =</text>
+<text x="93" y="1198" font-size="12" fill="#2a1f5e">1，排空所有初始令牌。D3DKMT 绑到这块屏。</text>
+<rect x="49" y="1219" width="700" height="57" fill="#f7e1fb"/>
+<path d="M49,1276V1219H749" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M749,1219V1276H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="59" y="1227" width="22" height="22" fill="#4d23cf"/>
+<path d="M59,1249V1227H81" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M81,1227V1249H59" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="70" y="1244" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
+<text x="93" y="1243" font-size="14" font-weight="700" fill="#4d23cf">BlitRotatedToRtv → Flush</text>
+<text x="93" y="1263" font-size="12" fill="#2a1f5e">画一个铺满全屏的三角形，PSMain90 / PSMain270 按像素 1:1 搬运，不缩放。动过的 D3D11 状态全部存下再还原。</text>
+<rect x="49" y="1284" width="700" height="91" fill="#f7e1fb"/>
+<path d="M49,1375V1284H749" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M749,1284V1375H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="59" y="1292" width="22" height="22" fill="#4d23cf"/>
+<path d="M59,1314V1292H81" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M81,1292V1314H59" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="70" y="1309" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">5</text>
+<text x="93" y="1308" font-size="14" font-weight="700" fill="#4d23cf">提交</text>
+<rect x="701" y="1293" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="699" y="1291" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="704" y="1305" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<rect x="94" y="1322" width="4" height="4" fill="#eaa0e8"/>
+<text x="105" y="1328" font-size="12" fill="#2a1f5e">默认：Present(1, 0)，再等可等待对象（不可被打断）</text>
+<rect x="94" y="1339" width="4" height="4" fill="#eaa0e8"/>
+<text x="105" y="1345" font-size="12" fill="#2a1f5e">singularity_tearing=1：D3DKMTWaitForVerticalBlankEvent → Present(0, ALLOW_TEARING)；失败就退回</text>
+<text x="105" y="1362" font-size="12" fill="#2a1f5e">Present(1, 0)</text>
+<rect x="49" y="1383" width="700" height="91" fill="#f7e1fb"/>
+<path d="M49,1474V1383H749" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M749,1383V1474H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="59" y="1391" width="22" height="22" fill="#4d23cf"/>
+<path d="M59,1413V1391H81" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M81,1391V1413H59" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="70" y="1408" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">6</text>
+<text x="93" y="1407" font-size="14" font-weight="700" fill="#4d23cf">兜底</text>
+<rect x="701" y="1392" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="699" y="1390" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="704" y="1404" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<rect x="94" y="1421" width="4" height="4" fill="#eaa0e8"/>
+<text x="105" y="1427" font-size="12" fill="#2a1f5e">被遮挡（OCCLUDED）→ 把传送门拉回最上层，对 Unity 报 S_OK</text>
+<rect x="94" y="1438" width="4" height="4" fill="#eaa0e8"/>
+<text x="105" y="1444" font-size="12" fill="#2a1f5e">连续 60 帧提交失败 → TeardownSingularityPortal，退回游戏自己的交换链</text>
+<rect x="94" y="1455" width="4" height="4" fill="#eaa0e8"/>
+<text x="105" y="1461" font-size="12" fill="#2a1f5e">LogFlush 只在出警告时写盘：正常打歌零 I/O</text>
+<rect x="49" y="1482" width="700" height="57" fill="#f7e1fb"/>
+<path d="M49,1539V1482H749" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M749,1482V1539H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<rect x="59" y="1490" width="22" height="22" fill="#4d23cf"/>
+<path d="M59,1512V1490H81" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M81,1490V1512H59" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="70" y="1507" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">7</text>
+<text x="93" y="1506" font-size="14" font-weight="700" fill="#4d23cf">后备路径</text>
+<text x="93" y="1526" font-size="12" fill="#2a1f5e">传送门开起来之前，或显示器是横屏时：影子纹理拷贝 / 解析到真后缓冲，按 scanline、waitable 或 native 节拍提交。</text>
+<text x="773" y="978" font-size="14" font-weight="700" fill="#6f6290">其它方法</text>
+<rect x="773" y="990" width="458" height="57" fill="#f7e1fb"/>
+<path d="M773,1047V990H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,990V1047H773" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="785" y="1014" font-size="14" font-weight="700" fill="#4d23cf">GetBuffer(0)</text>
+<text x="785" y="1034" font-size="12" fill="#2a1f5e">把影子纹理交给 Unity。</text>
+<rect x="773" y="1055" width="458" height="57" fill="#f7e1fb"/>
+<path d="M773,1112V1055H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,1055V1112H773" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="785" y="1079" font-size="14" font-weight="700" fill="#4d23cf">Present(DXGI_PRESENT_TEST)</text>
+<rect x="1183" y="1064" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="1181" y="1062" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="1186" y="1076" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="785" y="1099" font-size="12" fill="#2a1f5e">去问传送门，而不是被压在下面的游戏窗口。</text>
+<rect x="773" y="1120" width="458" height="57" fill="#f7e1fb"/>
+<path d="M773,1177V1120H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,1120V1177H773" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="785" y="1144" font-size="14" font-weight="700" fill="#4d23cf">GetDesc</text>
+<text x="785" y="1164" font-size="12" fill="#2a1f5e">报回原始描述，Unity 看到的就是它当初要的。</text>
+<rect x="773" y="1185" width="458" height="74" fill="#f7e1fb"/>
+<path d="M773,1259V1185H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,1185V1259H773" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="785" y="1209" font-size="14" font-weight="700" fill="#4d23cf">ResizeBuffers</text>
+<text x="785" y="1229" font-size="12" fill="#2a1f5e">切换引起的宽高对调直接忽略；真的改分辨率，就先拆掉传送门，再重建缓冲和影</text>
+<text x="785" y="1246" font-size="12" fill="#2a1f5e">子纹理。</text>
+<rect x="773" y="1267" width="458" height="57" fill="#f7e1fb"/>
+<path d="M773,1324V1267H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,1267V1324H773" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="785" y="1291" font-size="14" font-weight="700" fill="#4d23cf">GetContainingOutput · GetFrameStatistics · GetLastPresentCount</text>
+<text x="785" y="1311" font-size="12" fill="#2a1f5e">传送门开起来后由它回答。</text>
+<rect x="773" y="1332" width="458" height="57" fill="#f7e1fb"/>
+<path d="M773,1389V1332H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,1332V1389H773" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="785" y="1356" font-size="14" font-weight="700" fill="#4d23cf">TeardownSingularityPortal</text>
+<text x="785" y="1376" font-size="12" fill="#2a1f5e">释放传送门交换链，停掉 ⑤，拆掉 ⑥，RestoreDisplayOrientationOnce。</text>
+<rect x="258" y="1576" width="4" height="30" fill="#4d23cf"/>
+<rect x="253" y="1606" width="14" height="2" fill="#4d23cf"/>
+<rect x="255" y="1608" width="10" height="2" fill="#4d23cf"/>
+<rect x="257" y="1610" width="6" height="2" fill="#4d23cf"/>
+<rect x="259" y="1612" width="2" height="2" fill="#4d23cf"/>
+<text x="276" y="1599" font-size="12" fill="#6f6290">MaybeLaunchSingularityPortal → CreateThread</text>
+<rect x="34" y="1622" width="470" height="483" fill="rgba(77,35,207,.5)"/>
+<rect x="30" y="1618" width="470" height="483" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="35" y="1623" width="460" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M45.5,1632h1.5v1.5h-1.5zM47,1632h1.5v1.5h-1.5zM53,1632h1.5v1.5h-1.5zM54.5,1632h1.5v1.5h-1.5zM44,1633.5h1.5v1.5h-1.5zM45.5,1633.5h1.5v1.5h-1.5zM47,1633.5h1.5v1.5h-1.5zM48.5,1633.5h1.5v1.5h-1.5zM51.5,1633.5h1.5v1.5h-1.5zM53,1633.5h1.5v1.5h-1.5zM54.5,1633.5h1.5v1.5h-1.5zM56,1633.5h1.5v1.5h-1.5zM44,1635h1.5v1.5h-1.5zM45.5,1635h1.5v1.5h-1.5zM47,1635h1.5v1.5h-1.5zM48.5,1635h1.5v1.5h-1.5zM50,1635h1.5v1.5h-1.5zM51.5,1635h1.5v1.5h-1.5zM53,1635h1.5v1.5h-1.5zM54.5,1635h1.5v1.5h-1.5zM56,1635h1.5v1.5h-1.5zM44,1636.5h1.5v1.5h-1.5zM45.5,1636.5h1.5v1.5h-1.5zM47,1636.5h1.5v1.5h-1.5zM48.5,1636.5h1.5v1.5h-1.5zM50,1636.5h1.5v1.5h-1.5zM51.5,1636.5h1.5v1.5h-1.5zM53,1636.5h1.5v1.5h-1.5zM54.5,1636.5h1.5v1.5h-1.5zM56,1636.5h1.5v1.5h-1.5zM45.5,1638h1.5v1.5h-1.5zM47,1638h1.5v1.5h-1.5zM48.5,1638h1.5v1.5h-1.5zM50,1638h1.5v1.5h-1.5zM51.5,1638h1.5v1.5h-1.5zM53,1638h1.5v1.5h-1.5zM54.5,1638h1.5v1.5h-1.5zM47,1639.5h1.5v1.5h-1.5zM48.5,1639.5h1.5v1.5h-1.5zM50,1639.5h1.5v1.5h-1.5zM51.5,1639.5h1.5v1.5h-1.5zM53,1639.5h1.5v1.5h-1.5zM48.5,1641h1.5v1.5h-1.5zM50,1641h1.5v1.5h-1.5zM51.5,1641h1.5v1.5h-1.5zM50,1642.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="64" y="1644" font-size="16" font-weight="700" fill="#4d23cf">⑤ 传送门线程</text>
+<text x="180" y="1643" font-size="12" fill="#6f6290">纯 Win32，不碰 D3D</text>
+<rect x="471" y="1628" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M476,1633l10,10M486,1633l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="448" y="1628" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="453" y="1633" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="425" y="1628" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="430" y="1640" width="10" height="2" fill="#4d23cf"/>
+<rect x="35" y="1657" width="460" height="427" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="36" y="2090" width="61" height="7" fill="#eaa0e8"/>
+<rect x="100" y="2090" width="7" height="7" fill="#ff7fc4"/>
+<rect x="49" y="1671" width="432" height="57" fill="#f7e1fb"/>
+<path d="M49,1728V1671H481" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M481,1671V1728H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="1695" font-size="14" font-weight="700" fill="#4d23cf">EnumDisplaySettingsW</text>
+<text x="61" y="1715" font-size="12" fill="#2a1f5e">记下竖屏时的显示模式。</text>
+<rect x="49" y="1736" width="432" height="57" fill="#f7e1fb"/>
+<path d="M49,1793V1736H481" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M481,1736V1793H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="1760" font-size="14" font-weight="700" fill="#4d23cf">SpawnRestoreWatchdog</text>
+<text x="61" y="1780" font-size="12" fill="#2a1f5e">带着可继承的进程句柄启动 ⑦。启动失败就放弃：没有保险绝不转屏。</text>
+<rect x="49" y="1801" width="432" height="57" fill="#f7e1fb"/>
+<path d="M49,1858V1801H481" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M481,1801V1858H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="1825" font-size="14" font-weight="700" fill="#4d23cf">InstallUnityShield</text>
+<text x="61" y="1845" font-size="12" fill="#2a1f5e">给游戏窗口挂上护盾（⑥）。</text>
+<rect x="49" y="1866" width="432" height="57" fill="#f7e1fb"/>
+<path d="M49,1923V1866H481" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M481,1866V1923H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="1890" font-size="14" font-weight="700" fill="#4d23cf">ChangeDisplaySettingsExW</text>
+<text x="61" y="1910" font-size="12" fill="#2a1f5e">方向改成 0，宽高对调，等 450 ms 稳定。</text>
+<rect x="49" y="1931" width="432" height="57" fill="#f7e1fb"/>
+<path d="M49,1988V1931H481" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M481,1931V1988H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="1955" font-size="14" font-weight="700" fill="#4d23cf">CreateWindowExW</text>
+<rect x="433" y="1940" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="431" y="1938" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="436" y="1952" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="61" y="1975" font-size="12" fill="#2a1f5e">盖满整块屏、置顶、不抢焦点的弹出窗口；挂一个 1 秒定时器。</text>
+<rect x="49" y="1996" width="432" height="74" fill="#f7e1fb"/>
+<path d="M49,2070V1996H481" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M481,1996V2070H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="2020" font-size="14" font-weight="700" fill="#4d23cf">PortalWndProc</text>
+<rect x="433" y="2005" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="431" y="2003" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="436" y="2017" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="61" y="2040" font-size="12" fill="#2a1f5e">RAISE 或定时器 → EnsurePortalAboveUnity（层级自愈）。按键转发给</text>
+<text x="61" y="2057" font-size="12" fill="#2a1f5e">Unity。QUIT → 销毁窗口。</text>
+<rect x="544" y="1622" width="340" height="483" fill="rgba(77,35,207,.5)"/>
+<rect x="540" y="1618" width="340" height="483" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="545" y="1623" width="330" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M555.5,1632h1.5v1.5h-1.5zM557,1632h1.5v1.5h-1.5zM563,1632h1.5v1.5h-1.5zM564.5,1632h1.5v1.5h-1.5zM554,1633.5h1.5v1.5h-1.5zM555.5,1633.5h1.5v1.5h-1.5zM557,1633.5h1.5v1.5h-1.5zM558.5,1633.5h1.5v1.5h-1.5zM561.5,1633.5h1.5v1.5h-1.5zM563,1633.5h1.5v1.5h-1.5zM564.5,1633.5h1.5v1.5h-1.5zM566,1633.5h1.5v1.5h-1.5zM554,1635h1.5v1.5h-1.5zM555.5,1635h1.5v1.5h-1.5zM557,1635h1.5v1.5h-1.5zM558.5,1635h1.5v1.5h-1.5zM560,1635h1.5v1.5h-1.5zM561.5,1635h1.5v1.5h-1.5zM563,1635h1.5v1.5h-1.5zM564.5,1635h1.5v1.5h-1.5zM566,1635h1.5v1.5h-1.5zM554,1636.5h1.5v1.5h-1.5zM555.5,1636.5h1.5v1.5h-1.5zM557,1636.5h1.5v1.5h-1.5zM558.5,1636.5h1.5v1.5h-1.5zM560,1636.5h1.5v1.5h-1.5zM561.5,1636.5h1.5v1.5h-1.5zM563,1636.5h1.5v1.5h-1.5zM564.5,1636.5h1.5v1.5h-1.5zM566,1636.5h1.5v1.5h-1.5zM555.5,1638h1.5v1.5h-1.5zM557,1638h1.5v1.5h-1.5zM558.5,1638h1.5v1.5h-1.5zM560,1638h1.5v1.5h-1.5zM561.5,1638h1.5v1.5h-1.5zM563,1638h1.5v1.5h-1.5zM564.5,1638h1.5v1.5h-1.5zM557,1639.5h1.5v1.5h-1.5zM558.5,1639.5h1.5v1.5h-1.5zM560,1639.5h1.5v1.5h-1.5zM561.5,1639.5h1.5v1.5h-1.5zM563,1639.5h1.5v1.5h-1.5zM558.5,1641h1.5v1.5h-1.5zM560,1641h1.5v1.5h-1.5zM561.5,1641h1.5v1.5h-1.5zM560,1642.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="574" y="1644" font-size="16" font-weight="700" fill="#4d23cf">⑥ UnityShieldWndProc</text>
+<rect x="851" y="1628" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M856,1633l10,10M866,1633l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="828" y="1628" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="833" y="1633" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="805" y="1628" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="810" y="1640" width="10" height="2" fill="#4d23cf"/>
+<rect x="545" y="1657" width="330" height="427" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="546" y="2090" width="61" height="7" fill="#eaa0e8"/>
+<rect x="610" y="2090" width="7" height="7" fill="#ff7fc4"/>
+<rect x="559" y="1671" width="302" height="74" fill="#f7e1fb"/>
+<path d="M559,1745V1671H861" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M861,1671V1745H559" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="571" y="1695" font-size="14" font-weight="700" fill="#4d23cf">吞掉</text>
+<text x="571" y="1715" font-size="12" fill="#2a1f5e">切换期间的 WM_DISPLAYCHANGE、WM_DPICHANGED，以</text>
+<text x="571" y="1732" font-size="12" fill="#2a1f5e">及宽高对调引发的 WM_SIZE / WINDOWPOS。</text>
+<rect x="559" y="1753" width="302" height="74" fill="#f7e1fb"/>
+<path d="M559,1827V1753H861" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M861,1753V1827H559" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="571" y="1777" font-size="14" font-weight="700" fill="#4d23cf">拉起</text>
+<rect x="813" y="1762" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="811" y="1760" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="816" y="1774" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="571" y="1797" font-size="12" fill="#2a1f5e">游戏窗口被激活、获得焦点或移动时：给传送门发</text>
+<text x="571" y="1814" font-size="12" fill="#2a1f5e">RAISE。</text>
+<rect x="559" y="1835" width="302" height="91" fill="#f7e1fb"/>
+<path d="M559,1926V1835H861" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M861,1835V1926H559" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="571" y="1859" font-size="14" font-weight="700" fill="#4d23cf">还原</text>
+<text x="571" y="1879" font-size="12" fill="#2a1f5e">WM_CLOSE / WM_DESTROY →</text>
+<text x="571" y="1896" font-size="12" fill="#2a1f5e">RestoreDisplayOrientationOnce（比较并交换保证</text>
+<text x="571" y="1913" font-size="12" fill="#2a1f5e">只做一次，重试 3 次）。</text>
+<rect x="924" y="1622" width="330" height="483" fill="rgba(77,35,207,.5)"/>
+<rect x="920" y="1618" width="330" height="483" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="925" y="1623" width="320" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M935.5,1632h1.5v1.5h-1.5zM937,1632h1.5v1.5h-1.5zM943,1632h1.5v1.5h-1.5zM944.5,1632h1.5v1.5h-1.5zM934,1633.5h1.5v1.5h-1.5zM935.5,1633.5h1.5v1.5h-1.5zM937,1633.5h1.5v1.5h-1.5zM938.5,1633.5h1.5v1.5h-1.5zM941.5,1633.5h1.5v1.5h-1.5zM943,1633.5h1.5v1.5h-1.5zM944.5,1633.5h1.5v1.5h-1.5zM946,1633.5h1.5v1.5h-1.5zM934,1635h1.5v1.5h-1.5zM935.5,1635h1.5v1.5h-1.5zM937,1635h1.5v1.5h-1.5zM938.5,1635h1.5v1.5h-1.5zM940,1635h1.5v1.5h-1.5zM941.5,1635h1.5v1.5h-1.5zM943,1635h1.5v1.5h-1.5zM944.5,1635h1.5v1.5h-1.5zM946,1635h1.5v1.5h-1.5zM934,1636.5h1.5v1.5h-1.5zM935.5,1636.5h1.5v1.5h-1.5zM937,1636.5h1.5v1.5h-1.5zM938.5,1636.5h1.5v1.5h-1.5zM940,1636.5h1.5v1.5h-1.5zM941.5,1636.5h1.5v1.5h-1.5zM943,1636.5h1.5v1.5h-1.5zM944.5,1636.5h1.5v1.5h-1.5zM946,1636.5h1.5v1.5h-1.5zM935.5,1638h1.5v1.5h-1.5zM937,1638h1.5v1.5h-1.5zM938.5,1638h1.5v1.5h-1.5zM940,1638h1.5v1.5h-1.5zM941.5,1638h1.5v1.5h-1.5zM943,1638h1.5v1.5h-1.5zM944.5,1638h1.5v1.5h-1.5zM937,1639.5h1.5v1.5h-1.5zM938.5,1639.5h1.5v1.5h-1.5zM940,1639.5h1.5v1.5h-1.5zM941.5,1639.5h1.5v1.5h-1.5zM943,1639.5h1.5v1.5h-1.5zM938.5,1641h1.5v1.5h-1.5zM940,1641h1.5v1.5h-1.5zM941.5,1641h1.5v1.5h-1.5zM940,1642.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="954" y="1644" font-size="16" font-weight="700" fill="#4d23cf">⑦ singularity_watchdog.exe</text>
+<rect x="1221" y="1628" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M1226,1633l10,10M1236,1633l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1198" y="1628" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1203" y="1633" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1175" y="1628" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1180" y="1640" width="10" height="2" fill="#4d23cf"/>
+<rect x="925" y="1657" width="320" height="427" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="926" y="2090" width="61" height="7" fill="#eaa0e8"/>
+<rect x="990" y="2090" width="7" height="7" fill="#ff7fc4"/>
+<rect x="939" y="1671" width="292" height="74" fill="#f7e1fb"/>
+<path d="M939,1745V1671H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,1671V1745H939" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="951" y="1695" font-size="14" font-weight="700" fill="#4d23cf">mainCRTStartup</text>
+<text x="951" y="1715" font-size="12" fill="#2a1f5e">独立进程，3.5 KB，不带 CRT。参数：H:&lt;句柄&gt;</text>
+<text x="951" y="1732" font-size="12" fill="#2a1f5e">或 PID、方向、宽、高、刷新率、设备名。</text>
+<rect x="939" y="1753" width="292" height="74" fill="#f7e1fb"/>
+<path d="M939,1827V1753H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,1753V1827H939" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="951" y="1777" font-size="14" font-weight="700" fill="#4d23cf">等待</text>
+<text x="951" y="1797" font-size="12" fill="#2a1f5e">一直等到游戏真正退出。等待本身出错就放弃，不</text>
+<text x="951" y="1814" font-size="12" fill="#2a1f5e">去动还在跑的游戏。</text>
+<rect x="939" y="1835" width="292" height="74" fill="#f7e1fb"/>
+<path d="M939,1909V1835H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,1835V1909H939" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="951" y="1859" font-size="14" font-weight="700" fill="#4d23cf">还原</text>
+<text x="951" y="1879" font-size="12" fill="#2a1f5e">然后最多试 5 次：ChangeDisplaySettingsExW 转</text>
+<text x="951" y="1896" font-size="12" fill="#2a1f5e">回竖屏。</text>
+<rect x="506" y="1766" width="24" height="4" fill="#4d23cf"/>
+<rect x="530" y="1761" width="2" height="14" fill="#4d23cf"/>
+<rect x="532" y="1763" width="2" height="10" fill="#4d23cf"/>
+<rect x="534" y="1765" width="2" height="6" fill="#4d23cf"/>
+<rect x="536" y="1767" width="2" height="2" fill="#4d23cf"/>
+<rect x="886" y="1766" width="24" height="4" fill="#4d23cf"/>
+<rect x="910" y="1761" width="2" height="14" fill="#4d23cf"/>
+<rect x="912" y="1763" width="2" height="10" fill="#4d23cf"/>
+<rect x="914" y="1765" width="2" height="6" fill="#4d23cf"/>
+<rect x="916" y="1767" width="2" height="2" fill="#4d23cf"/>
+<rect x="638" y="2107" width="4" height="30" fill="#4d23cf"/>
+<rect x="633" y="2137" width="14" height="2" fill="#4d23cf"/>
+<rect x="635" y="2139" width="10" height="2" fill="#4d23cf"/>
+<rect x="637" y="2141" width="6" height="2" fill="#4d23cf"/>
+<rect x="639" y="2143" width="2" height="2" fill="#4d23cf"/>
+<text x="656" y="2130" font-size="12" fill="#6f6290">由 ② ExoAudioInstallAsync 启动，③ ExoAudioEnsureReady 等它就绪</text>
+<rect x="34" y="2153" width="1220" height="209" fill="rgba(77,35,207,.5)"/>
+<rect x="30" y="2149" width="1220" height="209" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="35" y="2154" width="1210" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M53,2163h1.5v1.5h-1.5zM51.5,2164.5h1.5v1.5h-1.5zM53,2164.5h1.5v1.5h-1.5zM57.5,2164.5h1.5v1.5h-1.5zM50,2166h1.5v1.5h-1.5zM51.5,2166h1.5v1.5h-1.5zM53,2166h1.5v1.5h-1.5zM59,2166h1.5v1.5h-1.5zM44,2167.5h1.5v1.5h-1.5zM45.5,2167.5h1.5v1.5h-1.5zM47,2167.5h1.5v1.5h-1.5zM48.5,2167.5h1.5v1.5h-1.5zM50,2167.5h1.5v1.5h-1.5zM51.5,2167.5h1.5v1.5h-1.5zM53,2167.5h1.5v1.5h-1.5zM56,2167.5h1.5v1.5h-1.5zM60.5,2167.5h1.5v1.5h-1.5zM44,2169h1.5v1.5h-1.5zM45.5,2169h1.5v1.5h-1.5zM47,2169h1.5v1.5h-1.5zM48.5,2169h1.5v1.5h-1.5zM50,2169h1.5v1.5h-1.5zM51.5,2169h1.5v1.5h-1.5zM53,2169h1.5v1.5h-1.5zM57.5,2169h1.5v1.5h-1.5zM60.5,2169h1.5v1.5h-1.5zM44,2170.5h1.5v1.5h-1.5zM45.5,2170.5h1.5v1.5h-1.5zM47,2170.5h1.5v1.5h-1.5zM48.5,2170.5h1.5v1.5h-1.5zM50,2170.5h1.5v1.5h-1.5zM51.5,2170.5h1.5v1.5h-1.5zM53,2170.5h1.5v1.5h-1.5zM57.5,2170.5h1.5v1.5h-1.5zM60.5,2170.5h1.5v1.5h-1.5zM44,2172h1.5v1.5h-1.5zM45.5,2172h1.5v1.5h-1.5zM47,2172h1.5v1.5h-1.5zM48.5,2172h1.5v1.5h-1.5zM50,2172h1.5v1.5h-1.5zM51.5,2172h1.5v1.5h-1.5zM53,2172h1.5v1.5h-1.5zM56,2172h1.5v1.5h-1.5zM60.5,2172h1.5v1.5h-1.5zM50,2173.5h1.5v1.5h-1.5zM51.5,2173.5h1.5v1.5h-1.5zM53,2173.5h1.5v1.5h-1.5zM59,2173.5h1.5v1.5h-1.5zM51.5,2175h1.5v1.5h-1.5zM53,2175h1.5v1.5h-1.5zM57.5,2175h1.5v1.5h-1.5zM53,2176.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="64" y="2175" font-size="16" font-weight="700" fill="#4d23cf">⑧ 音频</text>
+<text x="132" y="2174" font-size="12" fill="#6f6290">audio_exo.h，自己的工作线程</text>
+<rect x="1221" y="2159" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M1226,2164l10,10M1236,2164l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1198" y="2159" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1203" y="2164" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1175" y="2159" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1180" y="2171" width="10" height="2" fill="#4d23cf"/>
+<rect x="35" y="2188" width="1210" height="153" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="36" y="2347" width="61" height="7" fill="#eaa0e8"/>
+<rect x="100" y="2347" width="7" height="7" fill="#ff7fc4"/>
+<rect x="49" y="2202" width="270" height="125" fill="#f7e1fb"/>
+<path d="M49,2327V2202H319" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M319,2202V2327H49" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="61" y="2226" font-size="14" font-weight="700" fill="#4d23cf">InstallAudioExoThreadProc</text>
+<text x="61" y="2246" font-size="12" fill="#2a1f5e">钉住 MMDevApi.dll，全进程只改一次</text>
+<text x="61" y="2263" font-size="12" fill="#2a1f5e">IMMDevice::Activate（第 3 格）。</text>
+<rect x="323" y="2262.5" width="20" height="4" fill="#4d23cf"/>
+<rect x="343" y="2257.5" width="2" height="14" fill="#4d23cf"/>
+<rect x="345" y="2259.5" width="2" height="10" fill="#4d23cf"/>
+<rect x="347" y="2261.5" width="2" height="6" fill="#4d23cf"/>
+<rect x="349" y="2263.5" width="2" height="2" fill="#4d23cf"/>
+<rect x="353" y="2202" width="270" height="125" fill="#f7e1fb"/>
+<path d="M353,2327V2202H623" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M623,2202V2327H353" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="365" y="2226" font-size="14" font-weight="700" fill="#4d23cf">Hooked_MMDevice_Activate</text>
+<text x="365" y="2246" font-size="12" fill="#2a1f5e">只管输出设备：把游戏要的 IAudioClient 包</text>
+<text x="365" y="2263" font-size="12" fill="#2a1f5e">一层。</text>
+<rect x="627" y="2262.5" width="20" height="4" fill="#4d23cf"/>
+<rect x="647" y="2257.5" width="2" height="14" fill="#4d23cf"/>
+<rect x="649" y="2259.5" width="2" height="10" fill="#4d23cf"/>
+<rect x="651" y="2261.5" width="2" height="6" fill="#4d23cf"/>
+<rect x="653" y="2263.5" width="2" height="2" fill="#4d23cf"/>
+<rect x="657" y="2202" width="270" height="125" fill="#f7e1fb"/>
+<path d="M657,2327V2202H927" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M927,2202V2327H657" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="669" y="2226" font-size="14" font-weight="700" fill="#4d23cf">ExoAudioClient</text>
+<rect x="670" y="2240" width="4" height="4" fill="#eaa0e8"/>
+<text x="681" y="2246" font-size="12" fill="#2a1f5e">Initialize：独占 48 kHz 16-bit PCM，4</text>
+<text x="681" y="2263" font-size="12" fill="#2a1f5e">ms（3–20），对齐失败自动重试</text>
+<rect x="670" y="2274" width="4" height="4" fill="#eaa0e8"/>
+<text x="681" y="2280" font-size="12" fill="#2a1f5e">raw_shared：RAW 流选项，绕过厂商音效</text>
+<rect x="670" y="2291" width="4" height="4" fill="#eaa0e8"/>
+<text x="681" y="2297" font-size="12" fill="#2a1f5e">IsFormatSupported：设备接受 16-bit 独占</text>
+<text x="681" y="2314" font-size="12" fill="#2a1f5e">就回答支持</text>
+<rect x="931" y="2262.5" width="20" height="4" fill="#4d23cf"/>
+<rect x="951" y="2257.5" width="2" height="14" fill="#4d23cf"/>
+<rect x="953" y="2259.5" width="2" height="10" fill="#4d23cf"/>
+<rect x="955" y="2261.5" width="2" height="6" fill="#4d23cf"/>
+<rect x="957" y="2263.5" width="2" height="2" fill="#4d23cf"/>
+<rect x="961" y="2202" width="270" height="125" fill="#f7e1fb"/>
+<path d="M961,2327V2202H1231" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1231,2202V2327H961" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="973" y="2226" font-size="14" font-weight="700" fill="#4d23cf">ExoAudioRenderClient</text>
+<rect x="974" y="2240" width="4" height="4" fill="#eaa0e8"/>
+<text x="985" y="2246" font-size="12" fill="#2a1f5e">GetBuffer：按游戏原格式给一块中转缓冲</text>
+<rect x="974" y="2257" width="4" height="4" fill="#eaa0e8"/>
+<text x="985" y="2263" font-size="12" fill="#2a1f5e">ReleaseBuffer：SSE2 把 Float32 / Int32</text>
+<text x="985" y="2280" font-size="12" fill="#2a1f5e">/ Int24 转成 Int16；挂 MMCSS “Pro</text>
+<text x="985" y="2297" font-size="12" fill="#2a1f5e">Audio”</text>
+<rect x="34" y="2392" width="760" height="230" fill="rgba(77,35,207,.5)"/>
+<rect x="30" y="2388" width="760" height="230" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="35" y="2393" width="750" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M51.5,2402h1.5v1.5h-1.5zM51.5,2403.5h1.5v1.5h-1.5zM50,2405h1.5v1.5h-1.5zM51.5,2405h1.5v1.5h-1.5zM53,2405h1.5v1.5h-1.5zM44,2406.5h1.5v1.5h-1.5zM45.5,2406.5h1.5v1.5h-1.5zM47,2406.5h1.5v1.5h-1.5zM48.5,2406.5h1.5v1.5h-1.5zM50,2406.5h1.5v1.5h-1.5zM51.5,2406.5h1.5v1.5h-1.5zM53,2406.5h1.5v1.5h-1.5zM54.5,2406.5h1.5v1.5h-1.5zM56,2406.5h1.5v1.5h-1.5zM57.5,2406.5h1.5v1.5h-1.5zM59,2406.5h1.5v1.5h-1.5zM45.5,2408h1.5v1.5h-1.5zM47,2408h1.5v1.5h-1.5zM48.5,2408h1.5v1.5h-1.5zM50,2408h1.5v1.5h-1.5zM51.5,2408h1.5v1.5h-1.5zM53,2408h1.5v1.5h-1.5zM54.5,2408h1.5v1.5h-1.5zM56,2408h1.5v1.5h-1.5zM57.5,2408h1.5v1.5h-1.5zM47,2409.5h1.5v1.5h-1.5zM48.5,2409.5h1.5v1.5h-1.5zM50,2409.5h1.5v1.5h-1.5zM51.5,2409.5h1.5v1.5h-1.5zM53,2409.5h1.5v1.5h-1.5zM54.5,2409.5h1.5v1.5h-1.5zM56,2409.5h1.5v1.5h-1.5zM47,2411h1.5v1.5h-1.5zM48.5,2411h1.5v1.5h-1.5zM50,2411h1.5v1.5h-1.5zM53,2411h1.5v1.5h-1.5zM54.5,2411h1.5v1.5h-1.5zM56,2411h1.5v1.5h-1.5zM45.5,2412.5h1.5v1.5h-1.5zM47,2412.5h1.5v1.5h-1.5zM56,2412.5h1.5v1.5h-1.5zM57.5,2412.5h1.5v1.5h-1.5zM45.5,2414h1.5v1.5h-1.5zM57.5,2414h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="64" y="2414" font-size="16" font-weight="700" fill="#4d23cf">v5.3 · 2026-12-09</text>
+<text x="212" y="2413" font-size="12" fill="#6f6290">最后一次更新改了什么</text>
+<rect x="761" y="2398" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M766,2403l10,10M776,2403l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="738" y="2398" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="743" y="2403" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="715" y="2398" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="720" y="2410" width="10" height="2" fill="#4d23cf"/>
+<rect x="35" y="2427" width="750" height="174" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="36" y="2607" width="61" height="7" fill="#eaa0e8"/>
+<rect x="100" y="2607" width="7" height="7" fill="#ff7fc4"/>
+<rect x="49" y="2441" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="47" y="2439" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="52" y="2453" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="99" y="2453" font-size="12" fill="#2a1f5e">默认节拍：singularity_tearing 1 → 0，JIT 延迟关掉。改成 Present(1, 0) + 可等待对象，MaxFrameLatency = 1。</text>
+<rect x="49" y="2466" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="47" y="2464" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="52" y="2478" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="99" y="2478" font-size="12" fill="#2a1f5e">等待不再可被打断；初始的可等待令牌全部排空。</text>
+<rect x="49" y="2491" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="47" y="2489" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="52" y="2503" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="99" y="2503" font-size="12" fill="#2a1f5e">层级自愈：护盾和 1 秒定时器发现游戏窗口跑到传送门上面，就把传送门拉回来。</text>
+<rect x="49" y="2516" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="47" y="2514" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="52" y="2528" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="99" y="2528" font-size="12" fill="#2a1f5e">Present(DXGI_PRESENT_TEST) 改问传送门。</text>
+<rect x="49" y="2541" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="47" y="2539" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="52" y="2553" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="99" y="2553" font-size="12" fill="#2a1f5e">提交失败：撕裂模式退回 Present(1, 0)；被遮挡就拉起传送门；连续失败 60 帧交还游戏的交换链。</text>
+<rect x="49" y="2566" width="34" height="18" fill="rgba(77,35,207,.5)"/>
+<rect x="47" y="2564" width="34" height="18" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="52" y="2578" font-size="12" font-weight="700" fill="#4d23cf">v5.3</text>
+<text x="99" y="2578" font-size="12" fill="#2a1f5e">LogFlush：警告立刻落盘，正常游玩一个字都不写。</text>
+<rect x="820" y="2388" width="430" height="230" fill="#e3e3e3" stroke="#4d23cf" stroke-width="2"/>
+<rect x="825" y="2393" width="420" height="30" fill="#e3e3e3" stroke="#4d23cf" stroke-width="2"/>
+<path d="M840,2402h1.5v1.5h-1.5zM844.5,2402h1.5v1.5h-1.5zM837,2403.5h1.5v1.5h-1.5zM838.5,2403.5h1.5v1.5h-1.5zM840,2403.5h1.5v1.5h-1.5zM841.5,2403.5h1.5v1.5h-1.5zM843,2403.5h1.5v1.5h-1.5zM844.5,2403.5h1.5v1.5h-1.5zM846,2403.5h1.5v1.5h-1.5zM847.5,2403.5h1.5v1.5h-1.5zM835.5,2405h1.5v1.5h-1.5zM837,2405h1.5v1.5h-1.5zM838.5,2405h1.5v1.5h-1.5zM840,2405h1.5v1.5h-1.5zM841.5,2405h1.5v1.5h-1.5zM843,2405h1.5v1.5h-1.5zM844.5,2405h1.5v1.5h-1.5zM846,2405h1.5v1.5h-1.5zM847.5,2405h1.5v1.5h-1.5zM849,2405h1.5v1.5h-1.5zM835.5,2406.5h1.5v1.5h-1.5zM837,2406.5h1.5v1.5h-1.5zM838.5,2406.5h1.5v1.5h-1.5zM846,2406.5h1.5v1.5h-1.5zM847.5,2406.5h1.5v1.5h-1.5zM849,2406.5h1.5v1.5h-1.5zM834,2408h1.5v1.5h-1.5zM835.5,2408h1.5v1.5h-1.5zM837,2408h1.5v1.5h-1.5zM847.5,2408h1.5v1.5h-1.5zM849,2408h1.5v1.5h-1.5zM850.5,2408h1.5v1.5h-1.5zM835.5,2409.5h1.5v1.5h-1.5zM837,2409.5h1.5v1.5h-1.5zM847.5,2409.5h1.5v1.5h-1.5zM849,2409.5h1.5v1.5h-1.5zM835.5,2411h1.5v1.5h-1.5zM837,2411h1.5v1.5h-1.5zM847.5,2411h1.5v1.5h-1.5zM849,2411h1.5v1.5h-1.5zM834,2412.5h1.5v1.5h-1.5zM835.5,2412.5h1.5v1.5h-1.5zM837,2412.5h1.5v1.5h-1.5zM847.5,2412.5h1.5v1.5h-1.5zM849,2412.5h1.5v1.5h-1.5zM850.5,2412.5h1.5v1.5h-1.5zM835.5,2414h1.5v1.5h-1.5zM837,2414h1.5v1.5h-1.5zM838.5,2414h1.5v1.5h-1.5zM846,2414h1.5v1.5h-1.5zM847.5,2414h1.5v1.5h-1.5zM849,2414h1.5v1.5h-1.5zM835.5,2415.5h1.5v1.5h-1.5zM837,2415.5h1.5v1.5h-1.5zM838.5,2415.5h1.5v1.5h-1.5zM840,2415.5h1.5v1.5h-1.5zM841.5,2415.5h1.5v1.5h-1.5zM843,2415.5h1.5v1.5h-1.5zM844.5,2415.5h1.5v1.5h-1.5zM846,2415.5h1.5v1.5h-1.5zM847.5,2415.5h1.5v1.5h-1.5zM849,2415.5h1.5v1.5h-1.5zM837,2417h1.5v1.5h-1.5zM838.5,2417h1.5v1.5h-1.5zM840,2417h1.5v1.5h-1.5zM841.5,2417h1.5v1.5h-1.5zM843,2417h1.5v1.5h-1.5zM844.5,2417h1.5v1.5h-1.5zM846,2417h1.5v1.5h-1.5zM847.5,2417h1.5v1.5h-1.5zM840,2418.5h1.5v1.5h-1.5zM844.5,2418.5h1.5v1.5h-1.5z" fill="#6f6290"/>
+<text x="854" y="2414" font-size="16" font-weight="700" fill="#4d23cf">共用小工具</text>
+<rect x="1221" y="2398" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M1226,2403l10,10M1236,2403l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1198" y="2398" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1203" y="2403" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1175" y="2398" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1180" y="2410" width="10" height="2" fill="#4d23cf"/>
+<rect x="825" y="2427" width="420" height="174" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="826" y="2607" width="61" height="7" fill="#eaa0e8"/>
+<rect x="890" y="2607" width="7" height="7" fill="#ff7fc4"/>
+<text x="839" y="2453" font-size="12" fill="#2a1f5e">RestoreDisplayOrientationOnce · EnsurePortalAboveUnity ·</text>
+<text x="839" y="2470" font-size="12" fill="#2a1f5e">AuditDesktopOverlaps · DetectMonitorRefreshPeriodUs ·</text>
+<text x="839" y="2487" font-size="12" fill="#2a1f5e">RefreshKmtMonitorBinding · CloseKmtAdapter · HighPrecisionDelayUs</text>
+<text x="839" y="2504" font-size="12" fill="#2a1f5e">· CheckTearingSupport · CreateShadowTextureAndSrv ·</text>
+<text x="839" y="2521" font-size="12" fill="#2a1f5e">RebuildCachedBackRtv · ToFlipCompatibleFormat · LogWindowGeometry</text>
+<text x="839" y="2538" font-size="12" fill="#2a1f5e">· LogRaw / LogFlush · 零 CRT 的 memset / memcpy / new / delete</text>
+<rect x="0" y="2648" width="1280" height="40" fill="#f7e1fb"/>
+<rect x="0" y="2648" width="1280" height="2" fill="#4d23cf"/>
+<rect x="8" y="2655" width="92" height="27" fill="#f7e1fb"/>
+<path d="M8,2682V2655H100" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M100,2655V2682H8" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M21.5,2663h1.5v1.5h-1.5zM23,2663h1.5v1.5h-1.5zM29,2663h1.5v1.5h-1.5zM30.5,2663h1.5v1.5h-1.5zM20,2664.5h1.5v1.5h-1.5zM21.5,2664.5h1.5v1.5h-1.5zM23,2664.5h1.5v1.5h-1.5zM24.5,2664.5h1.5v1.5h-1.5zM27.5,2664.5h1.5v1.5h-1.5zM29,2664.5h1.5v1.5h-1.5zM30.5,2664.5h1.5v1.5h-1.5zM32,2664.5h1.5v1.5h-1.5zM20,2666h1.5v1.5h-1.5zM21.5,2666h1.5v1.5h-1.5zM23,2666h1.5v1.5h-1.5zM24.5,2666h1.5v1.5h-1.5zM26,2666h1.5v1.5h-1.5zM27.5,2666h1.5v1.5h-1.5zM29,2666h1.5v1.5h-1.5zM30.5,2666h1.5v1.5h-1.5zM32,2666h1.5v1.5h-1.5zM20,2667.5h1.5v1.5h-1.5zM21.5,2667.5h1.5v1.5h-1.5zM23,2667.5h1.5v1.5h-1.5zM24.5,2667.5h1.5v1.5h-1.5zM26,2667.5h1.5v1.5h-1.5zM27.5,2667.5h1.5v1.5h-1.5zM29,2667.5h1.5v1.5h-1.5zM30.5,2667.5h1.5v1.5h-1.5zM32,2667.5h1.5v1.5h-1.5zM21.5,2669h1.5v1.5h-1.5zM23,2669h1.5v1.5h-1.5zM24.5,2669h1.5v1.5h-1.5zM26,2669h1.5v1.5h-1.5zM27.5,2669h1.5v1.5h-1.5zM29,2669h1.5v1.5h-1.5zM30.5,2669h1.5v1.5h-1.5zM23,2670.5h1.5v1.5h-1.5zM24.5,2670.5h1.5v1.5h-1.5zM26,2670.5h1.5v1.5h-1.5zM27.5,2670.5h1.5v1.5h-1.5zM29,2670.5h1.5v1.5h-1.5zM24.5,2672h1.5v1.5h-1.5zM26,2672h1.5v1.5h-1.5zM27.5,2672h1.5v1.5h-1.5zM26,2673.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="40" y="2674" font-size="12" font-weight="700" fill="#4d23cf">start</text>
+<rect x="110" y="2655" width="130" height="27" fill="#ffffff"/>
+<path d="M110,2682V2655H240" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M240,2655V2682H110" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<text x="122" y="2674" font-size="12" font-weight="700" fill="#4d23cf">dxgi.dll</text>
+<rect x="248" y="2655" width="170" height="27" fill="#f7e1fb"/>
+<path d="M248,2682V2655H418" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M418,2655V2682H248" fill="none" stroke="#815cdd" stroke-width="2"/>
+<text x="260" y="2674" font-size="12" fill="#6f6290">singularity_watchdog.exe</text>
+<rect x="1220" y="2655" width="52" height="27" fill="#f7e1fb"/>
+<path d="M1220,2682V2655H1272" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M1272,2655V2682H1220" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<text x="1246" y="2674" font-size="12" text-anchor="middle" fill="#4d23cf">v5.3</text>
+</svg>
