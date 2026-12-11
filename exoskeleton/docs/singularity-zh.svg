@@ -1,327 +1,308 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1120" viewBox="0 0 1200 1120" font-family="PixelM, 'Microsoft YaHei UI', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif"><style>@font-face{font-family:PixelM;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:PixelM;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAXUAAwAAAAAEqAAAAWEB90PaQAAAAAAAAAAAAAAAAAAAAAAAAAABlYAgTwIBBEICpoIkncBNgIkA4IIC4EGAAQgBYJ+ByAbtA2jonYPSkUE/yGBTlnhsYOrxZLZLNskJZfpXiZXsSQG+Zh0d2QH2ef/x38vdoun4mn+P/fuvvH3bmzhKTBJ8jBKKJMogTpe/I8f579Bpd0INEglLOU1t/mLbcR/3fZ1RxJgivkF3iTaeAhN0wQayIeUJpk5S0G9ICNOeiG34C3OQj4kgkyNNt5NGvvCS9Q14UCPQIGCxBmUzIe31vi35ZH+QCccdU/a3ZKNNAphowlH/e9+rzYpgqsElixklWFhc2+S17z7PuaXgNPfEavanckJN0V+LBygndRTevuHb4/bsf3lnGqQalj6/QxQfnWAAHzUHoT7+2X0soRthz1L1WdhtgAIn2TisyZgfjToQTLcEBAnxHkm94hsMd7zy68APNOUgIiOkVdEUkZWWV3PwsraP/UqYILnkrpWfjHp7vKqmgb/Cur7//v9/nh/e71ezqfjsvZaHxcMp2Q6XS1TKZW65bfTF0h+Sjcb8XMHGYEqwSjgsFKBvLTnac7JtRu/V85wSTd1tdVXb2Nbp3mu4ZUpGN8fNvmoD3Fj9f2BGca+uhrqxPZDfJa6g66mYKvvam2bLqrHjm2N3dDO85TiFQv4Y0Xu8LdWMNtCl3hGpRm2PuIp0wqfnlaUc3mQb/EFLIBEnsNbtTCpcSn2m5hrqtL2xvAZY91JwooYMJIXrZfdrknLjKMUpcOgP7ClzUOVk689dLvuzEktfqF/yqteX/BN5lxzUTpiGAIpg4wHcYanRyhwtt1WiLyg18iHXBVEWM5Wpkx2pBIJEaF7abeTc82MFYmAox3g0CDQTDUzZINkkbu6imTn3VeKlYE7VyIgLE1+OZ7AQkBy7YtmGPfOgejxMkGLp+jBRZ9QCXtLVlKvMGdULkn1qt/pC0kYYJ6CMsVr2O2QB2RVWyv43sFKOF6OqLEfXQbw/JnpRWggoKtrvkmEZBt5Zd+OiI8qPmZazKEKBbEzudphB8bKiBesJxZEEVPA/7w07JW6lmxCHrnI/9KpffosK3+k7CCoeNFDLgjp/ms8FMyM5pkyMh5UDR6XIHCgSIcIOX9D6gHv/zmENBWwA4JQiCSWPwE4pVsCom1ZLQK26QrwJFhN4zyIaeW4Q1lbmVGqjMYfamJ51Ib0aLlmOUG7ZSaBRUA1G1Ae+7hithUydMrjN93HtNT22K7P5vtPWzyXm/bnE5+30HMEfTe9+7XiOCC8sJLYMXRwSPWWeysZJqkEBwXitkUiBqG4nse224vlFqYPadFurwIPRsVNZ6MC15oprS+isRAsaXLhF4FRTqcBPV/Aqk6vzHnORw/maqYmxmWKpIHZQchzspyP/JnPbejyBSUT4KaemqlpQytwdAmVcWv/LEf6rnrQssXC9ju7QE4S6ZlQyy9lZT3gWCcbPzyxefP5AmW0sJvJWj+zYd7ei758sSYuAetotinib+CDu1EofxnsCbxXlC7lEvnotf20VBJCLh/dyNN59SU6y/hj2i/6npZrECwGLYVBFnVIHMttgroaH9zeEE4vhGDvJJaE3gL42QGaYzptbHhF1reglQsvqDS6rVUe3uGA8isFi1uliqv5MxVS00YgZ/QWCDN2c+9PLZbn3d7L+f4E1vOon6+sd5bhT6bIF8DrozII+Fi76bVvAzBsnB2VEbVQFnhPCOfwNi3U/CjIhxenNep/At9a9bCpwUB5iK3YYsARR8BWrImgUssJ7lR3AOyhUBWpOaqY7VIlDkpVauZQZVh4/CnTLIydrp65gbqqmhHAYccFZCSk5EAQH3Dp6iAHIwZqc0NZ0cgO1s3UYktQzxscG+a3lLHpainBSyhTNVDDiGwR0F0bTQSsxC/KCKmg4ne9+Sb1NIMo1Zl4nSEHo4L3KntlCi2O01YfGQ==) format('woff2')}</style>
-<rect x="0" y="0" width="1200" height="1120" fill="#f9e3ff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1110" viewBox="0 0 1200 1110" font-family="PixelM, 'Microsoft YaHei UI', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif"><style>@font-face{font-family:PixelM;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:PixelM;font-weight:700;src:url(data:font/woff2;base64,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) format('woff2')}</style>
+<rect x="0" y="0" width="1200" height="1110" fill="#f9e3ff"/>
 <rect x="575" y="14" width="40" height="10" fill="#fff6ff"/>
 <rect x="565" y="24" width="65" height="10" fill="#fff6ff"/>
 <rect x="560" y="34" width="90" height="10" fill="#fff6ff"/>
 <rect x="580" y="44" width="45" height="5" fill="#fff6ff"/>
-<rect x="1049" y="250" width="24" height="6" fill="#fff6ff"/>
-<rect x="1043" y="256" width="39" height="6" fill="#fff6ff"/>
-<rect x="1040" y="262" width="54" height="6" fill="#fff6ff"/>
-<rect x="1052" y="268" width="27" height="3" fill="#fff6ff"/>
-<rect x="572" y="578" width="32" height="8" fill="#fff6ff"/>
-<rect x="564" y="586" width="52" height="8" fill="#fff6ff"/>
-<rect x="560" y="594" width="72" height="8" fill="#fff6ff"/>
-<rect x="576" y="602" width="36" height="4" fill="#fff6ff"/>
-<rect x="32" y="1040" width="32" height="8" fill="#fff6ff"/>
-<rect x="24" y="1048" width="52" height="8" fill="#fff6ff"/>
-<rect x="20" y="1056" width="72" height="8" fill="#fff6ff"/>
-<rect x="36" y="1064" width="36" height="4" fill="#fff6ff"/>
-<rect x="889" y="1060" width="24" height="6" fill="#fff6ff"/>
-<rect x="883" y="1066" width="39" height="6" fill="#fff6ff"/>
-<rect x="880" y="1072" width="54" height="6" fill="#fff6ff"/>
-<rect x="892" y="1078" width="27" height="3" fill="#fff6ff"/>
+<rect x="789" y="150" width="24" height="6" fill="#fff6ff"/>
+<rect x="783" y="156" width="39" height="6" fill="#fff6ff"/>
+<rect x="780" y="162" width="54" height="6" fill="#fff6ff"/>
+<rect x="792" y="168" width="27" height="3" fill="#fff6ff"/>
+<rect x="572" y="608" width="32" height="8" fill="#fff6ff"/>
+<rect x="564" y="616" width="52" height="8" fill="#fff6ff"/>
+<rect x="560" y="624" width="72" height="8" fill="#fff6ff"/>
+<rect x="576" y="632" width="36" height="4" fill="#fff6ff"/>
+<rect x="32" y="1070" width="32" height="8" fill="#fff6ff"/>
+<rect x="24" y="1078" width="52" height="8" fill="#fff6ff"/>
+<rect x="20" y="1086" width="72" height="8" fill="#fff6ff"/>
+<rect x="36" y="1094" width="36" height="4" fill="#fff6ff"/>
+<rect x="889" y="1090" width="24" height="6" fill="#fff6ff"/>
+<rect x="883" y="1096" width="39" height="6" fill="#fff6ff"/>
+<rect x="880" y="1102" width="54" height="6" fill="#fff6ff"/>
+<rect x="892" y="1108" width="27" height="3" fill="#fff6ff"/>
 <rect x="760" y="30" width="2" height="14" fill="#ffffff"/>
 <rect x="754" y="36" width="14" height="2" fill="#ffffff"/>
-<rect x="700" y="258" width="2" height="14" fill="#ffffff"/>
-<rect x="694" y="264" width="14" height="2" fill="#ffffff"/>
-<rect x="1180" y="584" width="2" height="14" fill="#ffffff"/>
-<rect x="1174" y="590" width="14" height="2" fill="#ffffff"/>
-<rect x="20" y="594" width="2" height="14" fill="#ffffff"/>
-<rect x="14" y="600" width="14" height="2" fill="#ffffff"/>
-<rect x="640" y="1068" width="2" height="14" fill="#ffffff"/>
-<rect x="634" y="1074" width="14" height="2" fill="#ffffff"/>
+<rect x="700" y="288" width="2" height="14" fill="#ffffff"/>
+<rect x="694" y="294" width="14" height="2" fill="#ffffff"/>
+<rect x="1180" y="614" width="2" height="14" fill="#ffffff"/>
+<rect x="1174" y="620" width="14" height="2" fill="#ffffff"/>
+<rect x="20" y="624" width="2" height="14" fill="#ffffff"/>
+<rect x="14" y="630" width="14" height="2" fill="#ffffff"/>
+<rect x="640" y="1098" width="2" height="14" fill="#ffffff"/>
+<rect x="634" y="1104" width="14" height="2" fill="#ffffff"/>
 <rect x="420" y="214" width="2" height="14" fill="#ffffff"/>
 <rect x="414" y="220" width="14" height="2" fill="#ffffff"/>
 <text x="43" y="59" font-size="28" font-weight="700" fill="#eaa0e8">Unity 2018 游戏到竖屏的两条路</text>
 <text x="40" y="56" font-size="28" font-weight="700" fill="#4d23cf">Unity 2018 游戏到竖屏的两条路</text>
 <rect x="40" y="70" width="514" height="22" fill="#fffb83"/>
 <text x="48" y="86" font-size="12" fill="#2a1f5e">同一个游戏 · 同一块显卡 · 同一台 4K 60 Hz 显示器 · 每个数字都是 PresentMon 2.6 实测</text>
-<clipPath id="mascot"><rect x="0" y="0" width="1196" height="404"/></clipPath><g clip-path="url(#mascot)">
-<image x="800" y="18" width="436" height="386" style="image-rendering:pixelated" href="data:image/png;base64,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"/>
-</g>
-<rect x="570" y="146" width="224" height="40" fill="rgba(77,35,207,.5)"/>
-<rect x="566" y="142" width="224" height="40" fill="#ffffff" stroke="#4d23cf" stroke-width="2"/>
-<path d="M789,153 L846,168 L789,169" fill="#ffffff" stroke="#4d23cf" stroke-width="2" stroke-linejoin="miter"/>
-<rect x="787" y="154" width="4" height="14" fill="#ffffff"/>
-<path d="M579.5,156h1.5v1.5h-1.5zM581,156h1.5v1.5h-1.5zM587,156h1.5v1.5h-1.5zM588.5,156h1.5v1.5h-1.5zM578,157.5h1.5v1.5h-1.5zM579.5,157.5h1.5v1.5h-1.5zM581,157.5h1.5v1.5h-1.5zM582.5,157.5h1.5v1.5h-1.5zM585.5,157.5h1.5v1.5h-1.5zM587,157.5h1.5v1.5h-1.5zM588.5,157.5h1.5v1.5h-1.5zM590,157.5h1.5v1.5h-1.5zM578,159h1.5v1.5h-1.5zM579.5,159h1.5v1.5h-1.5zM581,159h1.5v1.5h-1.5zM582.5,159h1.5v1.5h-1.5zM584,159h1.5v1.5h-1.5zM585.5,159h1.5v1.5h-1.5zM587,159h1.5v1.5h-1.5zM588.5,159h1.5v1.5h-1.5zM590,159h1.5v1.5h-1.5zM578,160.5h1.5v1.5h-1.5zM579.5,160.5h1.5v1.5h-1.5zM581,160.5h1.5v1.5h-1.5zM582.5,160.5h1.5v1.5h-1.5zM584,160.5h1.5v1.5h-1.5zM585.5,160.5h1.5v1.5h-1.5zM587,160.5h1.5v1.5h-1.5zM588.5,160.5h1.5v1.5h-1.5zM590,160.5h1.5v1.5h-1.5zM579.5,162h1.5v1.5h-1.5zM581,162h1.5v1.5h-1.5zM582.5,162h1.5v1.5h-1.5zM584,162h1.5v1.5h-1.5zM585.5,162h1.5v1.5h-1.5zM587,162h1.5v1.5h-1.5zM588.5,162h1.5v1.5h-1.5zM581,163.5h1.5v1.5h-1.5zM582.5,163.5h1.5v1.5h-1.5zM584,163.5h1.5v1.5h-1.5zM585.5,163.5h1.5v1.5h-1.5zM587,163.5h1.5v1.5h-1.5zM582.5,165h1.5v1.5h-1.5zM584,165h1.5v1.5h-1.5zM585.5,165h1.5v1.5h-1.5zM584,166.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
-<text x="596" y="168" font-size="16" font-weight="700" fill="#4d23cf">延迟 42.16 → 0.50 ms！</text>
-<rect x="30" y="268" width="1166" height="318" fill="#e3e3e3" stroke="#4d23cf" stroke-width="2"/>
-<rect x="35" y="273" width="1156" height="30" fill="#e3e3e3" stroke="#4d23cf" stroke-width="2"/>
-<path d="M45.5,282h1.5v1.5h-1.5zM47,282h1.5v1.5h-1.5zM53,282h1.5v1.5h-1.5zM54.5,282h1.5v1.5h-1.5zM44,283.5h1.5v1.5h-1.5zM45.5,283.5h1.5v1.5h-1.5zM47,283.5h1.5v1.5h-1.5zM48.5,283.5h1.5v1.5h-1.5zM51.5,283.5h1.5v1.5h-1.5zM53,283.5h1.5v1.5h-1.5zM54.5,283.5h1.5v1.5h-1.5zM56,283.5h1.5v1.5h-1.5zM44,285h1.5v1.5h-1.5zM45.5,285h1.5v1.5h-1.5zM47,285h1.5v1.5h-1.5zM48.5,285h1.5v1.5h-1.5zM50,285h1.5v1.5h-1.5zM51.5,285h1.5v1.5h-1.5zM53,285h1.5v1.5h-1.5zM54.5,285h1.5v1.5h-1.5zM56,285h1.5v1.5h-1.5zM44,286.5h1.5v1.5h-1.5zM45.5,286.5h1.5v1.5h-1.5zM47,286.5h1.5v1.5h-1.5zM48.5,286.5h1.5v1.5h-1.5zM50,286.5h1.5v1.5h-1.5zM51.5,286.5h1.5v1.5h-1.5zM53,286.5h1.5v1.5h-1.5zM54.5,286.5h1.5v1.5h-1.5zM56,286.5h1.5v1.5h-1.5zM45.5,288h1.5v1.5h-1.5zM47,288h1.5v1.5h-1.5zM48.5,288h1.5v1.5h-1.5zM50,288h1.5v1.5h-1.5zM51.5,288h1.5v1.5h-1.5zM53,288h1.5v1.5h-1.5zM54.5,288h1.5v1.5h-1.5zM47,289.5h1.5v1.5h-1.5zM48.5,289.5h1.5v1.5h-1.5zM50,289.5h1.5v1.5h-1.5zM51.5,289.5h1.5v1.5h-1.5zM53,289.5h1.5v1.5h-1.5zM48.5,291h1.5v1.5h-1.5zM50,291h1.5v1.5h-1.5zM51.5,291h1.5v1.5h-1.5zM50,292.5h1.5v1.5h-1.5z" fill="#6f6290"/>
-<text x="64" y="294" font-size="16" font-weight="700" fill="#4d23cf">stock.exe</text>
-<text x="148" y="293" font-size="12" fill="#6f6290">原版：每一帧都要绕道桌面合成器</text>
-<rect x="1167" y="278" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
-<path d="M1172,283l10,10M1182,283l-10,10" stroke="#4d23cf" stroke-width="2"/>
-<rect x="1144" y="278" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
-<rect x="1149" y="283" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
-<rect x="1121" y="278" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
-<rect x="1126" y="290" width="10" height="2" fill="#4d23cf"/>
-<rect x="35" y="307" width="1156" height="262" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
-<rect x="36" y="575" width="61" height="7" fill="#eaa0e8"/>
-<rect x="100" y="575" width="7" height="7" fill="#ff7fc4"/>
-<rect x="57" y="331" width="206" height="124" fill="#f7e1fb"/>
-<path d="M57,455V331H263" fill="none" stroke="#fdf2fe" stroke-width="2"/>
-<path d="M263,331V455H57" fill="none" stroke="#815cdd" stroke-width="2"/>
-<path d="M77,343h2v2h-2zM79,343h2v2h-2zM81,343h2v2h-2zM83,343h2v2h-2zM85,343h2v2h-2zM87,343h2v2h-2zM89,343h2v2h-2zM77,345h2v2h-2zM79,345h2v2h-2zM81,345h2v2h-2zM83,345h2v2h-2zM85,345h2v2h-2zM87,345h2v2h-2zM89,345h2v2h-2zM77,347h2v2h-2zM89,347h2v2h-2zM77,349h2v2h-2zM89,349h2v2h-2zM77,351h2v2h-2zM89,351h2v2h-2zM77,353h2v2h-2zM89,353h2v2h-2zM77,355h2v2h-2zM89,355h2v2h-2zM71,357h2v2h-2zM73,357h2v2h-2zM75,357h2v2h-2zM77,357h2v2h-2zM83,357h2v2h-2zM85,357h2v2h-2zM87,357h2v2h-2zM89,357h2v2h-2zM69,359h2v2h-2zM71,359h2v2h-2zM73,359h2v2h-2zM75,359h2v2h-2zM77,359h2v2h-2zM81,359h2v2h-2zM83,359h2v2h-2zM85,359h2v2h-2zM87,359h2v2h-2zM89,359h2v2h-2zM69,361h2v2h-2zM71,361h2v2h-2zM73,361h2v2h-2zM75,361h2v2h-2zM77,361h2v2h-2zM81,361h2v2h-2zM83,361h2v2h-2zM85,361h2v2h-2zM87,361h2v2h-2zM89,361h2v2h-2zM71,363h2v2h-2zM73,363h2v2h-2zM75,363h2v2h-2zM83,363h2v2h-2zM85,363h2v2h-2zM87,363h2v2h-2z" fill="#4d23cf"/>
-<text x="99" y="361" font-size="16" font-weight="700" fill="#4d23cf">Unity 2018 游戏</text>
-<text x="71" y="393" font-size="12" fill="#2a1f5e">D3D11</text>
-<text x="71" y="415" font-size="12" fill="#2a1f5e">画 2160×3840</text>
-<rect x="271" y="391" width="32" height="4" fill="#4d23cf"/>
-<rect x="303" y="386" width="2" height="14" fill="#4d23cf"/>
-<rect x="305" y="388" width="2" height="10" fill="#4d23cf"/>
-<rect x="307" y="390" width="2" height="6" fill="#4d23cf"/>
-<rect x="309" y="392" width="2" height="2" fill="#4d23cf"/>
-<rect x="319" y="331" width="232" height="124" fill="#f7e1fb"/>
-<path d="M319,455V331H551" fill="none" stroke="#fdf2fe" stroke-width="2"/>
-<path d="M551,331V455H319" fill="none" stroke="#815cdd" stroke-width="2"/>
-<path d="M331,343h2v2h-2zM333,343h2v2h-2zM335,343h2v2h-2zM337,343h2v2h-2zM339,343h2v2h-2zM341,343h2v2h-2zM343,343h2v2h-2zM345,343h2v2h-2zM347,343h2v2h-2zM349,343h2v2h-2zM331,345h2v2h-2zM349,345h2v2h-2zM331,347h2v2h-2zM335,347h2v2h-2zM337,347h2v2h-2zM339,347h2v2h-2zM341,347h2v2h-2zM343,347h2v2h-2zM345,347h2v2h-2zM349,347h2v2h-2zM331,349h2v2h-2zM349,349h2v2h-2zM331,351h2v2h-2zM335,351h2v2h-2zM337,351h2v2h-2zM339,351h2v2h-2zM341,351h2v2h-2zM349,351h2v2h-2zM331,353h2v2h-2zM349,353h2v2h-2zM351,353h2v2h-2zM353,353h2v2h-2zM331,355h2v2h-2zM333,355h2v2h-2zM335,355h2v2h-2zM337,355h2v2h-2zM339,355h2v2h-2zM341,355h2v2h-2zM343,355h2v2h-2zM345,355h2v2h-2zM347,355h2v2h-2zM349,355h2v2h-2zM353,355h2v2h-2zM335,357h2v2h-2zM353,357h2v2h-2zM335,359h2v2h-2zM339,359h2v2h-2zM341,359h2v2h-2zM343,359h2v2h-2zM345,359h2v2h-2zM347,359h2v2h-2zM353,359h2v2h-2zM335,361h2v2h-2zM353,361h2v2h-2zM335,363h2v2h-2zM337,363h2v2h-2zM339,363h2v2h-2zM341,363h2v2h-2zM343,363h2v2h-2zM345,363h2v2h-2zM347,363h2v2h-2zM349,363h2v2h-2zM351,363h2v2h-2zM353,363h2v2h-2z" fill="#4d23cf"/>
-<text x="361" y="361" font-size="16" font-weight="700" fill="#4d23cf">BitBlt 交换链</text>
-<text x="333" y="393" font-size="12" fill="#2a1f5e">SWAP_EFFECT_DISCARD</text>
-<text x="333" y="415" font-size="12" fill="#2a1f5e">Unity 2018 默认就是它</text>
-<rect x="559" y="391" width="32" height="4" fill="#4d23cf"/>
-<rect x="591" y="386" width="2" height="14" fill="#4d23cf"/>
-<rect x="593" y="388" width="2" height="10" fill="#4d23cf"/>
-<rect x="595" y="390" width="2" height="6" fill="#4d23cf"/>
-<rect x="597" y="392" width="2" height="2" fill="#4d23cf"/>
-<rect x="607" y="331" width="252" height="124" fill="#fde8f0"/>
-<path d="M607,455V331H859" fill="none" stroke="#fdf2fe" stroke-width="2"/>
-<path d="M859,331V455H607" fill="none" stroke="#e75252" stroke-width="2"/>
-<rect x="605" y="329" width="256" height="128" fill="none" stroke="#e75252" stroke-width="2"/>
-<path d="M619,343h2v2h-2zM621,343h2v2h-2zM623,343h2v2h-2zM625,343h2v2h-2zM627,343h2v2h-2zM629,343h2v2h-2zM631,343h2v2h-2zM633,343h2v2h-2zM619,345h2v2h-2zM633,345h2v2h-2zM619,347h2v2h-2zM625,347h2v2h-2zM627,347h2v2h-2zM629,347h2v2h-2zM631,347h2v2h-2zM633,347h2v2h-2zM635,347h2v2h-2zM637,347h2v2h-2zM639,347h2v2h-2zM619,349h2v2h-2zM625,349h2v2h-2zM639,349h2v2h-2zM619,351h2v2h-2zM621,351h2v2h-2zM623,351h2v2h-2zM625,351h2v2h-2zM639,351h2v2h-2zM625,353h2v2h-2zM639,353h2v2h-2zM625,355h2v2h-2zM631,355h2v2h-2zM633,355h2v2h-2zM635,355h2v2h-2zM637,355h2v2h-2zM639,355h2v2h-2zM641,355h2v2h-2zM643,355h2v2h-2zM625,357h2v2h-2zM627,357h2v2h-2zM629,357h2v2h-2zM631,357h2v2h-2zM643,357h2v2h-2zM631,359h2v2h-2zM643,359h2v2h-2zM631,361h2v2h-2zM643,361h2v2h-2zM631,363h2v2h-2zM633,363h2v2h-2zM635,363h2v2h-2zM637,363h2v2h-2zM639,363h2v2h-2zM641,363h2v2h-2zM643,363h2v2h-2z" fill="#e75252"/>
-<text x="649" y="361" font-size="16" font-weight="700" fill="#e75252">DWM 桌面合成器</text>
-<text x="621" y="393" font-size="12" fill="#2a1f5e">每帧经 GDI 拷贝一遍</text>
-<text x="621" y="415" font-size="12" fill="#2a1f5e">转 270°，再等桌面节拍</text>
-<rect x="831" y="319" width="22" height="22" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
-<text x="842" y="336" font-size="16" font-weight="700" text-anchor="middle" fill="#4d23cf">!</text>
-<rect x="867" y="391" width="176" height="4" fill="#4d23cf"/>
-<rect x="1043" y="386" width="2" height="14" fill="#4d23cf"/>
-<rect x="1045" y="388" width="2" height="10" fill="#4d23cf"/>
-<rect x="1047" y="390" width="2" height="6" fill="#4d23cf"/>
-<rect x="1049" y="392" width="2" height="2" fill="#4d23cf"/>
-<rect x="1069" y="325" width="70" height="118" fill="rgba(77,35,207,.5)"/>
-<rect x="1065" y="321" width="70" height="118" fill="#ffffff" stroke="#4d23cf" stroke-width="2"/>
-<rect x="1071" y="327" width="58" height="106" fill="#f6c3d3"/>
-<rect x="1077" y="337" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
-<rect x="1077" y="352" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
+<rect x="954" y="24" width="220" height="268" fill="rgba(77,35,207,.5)"/>
+<rect x="950" y="20" width="220" height="268" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="954" y="24" width="212" height="24" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M962,31h1v1h-1zM963,31h1v1h-1zM967,31h1v1h-1zM968,31h1v1h-1zM961,32h1v1h-1zM962,32h1v1h-1zM963,32h1v1h-1zM964,32h1v1h-1zM966,32h1v1h-1zM967,32h1v1h-1zM968,32h1v1h-1zM969,32h1v1h-1zM961,33h1v1h-1zM962,33h1v1h-1zM963,33h1v1h-1zM964,33h1v1h-1zM965,33h1v1h-1zM966,33h1v1h-1zM967,33h1v1h-1zM968,33h1v1h-1zM969,33h1v1h-1zM961,34h1v1h-1zM962,34h1v1h-1zM963,34h1v1h-1zM964,34h1v1h-1zM965,34h1v1h-1zM966,34h1v1h-1zM967,34h1v1h-1zM968,34h1v1h-1zM969,34h1v1h-1zM962,35h1v1h-1zM963,35h1v1h-1zM964,35h1v1h-1zM965,35h1v1h-1zM966,35h1v1h-1zM967,35h1v1h-1zM968,35h1v1h-1zM963,36h1v1h-1zM964,36h1v1h-1zM965,36h1v1h-1zM966,36h1v1h-1zM967,36h1v1h-1zM964,37h1v1h-1zM965,37h1v1h-1zM966,37h1v1h-1zM965,38h1v1h-1z" fill="#ff7fc4"/>
+<text x="976" y="41" font-size="12" font-weight="700" fill="#4d23cf">主播的铁碗</text>
+<rect x="954" y="51" width="212" height="233" fill="#fdf1ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="962" y="59" width="196" height="196" fill="#ffffff" stroke="#4d23cf" stroke-width="2"/>
+<path d="M978,75h28v4h-28zM1010,75h8v4h-8zM1026,75h8v4h-8zM1054,75h4v4h-4zM1062,75h8v4h-8zM1090,75h4v4h-4zM1098,75h4v4h-4zM1114,75h28v4h-28zM978,79h4v4h-4zM1002,79h4v4h-4zM1010,79h4v4h-4zM1018,79h12v4h-12zM1034,79h4v4h-4zM1042,79h8v4h-8zM1054,79h4v4h-4zM1090,79h16v4h-16zM1114,79h4v4h-4zM1138,79h4v4h-4zM978,83h4v4h-4zM986,83h12v4h-12zM1002,83h4v4h-4zM1010,83h12v4h-12zM1030,83h4v4h-4zM1042,83h24v4h-24zM1074,83h4v4h-4zM1086,83h4v4h-4zM1114,83h4v4h-4zM1122,83h12v4h-12zM1138,83h4v4h-4zM978,87h4v4h-4zM986,87h12v4h-12zM1002,87h4v4h-4zM1018,87h8v4h-8zM1030,87h8v4h-8zM1042,87h4v4h-4zM1054,87h8v4h-8zM1066,87h8v4h-8zM1090,87h4v4h-4zM1098,87h4v4h-4zM1106,87h4v4h-4zM1114,87h4v4h-4zM1122,87h12v4h-12zM1138,87h4v4h-4zM978,91h4v4h-4zM986,91h12v4h-12zM1002,91h4v4h-4zM1010,91h20v4h-20zM1038,91h4v4h-4zM1050,91h8v4h-8zM1066,91h4v4h-4zM1074,91h12v4h-12zM1090,91h16v4h-16zM1114,91h4v4h-4zM1122,91h12v4h-12zM1138,91h4v4h-4zM978,95h4v4h-4zM1002,95h4v4h-4zM1034,95h4v4h-4zM1042,95h4v4h-4zM1062,95h4v4h-4zM1070,95h4v4h-4zM1078,95h8v4h-8zM1094,95h8v4h-8zM1106,95h4v4h-4zM1114,95h4v4h-4zM1138,95h4v4h-4zM978,99h28v4h-28zM1010,99h4v4h-4zM1018,99h4v4h-4zM1026,99h4v4h-4zM1034,99h4v4h-4zM1042,99h4v4h-4zM1050,99h4v4h-4zM1058,99h4v4h-4zM1066,99h4v4h-4zM1074,99h4v4h-4zM1082,99h4v4h-4zM1090,99h4v4h-4zM1098,99h4v4h-4zM1106,99h4v4h-4zM1114,99h28v4h-28zM1014,103h4v4h-4zM1022,103h12v4h-12zM1038,103h8v4h-8zM1054,103h8v4h-8zM1066,103h4v4h-4zM1078,103h8v4h-8zM1106,103h4v4h-4zM978,107h4v4h-4zM990,107h24v4h-24zM1018,107h16v4h-16zM1046,107h12v4h-12zM1074,107h4v4h-4zM1086,107h12v4h-12zM1102,107h4v4h-4zM1110,107h4v4h-4zM1122,107h4v4h-4zM1130,107h12v4h-12zM986,111h8v4h-8zM1006,111h4v4h-4zM1018,111h8v4h-8zM1038,111h8v4h-8zM1054,111h8v4h-8zM1066,111h12v4h-12zM1082,111h8v4h-8zM1098,111h8v4h-8zM1110,111h4v4h-4zM1118,111h8v4h-8zM982,115h36v4h-36zM1038,115h8v4h-8zM1050,115h4v4h-4zM1070,115h4v4h-4zM1078,115h20v4h-20zM1114,115h4v4h-4zM1122,115h4v4h-4zM1130,115h4v4h-4zM990,119h4v4h-4zM1006,119h12v4h-12zM1022,119h8v4h-8zM1034,119h4v4h-4zM1046,119h4v4h-4zM1058,119h4v4h-4zM1066,119h8v4h-8zM1090,119h8v4h-8zM1102,119h16v4h-16zM1122,119h8v4h-8zM1138,119h4v4h-4zM978,123h8v4h-8zM998,123h16v4h-16zM1030,123h4v4h-4zM1038,123h8v4h-8zM1050,123h4v4h-4zM1066,123h4v4h-4zM1074,123h4v4h-4zM1086,123h4v4h-4zM1098,123h4v4h-4zM1106,123h4v4h-4zM1114,123h8v4h-8zM1138,123h4v4h-4zM982,127h16v4h-16zM1014,127h12v4h-12zM1034,127h8v4h-8zM1046,127h4v4h-4zM1054,127h8v4h-8zM1066,127h4v4h-4zM1082,127h4v4h-4zM1094,127h4v4h-4zM1114,127h28v4h-28zM986,131h4v4h-4zM998,131h8v4h-8zM1010,131h4v4h-4zM1022,131h4v4h-4zM1038,131h12v4h-12zM1054,131h8v4h-8zM1066,131h24v4h-24zM1094,131h4v4h-4zM1102,131h4v4h-4zM1110,131h16v4h-16zM1130,131h12v4h-12zM978,135h8v4h-8zM990,135h4v4h-4zM1006,135h8v4h-8zM1018,135h4v4h-4zM1030,135h8v4h-8zM1058,135h4v4h-4zM1070,135h4v4h-4zM1090,135h4v4h-4zM1102,135h4v4h-4zM1110,135h4v4h-4zM1122,135h4v4h-4zM1130,135h12v4h-12zM978,139h8v4h-8zM990,139h4v4h-4zM998,139h8v4h-8zM1014,139h4v4h-4zM1022,139h12v4h-12zM1058,139h4v4h-4zM1074,139h8v4h-8zM1086,139h4v4h-4zM1102,139h4v4h-4zM1110,139h4v4h-4zM1126,139h4v4h-4zM978,143h4v4h-4zM986,143h12v4h-12zM1010,143h16v4h-16zM1042,143h28v4h-28zM1082,143h8v4h-8zM1102,143h12v4h-12zM1122,143h4v4h-4zM1134,143h4v4h-4zM986,147h8v4h-8zM1002,147h8v4h-8zM1018,147h8v4h-8zM1034,147h28v4h-28zM1070,147h20v4h-20zM1102,147h4v4h-4zM1114,147h16v4h-16zM1134,147h8v4h-8zM982,151h8v4h-8zM994,151h8v4h-8zM1006,151h8v4h-8zM1030,151h4v4h-4zM1038,151h4v4h-4zM1054,151h4v4h-4zM1062,151h4v4h-4zM1074,151h8v4h-8zM1086,151h4v4h-4zM1094,151h8v4h-8zM1110,151h4v4h-4zM1122,151h4v4h-4zM1130,151h4v4h-4zM1138,151h4v4h-4zM978,155h4v4h-4zM1002,155h8v4h-8zM1014,155h4v4h-4zM1026,155h8v4h-8zM1042,155h4v4h-4zM1050,155h16v4h-16zM1078,155h4v4h-4zM1086,155h4v4h-4zM1106,155h4v4h-4zM1114,155h8v4h-8zM1126,155h8v4h-8zM1138,155h4v4h-4zM978,159h4v4h-4zM986,159h4v4h-4zM998,159h4v4h-4zM1010,159h12v4h-12zM1026,159h4v4h-4zM1034,159h12v4h-12zM1054,159h28v4h-28zM1086,159h8v4h-8zM1098,159h12v4h-12zM1122,159h4v4h-4zM978,163h16v4h-16zM998,163h16v4h-16zM1022,163h4v4h-4zM1034,163h16v4h-16zM1058,163h8v4h-8zM1070,163h4v4h-4zM1078,163h4v4h-4zM1086,163h4v4h-4zM1122,163h12v4h-12zM978,167h4v4h-4zM986,167h8v4h-8zM998,167h4v4h-4zM1006,167h24v4h-24zM1034,167h4v4h-4zM1046,167h8v4h-8zM1074,167h4v4h-4zM1086,167h4v4h-4zM1094,167h8v4h-8zM1106,167h4v4h-4zM1114,167h4v4h-4zM1126,167h4v4h-4zM1134,167h8v4h-8zM986,171h4v4h-4zM1002,171h8v4h-8zM1014,171h8v4h-8zM1034,171h4v4h-4zM1042,171h4v4h-4zM1054,171h8v4h-8zM1070,171h8v4h-8zM1086,171h8v4h-8zM1102,171h8v4h-8zM1114,171h4v4h-4zM1134,171h4v4h-4zM978,175h4v4h-4zM986,175h8v4h-8zM998,175h4v4h-4zM1006,175h4v4h-4zM1014,175h12v4h-12zM1042,175h12v4h-12zM1066,175h8v4h-8zM1078,175h16v4h-16zM1098,175h4v4h-4zM1106,175h4v4h-4zM1114,175h12v4h-12zM1130,175h4v4h-4zM1138,175h4v4h-4zM986,179h4v4h-4zM998,179h8v4h-8zM1010,179h12v4h-12zM1034,179h4v4h-4zM1050,179h16v4h-16zM1086,179h4v4h-4zM1098,179h12v4h-12zM1118,179h4v4h-4zM1126,179h4v4h-4zM1138,179h4v4h-4zM982,183h20v4h-20zM1006,183h4v4h-4zM1014,183h8v4h-8zM1026,183h4v4h-4zM1038,183h4v4h-4zM1050,183h4v4h-4zM1070,183h4v4h-4zM1090,183h4v4h-4zM1102,183h4v4h-4zM1114,183h8v4h-8zM1126,183h16v4h-16zM978,187h4v4h-4zM986,187h4v4h-4zM1002,187h8v4h-8zM1026,187h4v4h-4zM1042,187h4v4h-4zM1050,187h4v4h-4zM1058,187h4v4h-4zM1078,187h4v4h-4zM1098,187h12v4h-12zM1118,187h4v4h-4zM1126,187h4v4h-4zM978,191h4v4h-4zM986,191h4v4h-4zM994,191h4v4h-4zM1014,191h12v4h-12zM1030,191h4v4h-4zM1038,191h8v4h-8zM1058,191h4v4h-4zM1070,191h8v4h-8zM1094,191h4v4h-4zM1102,191h8v4h-8zM1122,191h4v4h-4zM1134,191h4v4h-4zM978,195h16v4h-16zM998,195h8v4h-8zM1014,195h4v4h-4zM1022,195h16v4h-16zM1046,195h4v4h-4zM1058,195h4v4h-4zM1070,195h4v4h-4zM1078,195h8v4h-8zM1090,195h8v4h-8zM1102,195h4v4h-4zM1110,195h4v4h-4zM1118,195h8v4h-8zM1130,195h12v4h-12zM978,199h12v4h-12zM994,199h8v4h-8zM1006,199h12v4h-12zM1026,199h4v4h-4zM1034,199h4v4h-4zM1074,199h8v4h-8zM1086,199h8v4h-8zM1102,199h8v4h-8zM1114,199h20v4h-20zM978,203h8v4h-8zM990,203h16v4h-16zM1014,203h4v4h-4zM1022,203h4v4h-4zM1030,203h12v4h-12zM1046,203h4v4h-4zM1058,203h4v4h-4zM1082,203h4v4h-4zM1090,203h8v4h-8zM1106,203h20v4h-20zM1130,203h12v4h-12zM1010,207h4v4h-4zM1022,207h12v4h-12zM1046,207h12v4h-12zM1070,207h4v4h-4zM1078,207h4v4h-4zM1086,207h4v4h-4zM1102,207h8v4h-8zM1122,207h16v4h-16zM978,211h28v4h-28zM1010,211h20v4h-20zM1038,211h4v4h-4zM1062,211h4v4h-4zM1070,211h12v4h-12zM1086,211h4v4h-4zM1094,211h8v4h-8zM1106,211h4v4h-4zM1114,211h4v4h-4zM1122,211h4v4h-4zM1134,211h4v4h-4zM978,215h4v4h-4zM1002,215h4v4h-4zM1010,215h16v4h-16zM1034,215h4v4h-4zM1050,215h4v4h-4zM1058,215h4v4h-4zM1074,215h8v4h-8zM1086,215h12v4h-12zM1102,215h8v4h-8zM1122,215h4v4h-4zM1134,215h8v4h-8zM978,219h4v4h-4zM986,219h12v4h-12zM1002,219h4v4h-4zM1010,219h8v4h-8zM1026,219h12v4h-12zM1042,219h8v4h-8zM1054,219h4v4h-4zM1062,219h12v4h-12zM1078,219h4v4h-4zM1086,219h40v4h-40zM1138,219h4v4h-4zM978,223h4v4h-4zM986,223h12v4h-12zM1002,223h4v4h-4zM1010,223h4v4h-4zM1018,223h4v4h-4zM1026,223h4v4h-4zM1038,223h16v4h-16zM1058,223h4v4h-4zM1066,223h28v4h-28zM1106,223h4v4h-4zM1118,223h4v4h-4zM1130,223h8v4h-8zM978,227h4v4h-4zM986,227h12v4h-12zM1002,227h4v4h-4zM1014,227h12v4h-12zM1030,227h8v4h-8zM1042,227h4v4h-4zM1050,227h8v4h-8zM1062,227h4v4h-4zM1086,227h4v4h-4zM1106,227h8v4h-8zM1118,227h8v4h-8zM1138,227h4v4h-4zM978,231h4v4h-4zM1002,231h4v4h-4zM1014,231h8v4h-8zM1030,231h8v4h-8zM1050,231h4v4h-4zM1066,231h12v4h-12zM1090,231h4v4h-4zM1098,231h8v4h-8zM1110,231h8v4h-8zM1122,231h12v4h-12zM1138,231h4v4h-4zM978,235h28v4h-28zM1010,235h4v4h-4zM1018,235h4v4h-4zM1030,235h4v4h-4zM1038,235h4v4h-4zM1046,235h4v4h-4zM1058,235h4v4h-4zM1066,235h16v4h-16zM1086,235h4v4h-4zM1106,235h12v4h-12zM1122,235h4v4h-4z" fill="#4d23cf"/>
+<text x="1060" y="273" font-size="12" font-weight="700" text-anchor="middle" fill="#4d23cf">爱发电扫码投喂</text>
+<rect x="30" y="298" width="1166" height="318" fill="#e3e3e3" stroke="#4d23cf" stroke-width="2"/>
+<rect x="35" y="303" width="1156" height="30" fill="#e3e3e3" stroke="#4d23cf" stroke-width="2"/>
+<path d="M45.5,312h1.5v1.5h-1.5zM47,312h1.5v1.5h-1.5zM53,312h1.5v1.5h-1.5zM54.5,312h1.5v1.5h-1.5zM44,313.5h1.5v1.5h-1.5zM45.5,313.5h1.5v1.5h-1.5zM47,313.5h1.5v1.5h-1.5zM48.5,313.5h1.5v1.5h-1.5zM51.5,313.5h1.5v1.5h-1.5zM53,313.5h1.5v1.5h-1.5zM54.5,313.5h1.5v1.5h-1.5zM56,313.5h1.5v1.5h-1.5zM44,315h1.5v1.5h-1.5zM45.5,315h1.5v1.5h-1.5zM47,315h1.5v1.5h-1.5zM48.5,315h1.5v1.5h-1.5zM50,315h1.5v1.5h-1.5zM51.5,315h1.5v1.5h-1.5zM53,315h1.5v1.5h-1.5zM54.5,315h1.5v1.5h-1.5zM56,315h1.5v1.5h-1.5zM44,316.5h1.5v1.5h-1.5zM45.5,316.5h1.5v1.5h-1.5zM47,316.5h1.5v1.5h-1.5zM48.5,316.5h1.5v1.5h-1.5zM50,316.5h1.5v1.5h-1.5zM51.5,316.5h1.5v1.5h-1.5zM53,316.5h1.5v1.5h-1.5zM54.5,316.5h1.5v1.5h-1.5zM56,316.5h1.5v1.5h-1.5zM45.5,318h1.5v1.5h-1.5zM47,318h1.5v1.5h-1.5zM48.5,318h1.5v1.5h-1.5zM50,318h1.5v1.5h-1.5zM51.5,318h1.5v1.5h-1.5zM53,318h1.5v1.5h-1.5zM54.5,318h1.5v1.5h-1.5zM47,319.5h1.5v1.5h-1.5zM48.5,319.5h1.5v1.5h-1.5zM50,319.5h1.5v1.5h-1.5zM51.5,319.5h1.5v1.5h-1.5zM53,319.5h1.5v1.5h-1.5zM48.5,321h1.5v1.5h-1.5zM50,321h1.5v1.5h-1.5zM51.5,321h1.5v1.5h-1.5zM50,322.5h1.5v1.5h-1.5z" fill="#6f6290"/>
+<text x="64" y="324" font-size="16" font-weight="700" fill="#4d23cf">stock.exe</text>
+<text x="148" y="323" font-size="12" fill="#6f6290">原版：每一帧都要绕道桌面合成器</text>
+<rect x="1167" y="308" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M1172,313l10,10M1182,313l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1144" y="308" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1149" y="313" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1121" y="308" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1126" y="320" width="10" height="2" fill="#4d23cf"/>
+<rect x="35" y="337" width="1156" height="262" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="36" y="605" width="61" height="7" fill="#eaa0e8"/>
+<rect x="100" y="605" width="7" height="7" fill="#ff7fc4"/>
+<rect x="57" y="361" width="206" height="124" fill="#f7e1fb"/>
+<path d="M57,485V361H263" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M263,361V485H57" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M77,373h2v2h-2zM79,373h2v2h-2zM81,373h2v2h-2zM83,373h2v2h-2zM85,373h2v2h-2zM87,373h2v2h-2zM89,373h2v2h-2zM77,375h2v2h-2zM79,375h2v2h-2zM81,375h2v2h-2zM83,375h2v2h-2zM85,375h2v2h-2zM87,375h2v2h-2zM89,375h2v2h-2zM77,377h2v2h-2zM89,377h2v2h-2zM77,379h2v2h-2zM89,379h2v2h-2zM77,381h2v2h-2zM89,381h2v2h-2zM77,383h2v2h-2zM89,383h2v2h-2zM77,385h2v2h-2zM89,385h2v2h-2zM71,387h2v2h-2zM73,387h2v2h-2zM75,387h2v2h-2zM77,387h2v2h-2zM83,387h2v2h-2zM85,387h2v2h-2zM87,387h2v2h-2zM89,387h2v2h-2zM69,389h2v2h-2zM71,389h2v2h-2zM73,389h2v2h-2zM75,389h2v2h-2zM77,389h2v2h-2zM81,389h2v2h-2zM83,389h2v2h-2zM85,389h2v2h-2zM87,389h2v2h-2zM89,389h2v2h-2zM69,391h2v2h-2zM71,391h2v2h-2zM73,391h2v2h-2zM75,391h2v2h-2zM77,391h2v2h-2zM81,391h2v2h-2zM83,391h2v2h-2zM85,391h2v2h-2zM87,391h2v2h-2zM89,391h2v2h-2zM71,393h2v2h-2zM73,393h2v2h-2zM75,393h2v2h-2zM83,393h2v2h-2zM85,393h2v2h-2zM87,393h2v2h-2z" fill="#4d23cf"/>
+<text x="99" y="391" font-size="16" font-weight="700" fill="#4d23cf">Unity 2018 游戏</text>
+<text x="71" y="423" font-size="12" fill="#2a1f5e">D3D11</text>
+<text x="71" y="445" font-size="12" fill="#2a1f5e">画 2160×3840</text>
+<rect x="271" y="421" width="32" height="4" fill="#4d23cf"/>
+<rect x="303" y="416" width="2" height="14" fill="#4d23cf"/>
+<rect x="305" y="418" width="2" height="10" fill="#4d23cf"/>
+<rect x="307" y="420" width="2" height="6" fill="#4d23cf"/>
+<rect x="309" y="422" width="2" height="2" fill="#4d23cf"/>
+<rect x="319" y="361" width="232" height="124" fill="#f7e1fb"/>
+<path d="M319,485V361H551" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M551,361V485H319" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M331,373h2v2h-2zM333,373h2v2h-2zM335,373h2v2h-2zM337,373h2v2h-2zM339,373h2v2h-2zM341,373h2v2h-2zM343,373h2v2h-2zM345,373h2v2h-2zM347,373h2v2h-2zM349,373h2v2h-2zM331,375h2v2h-2zM349,375h2v2h-2zM331,377h2v2h-2zM335,377h2v2h-2zM337,377h2v2h-2zM339,377h2v2h-2zM341,377h2v2h-2zM343,377h2v2h-2zM345,377h2v2h-2zM349,377h2v2h-2zM331,379h2v2h-2zM349,379h2v2h-2zM331,381h2v2h-2zM335,381h2v2h-2zM337,381h2v2h-2zM339,381h2v2h-2zM341,381h2v2h-2zM349,381h2v2h-2zM331,383h2v2h-2zM349,383h2v2h-2zM351,383h2v2h-2zM353,383h2v2h-2zM331,385h2v2h-2zM333,385h2v2h-2zM335,385h2v2h-2zM337,385h2v2h-2zM339,385h2v2h-2zM341,385h2v2h-2zM343,385h2v2h-2zM345,385h2v2h-2zM347,385h2v2h-2zM349,385h2v2h-2zM353,385h2v2h-2zM335,387h2v2h-2zM353,387h2v2h-2zM335,389h2v2h-2zM339,389h2v2h-2zM341,389h2v2h-2zM343,389h2v2h-2zM345,389h2v2h-2zM347,389h2v2h-2zM353,389h2v2h-2zM335,391h2v2h-2zM353,391h2v2h-2zM335,393h2v2h-2zM337,393h2v2h-2zM339,393h2v2h-2zM341,393h2v2h-2zM343,393h2v2h-2zM345,393h2v2h-2zM347,393h2v2h-2zM349,393h2v2h-2zM351,393h2v2h-2zM353,393h2v2h-2z" fill="#4d23cf"/>
+<text x="361" y="391" font-size="16" font-weight="700" fill="#4d23cf">BitBlt 交换链</text>
+<text x="333" y="423" font-size="12" fill="#2a1f5e">SWAP_EFFECT_DISCARD</text>
+<text x="333" y="445" font-size="12" fill="#2a1f5e">Unity 2018 默认就是它</text>
+<rect x="559" y="421" width="32" height="4" fill="#4d23cf"/>
+<rect x="591" y="416" width="2" height="14" fill="#4d23cf"/>
+<rect x="593" y="418" width="2" height="10" fill="#4d23cf"/>
+<rect x="595" y="420" width="2" height="6" fill="#4d23cf"/>
+<rect x="597" y="422" width="2" height="2" fill="#4d23cf"/>
+<rect x="607" y="361" width="252" height="124" fill="#fde8f0"/>
+<path d="M607,485V361H859" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M859,361V485H607" fill="none" stroke="#e75252" stroke-width="2"/>
+<rect x="605" y="359" width="256" height="128" fill="none" stroke="#e75252" stroke-width="2"/>
+<path d="M619,373h2v2h-2zM621,373h2v2h-2zM623,373h2v2h-2zM625,373h2v2h-2zM627,373h2v2h-2zM629,373h2v2h-2zM631,373h2v2h-2zM633,373h2v2h-2zM619,375h2v2h-2zM633,375h2v2h-2zM619,377h2v2h-2zM625,377h2v2h-2zM627,377h2v2h-2zM629,377h2v2h-2zM631,377h2v2h-2zM633,377h2v2h-2zM635,377h2v2h-2zM637,377h2v2h-2zM639,377h2v2h-2zM619,379h2v2h-2zM625,379h2v2h-2zM639,379h2v2h-2zM619,381h2v2h-2zM621,381h2v2h-2zM623,381h2v2h-2zM625,381h2v2h-2zM639,381h2v2h-2zM625,383h2v2h-2zM639,383h2v2h-2zM625,385h2v2h-2zM631,385h2v2h-2zM633,385h2v2h-2zM635,385h2v2h-2zM637,385h2v2h-2zM639,385h2v2h-2zM641,385h2v2h-2zM643,385h2v2h-2zM625,387h2v2h-2zM627,387h2v2h-2zM629,387h2v2h-2zM631,387h2v2h-2zM643,387h2v2h-2zM631,389h2v2h-2zM643,389h2v2h-2zM631,391h2v2h-2zM643,391h2v2h-2zM631,393h2v2h-2zM633,393h2v2h-2zM635,393h2v2h-2zM637,393h2v2h-2zM639,393h2v2h-2zM641,393h2v2h-2zM643,393h2v2h-2z" fill="#e75252"/>
+<text x="649" y="391" font-size="16" font-weight="700" fill="#e75252">DWM 桌面合成器</text>
+<text x="621" y="423" font-size="12" fill="#2a1f5e">每帧经 GDI 拷贝一遍</text>
+<text x="621" y="445" font-size="12" fill="#2a1f5e">转 270°，再等桌面节拍</text>
+<rect x="831" y="349" width="22" height="22" fill="#fffb83" stroke="#4d23cf" stroke-width="2"/>
+<text x="842" y="366" font-size="16" font-weight="700" text-anchor="middle" fill="#4d23cf">!</text>
+<rect x="867" y="421" width="176" height="4" fill="#4d23cf"/>
+<rect x="1043" y="416" width="2" height="14" fill="#4d23cf"/>
+<rect x="1045" y="418" width="2" height="10" fill="#4d23cf"/>
+<rect x="1047" y="420" width="2" height="6" fill="#4d23cf"/>
+<rect x="1049" y="422" width="2" height="2" fill="#4d23cf"/>
+<rect x="1069" y="355" width="70" height="118" fill="rgba(77,35,207,.5)"/>
+<rect x="1065" y="351" width="70" height="118" fill="#ffffff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1071" y="357" width="58" height="106" fill="#f6c3d3"/>
 <rect x="1077" y="367" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
 <rect x="1077" y="382" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
 <rect x="1077" y="397" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
 <rect x="1077" y="412" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
-<rect x="1093" y="439" width="14" height="10" fill="#4d23cf"/>
-<rect x="1079" y="449" width="42" height="5" fill="#4d23cf"/>
-<text x="1100" y="475" font-size="12" font-weight="700" text-anchor="middle" fill="#4d23cf">Windows：竖屏</text>
-<text x="1100" y="493" font-size="12" text-anchor="middle" fill="#6f6290">DWM 来转</text>
-<text x="57" y="518" font-size="12" fill="#6f6290">提交 → 上屏</text>
-<rect x="175" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="175" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="189" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="189" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="203" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="203" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="217" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="217" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="231" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="231" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="245" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="245" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="259" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="259" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="273" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="273" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="287" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="287" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="301" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="301" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="315" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="315" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="329" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="329" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="343" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="343" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="357" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="357" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="371" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="371" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="385" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="385" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="399" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="399" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="413" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="413" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="427" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="427" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="441" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="441" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="455" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="455" y="505" width="11" height="16" fill="#e75252"/>
-<rect x="469" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="469" y="505" width="3" height="16" fill="#e75252"/>
-<rect x="483" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="497" y="505" width="11" height="16" fill="#ddbfee"/>
-<rect x="511" y="505" width="11" height="16" fill="#ddbfee"/>
-<text x="539" y="522" font-size="24" font-weight="700" fill="#e75252">42.16 ms</text>
-<text x="649" y="520" font-size="12" fill="#2a1f5e">中位延迟 · 比你的手慢 2.5 帧</text>
-<text x="57" y="549" font-size="12" fill="#6f6290">Composed: Copy with GPU GDI · 1,015,637 帧，4.8 小时真实游玩</text>
-<rect x="74" y="616" width="1100" height="446" fill="rgba(77,35,207,.5)"/>
-<rect x="70" y="612" width="1100" height="446" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
-<rect x="75" y="617" width="1090" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
-<path d="M85.5,626h1.5v1.5h-1.5zM87,626h1.5v1.5h-1.5zM93,626h1.5v1.5h-1.5zM94.5,626h1.5v1.5h-1.5zM84,627.5h1.5v1.5h-1.5zM85.5,627.5h1.5v1.5h-1.5zM87,627.5h1.5v1.5h-1.5zM88.5,627.5h1.5v1.5h-1.5zM91.5,627.5h1.5v1.5h-1.5zM93,627.5h1.5v1.5h-1.5zM94.5,627.5h1.5v1.5h-1.5zM96,627.5h1.5v1.5h-1.5zM84,629h1.5v1.5h-1.5zM85.5,629h1.5v1.5h-1.5zM87,629h1.5v1.5h-1.5zM88.5,629h1.5v1.5h-1.5zM90,629h1.5v1.5h-1.5zM91.5,629h1.5v1.5h-1.5zM93,629h1.5v1.5h-1.5zM94.5,629h1.5v1.5h-1.5zM96,629h1.5v1.5h-1.5zM84,630.5h1.5v1.5h-1.5zM85.5,630.5h1.5v1.5h-1.5zM87,630.5h1.5v1.5h-1.5zM88.5,630.5h1.5v1.5h-1.5zM90,630.5h1.5v1.5h-1.5zM91.5,630.5h1.5v1.5h-1.5zM93,630.5h1.5v1.5h-1.5zM94.5,630.5h1.5v1.5h-1.5zM96,630.5h1.5v1.5h-1.5zM85.5,632h1.5v1.5h-1.5zM87,632h1.5v1.5h-1.5zM88.5,632h1.5v1.5h-1.5zM90,632h1.5v1.5h-1.5zM91.5,632h1.5v1.5h-1.5zM93,632h1.5v1.5h-1.5zM94.5,632h1.5v1.5h-1.5zM87,633.5h1.5v1.5h-1.5zM88.5,633.5h1.5v1.5h-1.5zM90,633.5h1.5v1.5h-1.5zM91.5,633.5h1.5v1.5h-1.5zM93,633.5h1.5v1.5h-1.5zM88.5,635h1.5v1.5h-1.5zM90,635h1.5v1.5h-1.5zM91.5,635h1.5v1.5h-1.5zM90,636.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
-<text x="104" y="638" font-size="16" font-weight="700" fill="#4d23cf">exoskeleton.exe</text>
-<text x="236" y="637" font-size="12" fill="#6f6290">EXOSKELETON：显示器直接扫描出游戏那一帧</text>
-<rect x="1141" y="622" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
-<path d="M1146,627l10,10M1156,627l-10,10" stroke="#4d23cf" stroke-width="2"/>
-<rect x="1118" y="622" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
-<rect x="1123" y="627" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
-<rect x="1095" y="622" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
-<rect x="1100" y="634" width="10" height="2" fill="#4d23cf"/>
-<rect x="75" y="651" width="1090" height="390" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
-<rect x="76" y="1047" width="61" height="7" fill="#eaa0e8"/>
-<rect x="140" y="1047" width="7" height="7" fill="#ff7fc4"/>
-<rect x="93" y="675" width="178" height="124" fill="#f7e1fb"/>
-<path d="M93,799V675H271" fill="none" stroke="#fdf2fe" stroke-width="2"/>
-<path d="M271,675V799H93" fill="none" stroke="#815cdd" stroke-width="2"/>
-<path d="M113,687h2v2h-2zM115,687h2v2h-2zM117,687h2v2h-2zM119,687h2v2h-2zM121,687h2v2h-2zM123,687h2v2h-2zM125,687h2v2h-2zM113,689h2v2h-2zM115,689h2v2h-2zM117,689h2v2h-2zM119,689h2v2h-2zM121,689h2v2h-2zM123,689h2v2h-2zM125,689h2v2h-2zM113,691h2v2h-2zM125,691h2v2h-2zM113,693h2v2h-2zM125,693h2v2h-2zM113,695h2v2h-2zM125,695h2v2h-2zM113,697h2v2h-2zM125,697h2v2h-2zM113,699h2v2h-2zM125,699h2v2h-2zM107,701h2v2h-2zM109,701h2v2h-2zM111,701h2v2h-2zM113,701h2v2h-2zM119,701h2v2h-2zM121,701h2v2h-2zM123,701h2v2h-2zM125,701h2v2h-2zM105,703h2v2h-2zM107,703h2v2h-2zM109,703h2v2h-2zM111,703h2v2h-2zM113,703h2v2h-2zM117,703h2v2h-2zM119,703h2v2h-2zM121,703h2v2h-2zM123,703h2v2h-2zM125,703h2v2h-2zM105,705h2v2h-2zM107,705h2v2h-2zM109,705h2v2h-2zM111,705h2v2h-2zM113,705h2v2h-2zM117,705h2v2h-2zM119,705h2v2h-2zM121,705h2v2h-2zM123,705h2v2h-2zM125,705h2v2h-2zM107,707h2v2h-2zM109,707h2v2h-2zM111,707h2v2h-2zM119,707h2v2h-2zM121,707h2v2h-2zM123,707h2v2h-2z" fill="#4d23cf"/>
-<text x="135" y="705" font-size="16" font-weight="700" fill="#4d23cf">Unity 2018 游戏</text>
-<text x="107" y="737" font-size="12" fill="#2a1f5e">不改一个字节</text>
-<text x="107" y="759" font-size="12" fill="#2a1f5e">照样画 2160×3840</text>
-<rect x="277" y="735" width="22" height="4" fill="#4d23cf"/>
-<rect x="299" y="730" width="2" height="14" fill="#4d23cf"/>
-<rect x="301" y="732" width="2" height="10" fill="#4d23cf"/>
-<rect x="303" y="734" width="2" height="6" fill="#4d23cf"/>
-<rect x="305" y="736" width="2" height="2" fill="#4d23cf"/>
-<rect x="313" y="675" width="218" height="124" fill="#4d23cf"/>
-<path d="M313,799V675H531" fill="none" stroke="#ffffff" stroke-width="2"/>
-<path d="M531,675V799H313" fill="none" stroke="#160a3c" stroke-width="2"/>
-<path d="M333,687h2v2h-2zM339,687h2v2h-2zM329,689h2v2h-2zM331,689h2v2h-2zM333,689h2v2h-2zM335,689h2v2h-2zM337,689h2v2h-2zM339,689h2v2h-2zM341,689h2v2h-2zM343,689h2v2h-2zM327,691h2v2h-2zM329,691h2v2h-2zM331,691h2v2h-2zM333,691h2v2h-2zM335,691h2v2h-2zM337,691h2v2h-2zM339,691h2v2h-2zM341,691h2v2h-2zM343,691h2v2h-2zM345,691h2v2h-2zM327,693h2v2h-2zM329,693h2v2h-2zM331,693h2v2h-2zM341,693h2v2h-2zM343,693h2v2h-2zM345,693h2v2h-2zM325,695h2v2h-2zM327,695h2v2h-2zM329,695h2v2h-2zM343,695h2v2h-2zM345,695h2v2h-2zM347,695h2v2h-2zM327,697h2v2h-2zM329,697h2v2h-2zM343,697h2v2h-2zM345,697h2v2h-2zM327,699h2v2h-2zM329,699h2v2h-2zM343,699h2v2h-2zM345,699h2v2h-2zM325,701h2v2h-2zM327,701h2v2h-2zM329,701h2v2h-2zM343,701h2v2h-2zM345,701h2v2h-2zM347,701h2v2h-2zM327,703h2v2h-2zM329,703h2v2h-2zM331,703h2v2h-2zM341,703h2v2h-2zM343,703h2v2h-2zM345,703h2v2h-2zM327,705h2v2h-2zM329,705h2v2h-2zM331,705h2v2h-2zM333,705h2v2h-2zM335,705h2v2h-2zM337,705h2v2h-2zM339,705h2v2h-2zM341,705h2v2h-2zM343,705h2v2h-2zM345,705h2v2h-2zM329,707h2v2h-2zM331,707h2v2h-2zM333,707h2v2h-2zM335,707h2v2h-2zM337,707h2v2h-2zM339,707h2v2h-2zM341,707h2v2h-2zM343,707h2v2h-2zM333,709h2v2h-2zM339,709h2v2h-2z" fill="#fffb83"/>
-<text x="355" y="705" font-size="16" font-weight="700" fill="#ffffff">dxgi.dll</text>
-<text x="327" y="737" font-size="12" fill="#e6dcff">放在游戏 exe 旁边</text>
-<text x="327" y="759" font-size="12" fill="#e6dcff">接管 CreateSwapChain</text>
-<rect x="537" y="735" width="22" height="4" fill="#4d23cf"/>
-<rect x="559" y="730" width="2" height="14" fill="#4d23cf"/>
-<rect x="561" y="732" width="2" height="10" fill="#4d23cf"/>
-<rect x="563" y="734" width="2" height="6" fill="#4d23cf"/>
-<rect x="565" y="736" width="2" height="2" fill="#4d23cf"/>
-<rect x="573" y="675" width="160" height="124" fill="#f7e1fb"/>
-<path d="M573,799V675H733" fill="none" stroke="#fdf2fe" stroke-width="2"/>
-<path d="M733,675V799H573" fill="none" stroke="#815cdd" stroke-width="2"/>
-<path d="M591,687h2v2h-2zM593,687h2v2h-2zM595,687h2v2h-2zM597,687h2v2h-2zM599,687h2v2h-2zM589,689h2v2h-2zM601,689h2v2h-2zM587,691h2v2h-2zM603,691h2v2h-2zM585,693h2v2h-2zM601,693h2v2h-2zM603,693h2v2h-2zM605,693h2v2h-2zM607,693h2v2h-2zM585,695h2v2h-2zM603,695h2v2h-2zM605,695h2v2h-2zM585,697h2v2h-2zM605,697h2v2h-2zM587,699h2v2h-2zM587,701h2v2h-2zM603,701h2v2h-2zM589,703h2v2h-2zM601,703h2v2h-2zM591,705h2v2h-2zM593,705h2v2h-2zM595,705h2v2h-2zM597,705h2v2h-2zM599,705h2v2h-2z" fill="#4d23cf"/>
-<text x="615" y="705" font-size="16" font-weight="700" fill="#4d23cf">旋转</text>
-<text x="587" y="737" font-size="12" fill="#2a1f5e">一次 HLSL 绘制</text>
-<text x="587" y="759" font-size="12" fill="#2a1f5e">转 90° 或 270°</text>
-<rect x="739" y="735" width="22" height="4" fill="#4d23cf"/>
-<rect x="761" y="730" width="2" height="14" fill="#4d23cf"/>
-<rect x="763" y="732" width="2" height="10" fill="#4d23cf"/>
-<rect x="765" y="734" width="2" height="6" fill="#4d23cf"/>
-<rect x="767" y="736" width="2" height="2" fill="#4d23cf"/>
-<rect x="775" y="675" width="230" height="124" fill="#f7e1fb"/>
-<path d="M775,799V675H1005" fill="none" stroke="#fdf2fe" stroke-width="2"/>
-<path d="M1005,675V799H775" fill="none" stroke="#815cdd" stroke-width="2"/>
-<path d="M797,687h2v2h-2zM797,689h2v2h-2zM795,691h2v2h-2zM797,691h2v2h-2zM799,691h2v2h-2zM787,693h2v2h-2zM789,693h2v2h-2zM791,693h2v2h-2zM793,693h2v2h-2zM795,693h2v2h-2zM797,693h2v2h-2zM799,693h2v2h-2zM801,693h2v2h-2zM803,693h2v2h-2zM805,693h2v2h-2zM807,693h2v2h-2zM789,695h2v2h-2zM791,695h2v2h-2zM793,695h2v2h-2zM795,695h2v2h-2zM797,695h2v2h-2zM799,695h2v2h-2zM801,695h2v2h-2zM803,695h2v2h-2zM805,695h2v2h-2zM791,697h2v2h-2zM793,697h2v2h-2zM795,697h2v2h-2zM797,697h2v2h-2zM799,697h2v2h-2zM801,697h2v2h-2zM803,697h2v2h-2zM791,699h2v2h-2zM793,699h2v2h-2zM795,699h2v2h-2zM799,699h2v2h-2zM801,699h2v2h-2zM803,699h2v2h-2zM789,701h2v2h-2zM791,701h2v2h-2zM803,701h2v2h-2zM805,701h2v2h-2zM789,703h2v2h-2zM805,703h2v2h-2z" fill="#4d23cf"/>
-<text x="817" y="705" font-size="16" font-weight="700" fill="#4d23cf">传送门</text>
-<text x="789" y="737" font-size="12" fill="#2a1f5e">3840×2160 FLIP_DISCARD</text>
-<text x="789" y="759" font-size="12" fill="#2a1f5e">SCALING_NONE，置顶</text>
-<rect x="1011" y="735" width="40" height="4" fill="#4d23cf"/>
-<rect x="1051" y="730" width="2" height="14" fill="#4d23cf"/>
-<rect x="1053" y="732" width="2" height="10" fill="#4d23cf"/>
-<rect x="1055" y="734" width="2" height="6" fill="#4d23cf"/>
-<rect x="1057" y="736" width="2" height="2" fill="#4d23cf"/>
-<text x="1035" y="759" font-size="12" text-anchor="middle" fill="#6f6290">对准</text>
-<text x="1035" y="775" font-size="12" text-anchor="middle" fill="#6f6290">vblank</text>
-<rect x="1069" y="669" width="70" height="118" fill="rgba(77,35,207,.5)"/>
-<rect x="1065" y="665" width="70" height="118" fill="#ffffff" stroke="#4d23cf" stroke-width="2"/>
-<rect x="1071" y="671" width="58" height="106" fill="#cdecfd"/>
-<rect x="1077" y="681" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
-<rect x="1077" y="696" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
+<rect x="1077" y="427" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
+<rect x="1077" y="442" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
+<rect x="1093" y="469" width="14" height="10" fill="#4d23cf"/>
+<rect x="1079" y="479" width="42" height="5" fill="#4d23cf"/>
+<text x="1100" y="505" font-size="12" font-weight="700" text-anchor="middle" fill="#4d23cf">Windows：竖屏</text>
+<text x="1100" y="523" font-size="12" text-anchor="middle" fill="#6f6290">DWM 来转</text>
+<text x="57" y="548" font-size="12" fill="#6f6290">提交 → 上屏</text>
+<rect x="175" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="175" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="189" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="189" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="203" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="203" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="217" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="217" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="231" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="231" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="245" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="245" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="259" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="259" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="273" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="273" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="287" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="287" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="301" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="301" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="315" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="315" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="329" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="329" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="343" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="343" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="357" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="357" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="371" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="371" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="385" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="385" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="399" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="399" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="413" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="413" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="427" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="427" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="441" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="441" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="455" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="455" y="535" width="11" height="16" fill="#e75252"/>
+<rect x="469" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="469" y="535" width="3" height="16" fill="#e75252"/>
+<rect x="483" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="497" y="535" width="11" height="16" fill="#ddbfee"/>
+<rect x="511" y="535" width="11" height="16" fill="#ddbfee"/>
+<text x="539" y="552" font-size="24" font-weight="700" fill="#e75252">42.16 ms</text>
+<text x="649" y="550" font-size="12" fill="#2a1f5e">中位延迟 · 比你的手慢 2.5 帧</text>
+<text x="57" y="579" font-size="12" fill="#6f6290">Composed: Copy with GPU GDI · 1,015,637 帧，4.8 小时真实游玩</text>
+<rect x="74" y="646" width="1100" height="446" fill="rgba(77,35,207,.5)"/>
+<rect x="70" y="642" width="1100" height="446" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="75" y="647" width="1090" height="30" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M85.5,656h1.5v1.5h-1.5zM87,656h1.5v1.5h-1.5zM93,656h1.5v1.5h-1.5zM94.5,656h1.5v1.5h-1.5zM84,657.5h1.5v1.5h-1.5zM85.5,657.5h1.5v1.5h-1.5zM87,657.5h1.5v1.5h-1.5zM88.5,657.5h1.5v1.5h-1.5zM91.5,657.5h1.5v1.5h-1.5zM93,657.5h1.5v1.5h-1.5zM94.5,657.5h1.5v1.5h-1.5zM96,657.5h1.5v1.5h-1.5zM84,659h1.5v1.5h-1.5zM85.5,659h1.5v1.5h-1.5zM87,659h1.5v1.5h-1.5zM88.5,659h1.5v1.5h-1.5zM90,659h1.5v1.5h-1.5zM91.5,659h1.5v1.5h-1.5zM93,659h1.5v1.5h-1.5zM94.5,659h1.5v1.5h-1.5zM96,659h1.5v1.5h-1.5zM84,660.5h1.5v1.5h-1.5zM85.5,660.5h1.5v1.5h-1.5zM87,660.5h1.5v1.5h-1.5zM88.5,660.5h1.5v1.5h-1.5zM90,660.5h1.5v1.5h-1.5zM91.5,660.5h1.5v1.5h-1.5zM93,660.5h1.5v1.5h-1.5zM94.5,660.5h1.5v1.5h-1.5zM96,660.5h1.5v1.5h-1.5zM85.5,662h1.5v1.5h-1.5zM87,662h1.5v1.5h-1.5zM88.5,662h1.5v1.5h-1.5zM90,662h1.5v1.5h-1.5zM91.5,662h1.5v1.5h-1.5zM93,662h1.5v1.5h-1.5zM94.5,662h1.5v1.5h-1.5zM87,663.5h1.5v1.5h-1.5zM88.5,663.5h1.5v1.5h-1.5zM90,663.5h1.5v1.5h-1.5zM91.5,663.5h1.5v1.5h-1.5zM93,663.5h1.5v1.5h-1.5zM88.5,665h1.5v1.5h-1.5zM90,665h1.5v1.5h-1.5zM91.5,665h1.5v1.5h-1.5zM90,666.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
+<text x="104" y="668" font-size="16" font-weight="700" fill="#4d23cf">exoskeleton.exe</text>
+<text x="236" y="667" font-size="12" fill="#6f6290">EXOSKELETON：显示器直接扫描出游戏那一帧</text>
+<rect x="1141" y="652" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<path d="M1146,657l10,10M1156,657l-10,10" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1118" y="652" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1123" y="657" width="10" height="10" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1095" y="652" width="20" height="20" fill="none" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1100" y="664" width="10" height="2" fill="#4d23cf"/>
+<rect x="75" y="681" width="1090" height="390" fill="#fff8ff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="76" y="1077" width="61" height="7" fill="#eaa0e8"/>
+<rect x="140" y="1077" width="7" height="7" fill="#ff7fc4"/>
+<rect x="93" y="705" width="178" height="124" fill="#f7e1fb"/>
+<path d="M93,829V705H271" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M271,705V829H93" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M113,717h2v2h-2zM115,717h2v2h-2zM117,717h2v2h-2zM119,717h2v2h-2zM121,717h2v2h-2zM123,717h2v2h-2zM125,717h2v2h-2zM113,719h2v2h-2zM115,719h2v2h-2zM117,719h2v2h-2zM119,719h2v2h-2zM121,719h2v2h-2zM123,719h2v2h-2zM125,719h2v2h-2zM113,721h2v2h-2zM125,721h2v2h-2zM113,723h2v2h-2zM125,723h2v2h-2zM113,725h2v2h-2zM125,725h2v2h-2zM113,727h2v2h-2zM125,727h2v2h-2zM113,729h2v2h-2zM125,729h2v2h-2zM107,731h2v2h-2zM109,731h2v2h-2zM111,731h2v2h-2zM113,731h2v2h-2zM119,731h2v2h-2zM121,731h2v2h-2zM123,731h2v2h-2zM125,731h2v2h-2zM105,733h2v2h-2zM107,733h2v2h-2zM109,733h2v2h-2zM111,733h2v2h-2zM113,733h2v2h-2zM117,733h2v2h-2zM119,733h2v2h-2zM121,733h2v2h-2zM123,733h2v2h-2zM125,733h2v2h-2zM105,735h2v2h-2zM107,735h2v2h-2zM109,735h2v2h-2zM111,735h2v2h-2zM113,735h2v2h-2zM117,735h2v2h-2zM119,735h2v2h-2zM121,735h2v2h-2zM123,735h2v2h-2zM125,735h2v2h-2zM107,737h2v2h-2zM109,737h2v2h-2zM111,737h2v2h-2zM119,737h2v2h-2zM121,737h2v2h-2zM123,737h2v2h-2z" fill="#4d23cf"/>
+<text x="135" y="735" font-size="16" font-weight="700" fill="#4d23cf">Unity 2018 游戏</text>
+<text x="107" y="767" font-size="12" fill="#2a1f5e">不改一个字节</text>
+<text x="107" y="789" font-size="12" fill="#2a1f5e">照样画 2160×3840</text>
+<rect x="277" y="765" width="22" height="4" fill="#4d23cf"/>
+<rect x="299" y="760" width="2" height="14" fill="#4d23cf"/>
+<rect x="301" y="762" width="2" height="10" fill="#4d23cf"/>
+<rect x="303" y="764" width="2" height="6" fill="#4d23cf"/>
+<rect x="305" y="766" width="2" height="2" fill="#4d23cf"/>
+<rect x="313" y="705" width="218" height="124" fill="#4d23cf"/>
+<path d="M313,829V705H531" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M531,705V829H313" fill="none" stroke="#160a3c" stroke-width="2"/>
+<path d="M333,717h2v2h-2zM339,717h2v2h-2zM329,719h2v2h-2zM331,719h2v2h-2zM333,719h2v2h-2zM335,719h2v2h-2zM337,719h2v2h-2zM339,719h2v2h-2zM341,719h2v2h-2zM343,719h2v2h-2zM327,721h2v2h-2zM329,721h2v2h-2zM331,721h2v2h-2zM333,721h2v2h-2zM335,721h2v2h-2zM337,721h2v2h-2zM339,721h2v2h-2zM341,721h2v2h-2zM343,721h2v2h-2zM345,721h2v2h-2zM327,723h2v2h-2zM329,723h2v2h-2zM331,723h2v2h-2zM341,723h2v2h-2zM343,723h2v2h-2zM345,723h2v2h-2zM325,725h2v2h-2zM327,725h2v2h-2zM329,725h2v2h-2zM343,725h2v2h-2zM345,725h2v2h-2zM347,725h2v2h-2zM327,727h2v2h-2zM329,727h2v2h-2zM343,727h2v2h-2zM345,727h2v2h-2zM327,729h2v2h-2zM329,729h2v2h-2zM343,729h2v2h-2zM345,729h2v2h-2zM325,731h2v2h-2zM327,731h2v2h-2zM329,731h2v2h-2zM343,731h2v2h-2zM345,731h2v2h-2zM347,731h2v2h-2zM327,733h2v2h-2zM329,733h2v2h-2zM331,733h2v2h-2zM341,733h2v2h-2zM343,733h2v2h-2zM345,733h2v2h-2zM327,735h2v2h-2zM329,735h2v2h-2zM331,735h2v2h-2zM333,735h2v2h-2zM335,735h2v2h-2zM337,735h2v2h-2zM339,735h2v2h-2zM341,735h2v2h-2zM343,735h2v2h-2zM345,735h2v2h-2zM329,737h2v2h-2zM331,737h2v2h-2zM333,737h2v2h-2zM335,737h2v2h-2zM337,737h2v2h-2zM339,737h2v2h-2zM341,737h2v2h-2zM343,737h2v2h-2zM333,739h2v2h-2zM339,739h2v2h-2z" fill="#fffb83"/>
+<text x="355" y="735" font-size="16" font-weight="700" fill="#ffffff">dxgi.dll</text>
+<text x="327" y="767" font-size="12" fill="#e6dcff">放在游戏 exe 旁边</text>
+<text x="327" y="789" font-size="12" fill="#e6dcff">接管 CreateSwapChain</text>
+<rect x="537" y="765" width="22" height="4" fill="#4d23cf"/>
+<rect x="559" y="760" width="2" height="14" fill="#4d23cf"/>
+<rect x="561" y="762" width="2" height="10" fill="#4d23cf"/>
+<rect x="563" y="764" width="2" height="6" fill="#4d23cf"/>
+<rect x="565" y="766" width="2" height="2" fill="#4d23cf"/>
+<rect x="573" y="705" width="160" height="124" fill="#f7e1fb"/>
+<path d="M573,829V705H733" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M733,705V829H573" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M591,717h2v2h-2zM593,717h2v2h-2zM595,717h2v2h-2zM597,717h2v2h-2zM599,717h2v2h-2zM589,719h2v2h-2zM601,719h2v2h-2zM587,721h2v2h-2zM603,721h2v2h-2zM585,723h2v2h-2zM601,723h2v2h-2zM603,723h2v2h-2zM605,723h2v2h-2zM607,723h2v2h-2zM585,725h2v2h-2zM603,725h2v2h-2zM605,725h2v2h-2zM585,727h2v2h-2zM605,727h2v2h-2zM587,729h2v2h-2zM587,731h2v2h-2zM603,731h2v2h-2zM589,733h2v2h-2zM601,733h2v2h-2zM591,735h2v2h-2zM593,735h2v2h-2zM595,735h2v2h-2zM597,735h2v2h-2zM599,735h2v2h-2z" fill="#4d23cf"/>
+<text x="615" y="735" font-size="16" font-weight="700" fill="#4d23cf">旋转</text>
+<text x="587" y="767" font-size="12" fill="#2a1f5e">一次 HLSL 绘制</text>
+<text x="587" y="789" font-size="12" fill="#2a1f5e">转 90° 或 270°</text>
+<rect x="739" y="765" width="22" height="4" fill="#4d23cf"/>
+<rect x="761" y="760" width="2" height="14" fill="#4d23cf"/>
+<rect x="763" y="762" width="2" height="10" fill="#4d23cf"/>
+<rect x="765" y="764" width="2" height="6" fill="#4d23cf"/>
+<rect x="767" y="766" width="2" height="2" fill="#4d23cf"/>
+<rect x="775" y="705" width="230" height="124" fill="#f7e1fb"/>
+<path d="M775,829V705H1005" fill="none" stroke="#fdf2fe" stroke-width="2"/>
+<path d="M1005,705V829H775" fill="none" stroke="#815cdd" stroke-width="2"/>
+<path d="M797,717h2v2h-2zM797,719h2v2h-2zM795,721h2v2h-2zM797,721h2v2h-2zM799,721h2v2h-2zM787,723h2v2h-2zM789,723h2v2h-2zM791,723h2v2h-2zM793,723h2v2h-2zM795,723h2v2h-2zM797,723h2v2h-2zM799,723h2v2h-2zM801,723h2v2h-2zM803,723h2v2h-2zM805,723h2v2h-2zM807,723h2v2h-2zM789,725h2v2h-2zM791,725h2v2h-2zM793,725h2v2h-2zM795,725h2v2h-2zM797,725h2v2h-2zM799,725h2v2h-2zM801,725h2v2h-2zM803,725h2v2h-2zM805,725h2v2h-2zM791,727h2v2h-2zM793,727h2v2h-2zM795,727h2v2h-2zM797,727h2v2h-2zM799,727h2v2h-2zM801,727h2v2h-2zM803,727h2v2h-2zM791,729h2v2h-2zM793,729h2v2h-2zM795,729h2v2h-2zM799,729h2v2h-2zM801,729h2v2h-2zM803,729h2v2h-2zM789,731h2v2h-2zM791,731h2v2h-2zM803,731h2v2h-2zM805,731h2v2h-2zM789,733h2v2h-2zM805,733h2v2h-2z" fill="#4d23cf"/>
+<text x="817" y="735" font-size="16" font-weight="700" fill="#4d23cf">传送门</text>
+<text x="789" y="767" font-size="12" fill="#2a1f5e">3840×2160 FLIP_DISCARD</text>
+<text x="789" y="789" font-size="12" fill="#2a1f5e">SCALING_NONE，置顶</text>
+<rect x="1011" y="765" width="40" height="4" fill="#4d23cf"/>
+<rect x="1051" y="760" width="2" height="14" fill="#4d23cf"/>
+<rect x="1053" y="762" width="2" height="10" fill="#4d23cf"/>
+<rect x="1055" y="764" width="2" height="6" fill="#4d23cf"/>
+<rect x="1057" y="766" width="2" height="2" fill="#4d23cf"/>
+<text x="1035" y="789" font-size="12" text-anchor="middle" fill="#6f6290">对准</text>
+<text x="1035" y="805" font-size="12" text-anchor="middle" fill="#6f6290">vblank</text>
+<rect x="1069" y="699" width="70" height="118" fill="rgba(77,35,207,.5)"/>
+<rect x="1065" y="695" width="70" height="118" fill="#ffffff" stroke="#4d23cf" stroke-width="2"/>
+<rect x="1071" y="701" width="58" height="106" fill="#cdecfd"/>
 <rect x="1077" y="711" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
 <rect x="1077" y="726" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
 <rect x="1077" y="741" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
 <rect x="1077" y="756" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
-<rect x="1093" y="783" width="14" height="10" fill="#4d23cf"/>
-<rect x="1079" y="793" width="42" height="5" fill="#4d23cf"/>
-<text x="1100" y="819" font-size="12" font-weight="700" text-anchor="middle" fill="#4d23cf">Windows：横屏</text>
-<text x="1100" y="837" font-size="12" text-anchor="middle" fill="#6f6290">我们的着色器来转</text>
-<rect x="93" y="827" width="22" height="22" fill="#4d23cf"/>
-<path d="M93,849V827H115" fill="none" stroke="#ffffff" stroke-width="2"/>
-<path d="M115,827V849H93" fill="none" stroke="#160a3c" stroke-width="2"/>
-<text x="104" y="843" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
-<text x="127" y="843" font-size="12" fill="#2a1f5e">开局 90 帧后，先挂好看门狗</text>
+<rect x="1077" y="771" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
+<rect x="1077" y="786" width="46" height="3" fill="#ffffff" fill-opacity=".8"/>
+<rect x="1093" y="813" width="14" height="10" fill="#4d23cf"/>
+<rect x="1079" y="823" width="42" height="5" fill="#4d23cf"/>
+<text x="1100" y="849" font-size="12" font-weight="700" text-anchor="middle" fill="#4d23cf">Windows：横屏</text>
+<text x="1100" y="867" font-size="12" text-anchor="middle" fill="#6f6290">我们的着色器来转</text>
 <rect x="93" y="857" width="22" height="22" fill="#4d23cf"/>
 <path d="M93,879V857H115" fill="none" stroke="#ffffff" stroke-width="2"/>
 <path d="M115,857V879H93" fill="none" stroke="#160a3c" stroke-width="2"/>
-<text x="104" y="873" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
-<text x="127" y="873" font-size="12" fill="#2a1f5e">把显示器切回原生横向扫描</text>
+<text x="104" y="873" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="127" y="873" font-size="12" fill="#2a1f5e">开局 90 帧后，先挂好看门狗</text>
 <rect x="93" y="887" width="22" height="22" fill="#4d23cf"/>
 <path d="M93,909V887H115" fill="none" stroke="#ffffff" stroke-width="2"/>
 <path d="M115,887V909H93" fill="none" stroke="#160a3c" stroke-width="2"/>
-<text x="104" y="903" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
-<text x="127" y="903" font-size="12" fill="#2a1f5e">盖上无边框传送门窗口，每帧转好放进去</text>
+<text x="104" y="903" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<text x="127" y="903" font-size="12" fill="#2a1f5e">把显示器切回原生横向扫描</text>
 <rect x="93" y="917" width="22" height="22" fill="#4d23cf"/>
 <path d="M93,939V917H115" fill="none" stroke="#ffffff" stroke-width="2"/>
 <path d="M115,917V939H93" fill="none" stroke="#160a3c" stroke-width="2"/>
-<text x="104" y="933" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
-<text x="127" y="933" font-size="12" fill="#2a1f5e">对准显示器自己的 vblank 提交</text>
-<path d="M969,893H1100V847" fill="none" stroke="#4d23cf" stroke-width="2" stroke-dasharray="6 4"/>
-<rect x="1100" y="841" width="2" height="2" fill="#4d23cf"/>
-<rect x="1098" y="843" width="6" height="2" fill="#4d23cf"/>
-<rect x="1096" y="845" width="10" height="2" fill="#4d23cf"/>
-<rect x="1094" y="847" width="14" height="2" fill="#4d23cf"/>
-<rect x="639" y="851" width="334" height="104" fill="rgba(77,35,207,.5)"/>
-<rect x="635" y="847" width="334" height="104" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
-<rect x="639" y="851" width="326" height="24" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
-<path d="M647,858h1v1h-1zM648,858h1v1h-1zM652,858h1v1h-1zM653,858h1v1h-1zM646,859h1v1h-1zM647,859h1v1h-1zM648,859h1v1h-1zM649,859h1v1h-1zM651,859h1v1h-1zM652,859h1v1h-1zM653,859h1v1h-1zM654,859h1v1h-1zM646,860h1v1h-1zM647,860h1v1h-1zM648,860h1v1h-1zM649,860h1v1h-1zM650,860h1v1h-1zM651,860h1v1h-1zM652,860h1v1h-1zM653,860h1v1h-1zM654,860h1v1h-1zM646,861h1v1h-1zM647,861h1v1h-1zM648,861h1v1h-1zM649,861h1v1h-1zM650,861h1v1h-1zM651,861h1v1h-1zM652,861h1v1h-1zM653,861h1v1h-1zM654,861h1v1h-1zM647,862h1v1h-1zM648,862h1v1h-1zM649,862h1v1h-1zM650,862h1v1h-1zM651,862h1v1h-1zM652,862h1v1h-1zM653,862h1v1h-1zM648,863h1v1h-1zM649,863h1v1h-1zM650,863h1v1h-1zM651,863h1v1h-1zM652,863h1v1h-1zM649,864h1v1h-1zM650,864h1v1h-1zM651,864h1v1h-1zM650,865h1v1h-1z" fill="#ff7fc4"/>
-<text x="661" y="868" font-size="12" font-weight="700" fill="#4d23cf">singularity_watchdog.exe</text>
-<rect x="639" y="878" width="326" height="69" fill="#fdf1ff" stroke="#4d23cf" stroke-width="2"/>
-<path d="M649,889h3v3h-3zM676,889h3v3h-3zM649,892h3v3h-3zM652,892h3v3h-3zM673,892h3v3h-3zM676,892h3v3h-3zM649,895h3v3h-3zM652,895h3v3h-3zM655,895h3v3h-3zM658,895h3v3h-3zM661,895h3v3h-3zM664,895h3v3h-3zM667,895h3v3h-3zM670,895h3v3h-3zM673,895h3v3h-3zM676,895h3v3h-3zM649,898h3v3h-3zM652,898h3v3h-3zM658,898h3v3h-3zM661,898h3v3h-3zM664,898h3v3h-3zM667,898h3v3h-3zM673,898h3v3h-3zM676,898h3v3h-3zM649,901h3v3h-3zM652,901h3v3h-3zM658,901h3v3h-3zM661,901h3v3h-3zM664,901h3v3h-3zM667,901h3v3h-3zM673,901h3v3h-3zM676,901h3v3h-3zM649,904h3v3h-3zM652,904h3v3h-3zM655,904h3v3h-3zM658,904h3v3h-3zM661,904h3v3h-3zM664,904h3v3h-3zM667,904h3v3h-3zM670,904h3v3h-3zM673,904h3v3h-3zM676,904h3v3h-3zM652,907h3v3h-3zM655,907h3v3h-3zM658,907h3v3h-3zM661,907h3v3h-3zM670,907h3v3h-3zM673,907h3v3h-3zM676,907h3v3h-3zM679,907h3v3h-3zM652,910h3v3h-3zM655,910h3v3h-3zM658,910h3v3h-3zM661,910h3v3h-3zM664,910h3v3h-3zM667,910h3v3h-3zM670,910h3v3h-3zM673,910h3v3h-3zM676,910h3v3h-3zM679,910h3v3h-3zM655,913h3v3h-3zM658,913h3v3h-3zM673,913h3v3h-3zM676,913h3v3h-3zM658,916h3v3h-3zM661,916h3v3h-3zM664,916h3v3h-3zM667,916h3v3h-3zM670,916h3v3h-3zM673,916h3v3h-3z" fill="#4d23cf"/>
-<text x="697" y="897" font-size="12" fill="#2a1f5e">切换之前就挂好。</text>
-<text x="697" y="916" font-size="12" fill="#2a1f5e">游戏退出或被强杀时，</text>
-<text x="697" y="935" font-size="12" fill="#2a1f5e">由它把显示器转回竖屏。</text>
-<text x="93" y="984" font-size="12" fill="#6f6290">提交 → 上屏</text>
-<rect x="211" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="211" y="971" width="3" height="16" fill="#5bb4e2"/>
-<rect x="225" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="239" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="253" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="267" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="281" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="295" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="309" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="323" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="337" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="351" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="365" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="379" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="393" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="407" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="421" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="435" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="449" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="463" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="477" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="491" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="505" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="519" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="533" y="971" width="11" height="16" fill="#ddbfee"/>
-<rect x="547" y="971" width="11" height="16" fill="#ddbfee"/>
-<text x="575" y="988" font-size="24" font-weight="700" fill="#4d23cf">0.50 ms</text>
-<text x="673" y="986" font-size="12" fill="#2a1f5e">中位延迟 · 1,793 帧丢 0 帧</text>
-<text x="93" y="1015" font-size="12" fill="#6f6290">Hardware: Independent Flip · v4.1 撕裂提交模式实测（singularity_tearing=1）；v5.3 默认垂直同步，见 README</text>
-<rect x="0" y="1080" width="1200" height="40" fill="#f7e1fb"/>
-<rect x="0" y="1080" width="1200" height="2" fill="#4d23cf"/>
-<rect x="8" y="1087" width="92" height="27" fill="#f7e1fb"/>
-<path d="M8,1114V1087H100" fill="none" stroke="#fdf2fe" stroke-width="2"/>
-<path d="M100,1087V1114H8" fill="none" stroke="#815cdd" stroke-width="2"/>
-<path d="M21.5,1095h1.5v1.5h-1.5zM23,1095h1.5v1.5h-1.5zM29,1095h1.5v1.5h-1.5zM30.5,1095h1.5v1.5h-1.5zM20,1096.5h1.5v1.5h-1.5zM21.5,1096.5h1.5v1.5h-1.5zM23,1096.5h1.5v1.5h-1.5zM24.5,1096.5h1.5v1.5h-1.5zM27.5,1096.5h1.5v1.5h-1.5zM29,1096.5h1.5v1.5h-1.5zM30.5,1096.5h1.5v1.5h-1.5zM32,1096.5h1.5v1.5h-1.5zM20,1098h1.5v1.5h-1.5zM21.5,1098h1.5v1.5h-1.5zM23,1098h1.5v1.5h-1.5zM24.5,1098h1.5v1.5h-1.5zM26,1098h1.5v1.5h-1.5zM27.5,1098h1.5v1.5h-1.5zM29,1098h1.5v1.5h-1.5zM30.5,1098h1.5v1.5h-1.5zM32,1098h1.5v1.5h-1.5zM20,1099.5h1.5v1.5h-1.5zM21.5,1099.5h1.5v1.5h-1.5zM23,1099.5h1.5v1.5h-1.5zM24.5,1099.5h1.5v1.5h-1.5zM26,1099.5h1.5v1.5h-1.5zM27.5,1099.5h1.5v1.5h-1.5zM29,1099.5h1.5v1.5h-1.5zM30.5,1099.5h1.5v1.5h-1.5zM32,1099.5h1.5v1.5h-1.5zM21.5,1101h1.5v1.5h-1.5zM23,1101h1.5v1.5h-1.5zM24.5,1101h1.5v1.5h-1.5zM26,1101h1.5v1.5h-1.5zM27.5,1101h1.5v1.5h-1.5zM29,1101h1.5v1.5h-1.5zM30.5,1101h1.5v1.5h-1.5zM23,1102.5h1.5v1.5h-1.5zM24.5,1102.5h1.5v1.5h-1.5zM26,1102.5h1.5v1.5h-1.5zM27.5,1102.5h1.5v1.5h-1.5zM29,1102.5h1.5v1.5h-1.5zM24.5,1104h1.5v1.5h-1.5zM26,1104h1.5v1.5h-1.5zM27.5,1104h1.5v1.5h-1.5zM26,1105.5h1.5v1.5h-1.5z" fill="#ff7fc4"/>
-<text x="40" y="1106" font-size="12" font-weight="700" fill="#4d23cf">start</text>
-<rect x="110" y="1087" width="130" height="27" fill="#f7e1fb"/>
-<path d="M110,1114V1087H240" fill="none" stroke="#fdf2fe" stroke-width="2"/>
-<path d="M240,1087V1114H110" fill="none" stroke="#815cdd" stroke-width="2"/>
-<text x="122" y="1106" font-size="12" fill="#6f6290">stock.exe</text>
-<rect x="248" y="1087" width="130" height="27" fill="#ffffff"/>
-<path d="M248,1114V1087H378" fill="none" stroke="#815cdd" stroke-width="2"/>
-<path d="M378,1087V1114H248" fill="none" stroke="#fdf2fe" stroke-width="2"/>
-<text x="260" y="1106" font-size="12" font-weight="700" fill="#4d23cf">exoskeleton.exe</text>
-<rect x="1104" y="1087" width="88" height="27" fill="#f7e1fb"/>
-<path d="M1104,1114V1087H1192" fill="none" stroke="#815cdd" stroke-width="2"/>
-<path d="M1192,1087V1114H1104" fill="none" stroke="#fdf2fe" stroke-width="2"/>
-<text x="1148" y="1106" font-size="12" text-anchor="middle" fill="#4d23cf">60Hz  v5.3</text>
+<text x="104" y="933" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="127" y="933" font-size="12" fill="#2a1f5e">盖上无边框传送门窗口，每帧转好放进去</text>
+<rect x="93" y="947" width="22" height="22" fill="#4d23cf"/>
+<path d="M93,969V947H115" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path d="M115,947V969H93" fill="none" stroke="#160a3c" stroke-width="2"/>
+<text x="104" y="963" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
+<text x="127" y="963" font-size="12" fill="#2a1f5e">对准显示器自己的 vblank 提交</text>
+<path d="M969,923H1100V877" fill="none" stroke="#4d23cf" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="1100" y="871" width="2" height="2" fill="#4d23cf"/>
+<rect x="1098" y="873" width="6" height="2" fill="#4d23cf"/>
+<rect x="1096" y="875" width="10" height="2" fill="#4d23cf"/>
+<rect x="1094" y="877" width="14" height="2" fill="#4d23cf"/>
+<rect x="639" y="881" width="334" height="104" fill="rgba(77,35,207,.5)"/>
+<rect x="635" y="877" width="334" height="104" fill="#90f4e4" stroke="#4d23cf" stroke-width="2"/>
+<rect x="639" y="881" width="326" height="24" fill="#f0d1f1" stroke="#4d23cf" stroke-width="2"/>
+<path d="M647,888h1v1h-1zM648,888h1v1h-1zM652,888h1v1h-1zM653,888h1v1h-1zM646,889h1v1h-1zM647,889h1v1h-1zM648,889h1v1h-1zM649,889h1v1h-1zM651,889h1v1h-1zM652,889h1v1h-1zM653,889h1v1h-1zM654,889h1v1h-1zM646,890h1v1h-1zM647,890h1v1h-1zM648,890h1v1h-1zM649,890h1v1h-1zM650,890h1v1h-1zM651,890h1v1h-1zM652,890h1v1h-1zM653,890h1v1h-1zM654,890h1v1h-1zM646,891h1v1h-1zM647,891h1v1h-1zM648,891h1v1h-1zM649,891h1v1h-1zM650,891h1v1h-1zM651,891h1v1h-1zM652,891h1v1h-1zM653,891h1v1h-1zM654,891h1v1h-1zM647,892h1v1h-1zM648,892h1v1h-1zM649,892h1v1h-1zM650,892h1v1h-1zM651,892h1v1h-1zM652,892h1v1h-1zM653,892h1v1h-1zM648,893h1v1h-1zM649,893h1v1h-1zM650,893h1v1h-1zM651,893h1v1h-1zM652,893h1v1h-1zM649,894h1v1h-1zM650,894h1v1h-1zM651,894h1v1h-1zM650,895h1v1h-1z" fill="#ff7fc4"/>
+<text x="661" y="898" font-size="12" font-weight="700" fill="#4d23cf">singularity_watchdog.exe</text>
+<rect x="639" y="908" width="326" height="69" fill="#fdf1ff" stroke="#4d23cf" stroke-width="2"/>
+<path d="M649,919h3v3h-3zM676,919h3v3h-3zM649,922h3v3h-3zM652,922h3v3h-3zM673,922h3v3h-3zM676,922h3v3h-3zM649,925h3v3h-3zM652,925h3v3h-3zM655,925h3v3h-3zM658,925h3v3h-3zM661,925h3v3h-3zM664,925h3v3h-3zM667,925h3v3h-3zM670,925h3v3h-3zM673,925h3v3h-3zM676,925h3v3h-3zM649,928h3v3h-3zM652,928h3v3h-3zM658,928h3v3h-3zM661,928h3v3h-3zM664,928h3v3h-3zM667,928h3v3h-3zM673,928h3v3h-3zM676,928h3v3h-3zM649,931h3v3h-3zM652,931h3v3h-3zM658,931h3v3h-3zM661,931h3v3h-3zM664,931h3v3h-3zM667,931h3v3h-3zM673,931h3v3h-3zM676,931h3v3h-3zM649,934h3v3h-3zM652,934h3v3h-3zM655,934h3v3h-3zM658,934h3v3h-3zM661,934h3v3h-3zM664,934h3v3h-3zM667,934h3v3h-3zM670,934h3v3h-3zM673,934h3v3h-3zM676,934h3v3h-3zM652,937h3v3h-3zM655,937h3v3h-3zM658,937h3v3h-3zM661,937h3v3h-3zM670,937h3v3h-3zM673,937h3v3h-3zM676,937h3v3h-3zM679,937h3v3h-3zM652,940h3v3h-3zM655,940h3v3h-3zM658,940h3v3h-3zM661,940h3v3h-3zM664,940h3v3h-3zM667,940h3v3h-3zM670,940h3v3h-3zM673,940h3v3h-3zM676,940h3v3h-3zM679,940h3v3h-3zM655,943h3v3h-3zM658,943h3v3h-3zM673,943h3v3h-3zM676,943h3v3h-3zM658,946h3v3h-3zM661,946h3v3h-3zM664,946h3v3h-3zM667,946h3v3h-3zM670,946h3v3h-3zM673,946h3v3h-3z" fill="#4d23cf"/>
+<text x="697" y="927" font-size="12" fill="#2a1f5e">切换之前就挂好。</text>
+<text x="697" y="946" font-size="12" fill="#2a1f5e">游戏退出或被强杀时，</text>
+<text x="697" y="965" font-size="12" fill="#2a1f5e">由它把显示器转回竖屏。</text>
+<text x="93" y="1014" font-size="12" fill="#6f6290">提交 → 上屏</text>
+<rect x="211" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="211" y="1001" width="3" height="16" fill="#5bb4e2"/>
+<rect x="225" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="239" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="253" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="267" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="281" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="295" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="309" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="323" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="337" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="351" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="365" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="379" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="393" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="407" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="421" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="435" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="449" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="463" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="477" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="491" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="505" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="519" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="533" y="1001" width="11" height="16" fill="#ddbfee"/>
+<rect x="547" y="1001" width="11" height="16" fill="#ddbfee"/>
+<text x="575" y="1018" font-size="24" font-weight="700" fill="#4d23cf">0.50 ms</text>
+<text x="673" y="1016" font-size="12" fill="#2a1f5e">中位延迟 · 1,793 帧丢 0 帧</text>
+<text x="93" y="1045" font-size="12" fill="#6f6290">Hardware: Independent Flip · v4.1 撕裂提交模式实测（singularity_tearing=1）；v5.3 默认垂直同步，见 README</text>
 </svg>

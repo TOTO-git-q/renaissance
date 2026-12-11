@@ -7,14 +7,14 @@ import os, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ngo_kit import (Doc, HERE, INK, TEXT, MUTED, PAPER, RAIL, PANEL, BEV_DARK, MARK, PINK, ORCHID, BEV_HI, BEV_LO,
-                     WIN_CHROME, text_w, wrap, bevel, window, sticker, badge, arrow_d, arrow_r, desktop, taskbar,
-                     title_block)
+                     WIN_CHROME, text_w, wrap, bevel, window, sticker, badge, arrow_d, arrow_r, desktop,
+                     title_block, qr_window)
 
 W = 1280
 L = {}
 
 L["en"] = dict(
-    head="EXOSKELETON v5.3, function by function",
+    head="EXOSKELETON v5.3: every function, by thread",
     sub="src/exoskeleton.cpp (2,427 lines) · audio_exo.h (705) · singularity_watchdog.cpp (119) · "
         "yellow v5.3 = changed in the last update, 2026-12-09",
     w1=("① dxgi.dll exports", "what Windows and mods call"),
@@ -91,11 +91,11 @@ L["en"] = dict(
         "RefreshKmtMonitorBinding · CloseKmtAdapter · HighPrecisionDelayUs · CheckTearingSupport · CreateShadowTextureAndSrv · "
         "RebuildCachedBackRtv · ToFlipCompatibleFormat · LogWindowGeometry · LogRaw / LogFlush · "
         "zero-CRT memset / memcpy / new / delete",
-    tray="v5.3",
+    qr=("主播的铁碗 · afdian", "scan to support on afdian"),
 )
 
 L["zh"] = dict(
-    head="EXOSKELETON v5.3：每个函数都在这",
+    head="EXOSKELETON v5.3 全部函数，按线程分",
     sub="src/exoskeleton.cpp（2,427 行）· audio_exo.h（705 行）· singularity_watchdog.cpp（119 行）· "
         "黄色 v5.3 = 最后一次更新（2026-12-09）改过的地方",
     w1=("① dxgi.dll 导出", "Windows 和 Mod 直接调用的入口"),
@@ -172,7 +172,7 @@ L["zh"] = dict(
         "RefreshKmtMonitorBinding · CloseKmtAdapter · HighPrecisionDelayUs · CheckTearingSupport · CreateShadowTextureAndSrv · "
         "RebuildCachedBackRtv · ToFlipCompatibleFormat · LogWindowGeometry · LogRaw / LogFlush · "
         "零 CRT 的 memset / memcpy / new / delete",
-    tray="v5.3",
+    qr=("主播的铁碗", "爱发电扫码投喂"),
 )
 
 NAME_PX, DESC_PX, NAME_LH, DESC_LH = 14, 12, 18, 17
@@ -319,14 +319,15 @@ def draw(lang):
     chain(d, bx + 14, by + 14, bw - 28, t["r8"])
     y += he + 30
 
-    # row F: v5.3 notes + helpers
-    wn = 760
-    wh = W - 60 - wn - 30
-    note_lines = [wrap(s, 12, wn - 70) for s in t["r9"]]
+    # row F: v5.3 notes + helpers + afdian
+    qw, qh = qr_window(d, 0, 0, *t["qr"], measure=True)
+    wn = 640
+    wh = W - 60 - wn - qw - 2 * 24
+    note_lines = [wrap(s, 12, wn - 96) for s in t["r9"]]
     hn = 14 + sum(len(ls) * 17 + 8 for ls in note_lines) + 10 + WIN_CHROME
     help_lines = wrap(t["r10"], 12, wh - 38)
     hh = 14 + len(help_lines) * 17 + 10 + WIN_CHROME
-    hf = max(hn, hh)
+    hf = max(hn, hh, qh)
     bx, by, bw, bh = window(d, 30, y, wn, hf, *t["w9"], icon="star")
     ty = by + 14
     for ls in note_lines:
@@ -334,18 +335,18 @@ def draw(lang):
         for k, s in enumerate(ls):
             d.text(bx + 64, ty + 12 + k * 17, s, 12, TEXT)
         ty += len(ls) * 17 + 8
-    bx, by, bw, bh = window(d, 30 + wn + 30, y, wh, hf, *t["w10"], active=False, icon="gear")
+    bx, by, bw, bh = window(d, 30 + wn + 24, y, wh, hf, *t["w10"], active=False, icon="gear")
     for k, s in enumerate(help_lines):
         d.text(bx + 14, by + 26 + k * 17, s, 12, TEXT)
-    y += hf + 30
+    qr_window(d, W - 30 - qw, y, *t["qr"])
+    y += hf
 
-    d.h = y + 40
+    d.h = y + 34
     d.o = saved
     desktop(d, clouds=((900, 10, 5), (1120, 60, 3), (40, d.h - 120, 4), (700, d.h - 90, 3)),
             sparkles=((1220, 40), (860, 90), (640, d.h - 70)))
     title_block(d, t["head"], t["sub"])
     d.o.extend(body)
-    taskbar(d, [("dxgi.dll", True), ("singularity_watchdog.exe", False)], t["tray"])
     return d.save(os.path.join(HERE, f"functions-{lang}.svg")), d.h
 
 

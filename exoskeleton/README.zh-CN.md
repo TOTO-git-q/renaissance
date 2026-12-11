@@ -105,25 +105,25 @@ python analyze.py --baseline-raw <文件夹>    # 连原版汇总也从原始 CS
 
 卸载就是删掉这三个文件。配置文件沿用历史名字 `SinmaiFlip.ini`。
 
-### 已经装好 amdaemon + MaiChartManager + AquaMai？
+### 已经装了 amdaemon + MCM + AquaMai 那一大堆东西？
 
-那一套一样都不用改。EXOSKELETON 只是 `Sinmai.exe` 旁边的一个 `dxgi.dll`，和 MelonLoader 的 `version.dll` 并排放着，amdaemon 根本不会加载它。
+原来的都不用动。EXOSKELETON 就是 `Sinmai.exe` 旁边多一个 `dxgi.dll`，跟 MelonLoader 的 `version.dll` 放一起，amdaemon 不会加载它。
 
-![在已经跑着 amdaemon、MaiChartManager、AquaMai 的环境里加上 EXOSKELETON](docs/install-zh.svg)
+![在已经装了 amdaemon、MCM、AquaMai 的环境里加上 EXOSKELETON](docs/install-zh.svg)
 
-图里要改的设置汇总在这里。`Sinmai.exe` 旁边的 `AquaMai.toml`（用 MaiChartManager 的 AquaMai 设置改也是同几项）：
+图里要改的配置都在这。`Sinmai.exe` 旁边的 `AquaMai.toml`（用 MCM 的 AquaMai 设置改也是这几项）：
 
 ```toml
 [GameSystem.Window]
 Windowed = false
-Width = 2160     # 你的屏幕，竖着量的分辨率
+Width = 2160     # 竖屏的分辨率
 Height = 3840
-#ExclusiveFullscreen = false   # 保持注释：独占全屏会绕过 EXOSKELETON
+#ExclusiveFullscreen = false   # 保持注释：开了独占全屏 EXOSKELETON 等于没装
 
-#[Tweaks.LockFrameRate]        # 保持注释：EXOSKELETON 已经在给每一帧定节拍
+#[Tweaks.LockFrameRate]        # 保持注释：出帧节奏交给 EXOSKELETON
 ```
 
-`start.bat` 里让 `sinmai.exe -monitor N` 指向竖屏。如果 AquaMai 开了 `[GameSystem.Sound] EnableExclusive = true`，声卡就让给它：
+`start.bat` 里 `sinmai.exe -monitor N`，N 填竖屏是第几块屏。AquaMai 开了音频独占（`[GameSystem.Sound] EnableExclusive = true`）的话，EXOSKELETON 的音频就关掉：
 
 ```ini
 [SinmaiFlip]
@@ -144,4 +144,4 @@ Release 里的二进制已经用这份源码重新编译核对过，除了 PE �
 
 [MIT](../LICENSE)。Made by TOTO-git-q，powered by antigravity。
 
-示意图借用了《主播女孩重度依赖》（NEEDY GIRL OVERDOSE）的画风，KAngel 以同人形式出场，出处见 [docs/CREDITS.md](docs/CREDITS.md)。
+示意图借用了《主播女孩重度依赖》（NEEDY GIRL OVERDOSE）的画风，图里的东西都是重新画的，出处见 [docs/CREDITS.md](docs/CREDITS.md)。

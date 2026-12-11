@@ -105,25 +105,25 @@ python analyze.py --baseline-raw <folder>  # also rebuilds the stock summary fro
 
 To uninstall, delete the three files. The config file keeps its historical name, `SinmaiFlip.ini`.
 
-### Already running amdaemon + MaiChartManager + AquaMai?
+### Already running amdaemon + MCM + AquaMai?
 
-Nothing in that stack has to change. EXOSKELETON lives in its own `dxgi.dll` next to `Sinmai.exe`, beside MelonLoader's `version.dll`, and amdaemon never loads it.
+Keep all of it. EXOSKELETON is one more `dxgi.dll` next to `Sinmai.exe`, sitting beside MelonLoader's `version.dll`. amdaemon never loads it.
 
-![Adding EXOSKELETON to a setup that already runs amdaemon, MaiChartManager and AquaMai](docs/install-en.svg)
+![Adding EXOSKELETON to a setup that already runs amdaemon, MCM and AquaMai](docs/install-en.svg)
 
-The settings from the chart in one place. In `AquaMai.toml` next to `Sinmai.exe` (MaiChartManager's AquaMai settings edit the same keys):
+Everything the chart changes, in one place. `AquaMai.toml` next to `Sinmai.exe` (MCM's AquaMai settings edit the same keys):
 
 ```toml
 [GameSystem.Window]
 Windowed = false
 Width = 2160     # your panel's portrait resolution
 Height = 3840
-#ExclusiveFullscreen = false   # keep commented: exclusive fullscreen bypasses EXOSKELETON
+#ExclusiveFullscreen = false   # keep commented: with exclusive fullscreen EXOSKELETON does nothing
 
-#[Tweaks.LockFrameRate]        # keep commented: EXOSKELETON already paces every frame
+#[Tweaks.LockFrameRate]        # keep commented: EXOSKELETON already paces the frames
 ```
 
-In `start.bat`, point `sinmai.exe -monitor N` at the portrait screen. If AquaMai's `[GameSystem.Sound] EnableExclusive = true`, give it the sound card:
+In `start.bat`, `sinmai.exe -monitor N` with N = the portrait screen. If AquaMai's audio exclusive is on (`[GameSystem.Sound] EnableExclusive = true`), turn EXOSKELETON's audio off:
 
 ```ini
 [SinmaiFlip]
@@ -144,4 +144,4 @@ The release binaries were rebuilt from this source. They match byte for byte exc
 
 [MIT](../LICENSE). Made by TOTO-git-q, powered by antigravity.
 
-The diagrams borrow the look of NEEDY GIRL OVERDOSE and show its KAngel as fan art; see [docs/CREDITS.md](docs/CREDITS.md).
+The diagrams borrow the visual style of NEEDY GIRL OVERDOSE; everything in them is drawn from scratch. See [docs/CREDITS.md](docs/CREDITS.md).

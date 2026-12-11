@@ -1,24 +1,22 @@
 """Draws singularity-en.svg / singularity-zh.svg: the stock path versus the EXOSKELETON path.
 
-Numbers come from ../bench/results.json. Run:  python make_diagram.py [--no-mascot]
+Numbers come from ../bench/results.json. Run:  python make_diagram.py
 """
 import json, os, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ngo_kit import (Doc, HERE, INK, TEXT, MUTED, PAPER, RAIL, BEV_HI, BEV_LO, BEV_DARK, CYAN, ORCHID, PINK, ICE,
                      MARK, BLUE, TRACK, DANGER, ROSE, SHADOW, DIALOG, TITLE, text_w, bevel, window, arrow_r,
-                     desktop, taskbar, title_block)
+                     desktop, title_block, qr_window)
 
 R = json.load(open(os.path.join(HERE, "..", "bench", "results.json"), encoding="utf-8"))
 STOCK, EXO = R["stock"], R["game"][1]
 FRAME_MS = 1000 / 60
-MASCOT = os.path.join(HERE, "art", "kangel_peace.png")
 
 T = {
     "en": dict(
         head="Two roads from a Unity 2018 game to a portrait screen",
         sub="same game · same GPU · same 4K 60 Hz monitor · every number is a PresentMon 2.6 measurement",
-        balloon=f"lag {STOCK['p50']:.2f} → {EXO['p50']:.2f} ms!",
         w1="stock.exe", w1_tag="every frame detours through the desktop compositor",
         game=("Unity 2018 game", "D3D11", "draws 2160×3840"),
         blt=("BitBlt swap chain", "SWAP_EFFECT_DISCARD", "what Unity 2018 creates"),
@@ -28,6 +26,7 @@ T = {
         m1=(f"{STOCK['p50']:.2f} ms", f"median · {STOCK['p50'] / FRAME_MS:.1f} frames behind your hands",
             f"Composed: Copy with GPU GDI · {STOCK['frames']:,} frames, {STOCK['minutes'] / 60:.1f} h of real play"),
         w2="exoskeleton.exe", w2_tag="the monitor scans the game's frame out directly",
+        qr=("主播的铁碗 · afdian", "scan to support on afdian"),
         game2=("Unity 2018 game", "unchanged", "draws 2160×3840"),
         dll=("dxgi.dll", "next to the game exe", "takes over CreateSwapChain"),
         rot=("rotate", "one HLSL draw", "90° or 270°"),
@@ -41,12 +40,10 @@ T = {
         wd=("singularity_watchdog.exe", "armed before the switch.", "if the game exits or is killed,", "it turns the monitor back to portrait."),
         m2=(f"{EXO['p50']:.2f} ms", f"median · 0 of {EXO['frames']:,} frames dropped",
             "Hardware: Independent Flip · measured on v4.1, singularity_tearing=1 (v5.3 defaults to vsync, see README)"),
-        tray="60Hz  v5.3",
     ),
     "zh": dict(
         head="Unity 2018 游戏到竖屏的两条路",
         sub="同一个游戏 · 同一块显卡 · 同一台 4K 60 Hz 显示器 · 每个数字都是 PresentMon 2.6 实测",
-        balloon=f"延迟 {STOCK['p50']:.2f} → {EXO['p50']:.2f} ms！",
         w1="stock.exe", w1_tag="原版：每一帧都要绕道桌面合成器",
         game=("Unity 2018 游戏", "D3D11", "画 2160×3840"),
         blt=("BitBlt 交换链", "SWAP_EFFECT_DISCARD", "Unity 2018 默认就是它"),
@@ -56,6 +53,7 @@ T = {
         m1=(f"{STOCK['p50']:.2f} ms", f"中位延迟 · 比你的手慢 {STOCK['p50'] / FRAME_MS:.1f} 帧",
             f"Composed: Copy with GPU GDI · {STOCK['frames']:,} 帧，{STOCK['minutes'] / 60:.1f} 小时真实游玩"),
         w2="exoskeleton.exe", w2_tag="EXOSKELETON：显示器直接扫描出游戏那一帧",
+        qr=("主播的铁碗", "爱发电扫码投喂"),
         game2=("Unity 2018 游戏", "不改一个字节", "照样画 2160×3840"),
         dll=("dxgi.dll", "放在游戏 exe 旁边", "接管 CreateSwapChain"),
         rot=("旋转", "一次 HLSL 绘制", "转 90° 或 270°"),
@@ -69,7 +67,6 @@ T = {
         wd=("singularity_watchdog.exe", "切换之前就挂好。", "游戏退出或被强杀时，", "由它把显示器转回竖屏。"),
         m2=(f"{EXO['p50']:.2f} ms", f"中位延迟 · {EXO['frames']:,} 帧丢 0 帧",
             "Hardware: Independent Flip · v4.1 撕裂提交模式实测（singularity_tearing=1）；v5.3 默认垂直同步，见 README"),
-        tray="60Hz  v5.3",
     ),
 }
 
@@ -120,32 +117,15 @@ def meter(d, x, y, label, ms, color, lines):
     d.text(x, y + 46, lines[2], 12, MUTED)
 
 
-def balloon(d, x, y, text, tail_to):
-    w, h = text_w(text, 16) + 40, 40
-    tx, ty = tail_to
-    d.rect(x + 4, y + 4, w, h, SHADOW)
-    d.rect(x, y, w, h, PAPER, INK)
-    d.add(f'<path d="M{x + w - 1:g},{y + 11:g} L{tx:g},{ty:g} L{x + w - 1:g},{y + 27:g}" fill="{PAPER}" '
-          f'stroke="{INK}" stroke-width="2" stroke-linejoin="miter"/>')
-    d.rect(x + w - 3, y + 12, 4, 14, PAPER)
-    d.sprite("heart", x + 12, y + 14, 1.5, PINK)
-    d.text(x + 30, y + 26, text, 16, INK, 700)
-
-
-def draw(lang, mascot=True):
+def draw(lang):
     t = T[lang]
-    dy = 160
-    d = Doc(1200, 960 + dy)
-    desktop(d, clouds=((560, 14, 5), (1040, 250, 3), (560, 418 + dy, 4), (20, 880 + dy, 4), (880, 900 + dy, 3)),
+    dy = 190
+    d = Doc(1200, 920 + dy)
+    desktop(d, clouds=((560, 14, 5), (780, 150, 3), (560, 418 + dy, 4), (20, 880 + dy, 4), (880, 900 + dy, 3)),
             sparkles=((760, 36), (700, 104 + dy), (1180, 430 + dy), (20, 440 + dy), (640, 914 + dy), (420, 220)))
     title_block(d, t["head"], t["sub"])
-    if mascot and os.path.exists(MASCOT):
-        # the sprite is a bust with a flat bottom: window 1 covers it, the canvas edge trims the right
-        d.add('<clipPath id="mascot"><rect x="0" y="0" width="1196" height="404"/></clipPath><g clip-path="url(#mascot)">')
-        d.image(800, 18, 436, 386, MASCOT)
-        d.add("</g>")
-        bw = text_w(t["balloon"], 16) + 40
-        balloon(d, 790 - bw, 142, t["balloon"], (846, 168))
+    qw, qh = qr_window(d, 0, 0, *t["qr"], measure=True)
+    qr_window(d, 1196 - 26 - qw, 20, *t["qr"])
 
     # window 1: stock, inactive, behind
     x, y, w, h = window(d, 30, 108 + dy, 1166, 318, t["w1"], t["w1_tag"], active=False)
@@ -189,10 +169,9 @@ def draw(lang, mascot=True):
         d.text(wx + 62, wy + 50 + i * 19, s, 12, TEXT)
     meter(d, x + 18, y + 318, t["meter"], EXO["p50"], BLUE, t["m2"])
 
-    taskbar(d, [(t["w1"], False), (t["w2"], True)], t["tray"])
     return d.save(os.path.join(HERE, f"singularity-{lang}.svg"))
 
 
 if __name__ == "__main__":
     for lang in T:
-        print(lang, draw(lang, "--no-mascot" not in sys.argv), "bytes")
+        print(lang, draw(lang), "bytes")

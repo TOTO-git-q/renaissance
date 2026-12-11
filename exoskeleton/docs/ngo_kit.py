@@ -113,11 +113,6 @@ class Doc:
                     d.append(f"M{x + i * px:g},{y + j * px:g}h{px:g}v{px:g}h-{px:g}z")
         self.add(f'<path d="{"".join(d)}" fill="{color}"/>')
 
-    def image(self, x, y, w, h, png_path):
-        b64 = base64.b64encode(open(png_path, "rb").read()).decode()
-        self.add(f'<image x="{x:g}" y="{y:g}" width="{w:g}" height="{h:g}" style="image-rendering:pixelated" '
-                 f'href="data:image/png;base64,{b64}"/>')
-
     def save(self, path):
         head = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.w}" height="{self.h}" '
                 f'viewBox="0 0 {self.w} {self.h}" font-family="{FONT}">')
@@ -263,30 +258,52 @@ def desktop(d, clouds=None, sparkles=None):
         d.rect(sx - 6, sy, 14, 2, PAPER)
 
 
-def taskbar(d, items, tray):
-    y = d.h - 40
-    d.rect(0, y, d.w, 40, RAIL)
-    d.rect(0, y, d.w, 2, INK)
-    bevel(d, 8, y + 7, 92, 27)
-    d.sprite("heart", 20, y + 15, 1.5, PINK)
-    d.text(40, y + 26, "start", 12, INK, 700)
-    x = 110
-    for label, active in items:
-        w = max(130, text_w(label, 12) + 26)
-        if active:
-            bevel(d, x, y + 7, w, 27, PAPER, BEV_LO, BEV_HI)
-            d.text(x + 12, y + 26, label, 12, INK, 700)
-        else:
-            bevel(d, x, y + 7, w, 27)
-            d.text(x + 12, y + 26, label, 12, MUTED)
-        x += w + 8
-    tw = text_w(tray, 12) + 28
-    bevel(d, d.w - tw - 8, y + 7, tw, 27, RAIL, BEV_LO, BEV_HI)
-    d.text(d.w - 8 - tw / 2, y + 26, tray, 12, INK, anchor="middle")
-
-
 def title_block(d, head, sub, x=40, y=56):
     d.text(x + 3, y + 3, head, 28, ORCHID, 700)
     d.text(x, y, head, 28, INK, 700)
     d.rect(x, y + 14, text_w(sub, 12) + 16, 22, MARK)
     d.text(x + 8, y + 30, sub, 12, TEXT)
+
+
+# The afdian QR exactly as afdian generates it for this item (decoded from assets/afdian.png).
+AFDIAN_QR = "https://afdian.com/item/4e6314aef53e11f1bcc3525400c8052f?utm_source=qrpic&utm_medium=link"
+QR_PX = 4
+
+
+def _qr_matrix(data=AFDIAN_QR):
+    import qrcode  # build-time only: pip install qrcode
+    q = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, border=0)
+    q.add_data(data)
+    q.make(fit=True)
+    return q.get_matrix()
+
+
+def qr_window(d, x, y, title, caption, measure=False):
+    """A small Windose dialog holding the afdian QR, drawn module by module so it stays crisp."""
+    m = _qr_matrix()
+    side = len(m) * QR_PX + 2 * 4 * QR_PX          # 4-module quiet zone
+    w = side + 8 + 16
+    cap = wrap(caption, 12, w - 24)
+    h = 31 + 8 + side + 6 + len(cap) * 17 + 10
+    if measure:
+        return w, h
+    bx, by, bw, bh = mini_window(d, x, y, w, h, title)
+    qx, qy = bx + 8, by + 8
+    d.rect(qx, qy, side, side, PAPER, INK)
+    o = qx + 4 * QR_PX
+    path = []
+    for j, row in enumerate(m):
+        i = 0
+        while i < len(row):
+            if row[i]:
+                k = i
+                while k < len(row) and row[k]:
+                    k += 1
+                path.append(f"M{o + i * QR_PX:g},{qy + 4 * QR_PX + j * QR_PX:g}h{(k - i) * QR_PX:g}v{QR_PX:g}h-{(k - i) * QR_PX:g}z")
+                i = k
+            else:
+                i += 1
+    d.add(f'<path d="{"".join(path)}" fill="{INK}"/>')
+    for i, s in enumerate(cap):
+        d.text(bx + bw / 2, qy + side + 18 + i * 17, s, 12, INK, 700, "middle")
+    return w, h

@@ -8,7 +8,7 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ngo_kit import (Doc, HERE, INK, TEXT, MUTED, PAPER, RAIL, DIALOG, MARK, PINK, ORCHID, BLUE, OK, DANGER, ROSE,
                      ICE, SHADOW, BEV_HI, BEV_DARK, text_w, wrap, bevel, mini_window, sticker, badge, arrow_d,
-                     arrow_path, desktop, taskbar, title_block)
+                     arrow_path, desktop, title_block, qr_window)
 
 W = 1280
 MX, MW = 40, 560          # main column
@@ -18,116 +18,118 @@ GAP = 46                  # vertical arrow between main nodes
 # side-panel line roles: c = comment, k = plain, h = the line you change, n = new file
 L = {}
 L["en"] = dict(
-    head="Already running amdaemon + MaiChartManager + AquaMai?",
-    sub="Add EXOSKELETON without touching any of it: three files, four settings, one log line to check",
+    head="Already running amdaemon + MCM + AquaMai?",
+    sub="Keep all of it. Drop in three files, change a few lines, check one line in the log.",
     yes="Yes", no="No",
     nodes=[
-        ("start", "Your stack today",
+        ("start", "What you already have",
          "start.bat brings up amdaemon through inject + mai2hook, then starts Sinmai.exe with MelonLoader + AquaMai "
-         "(+ MuMod). Charts and mods come from MaiChartManager. None of this changes.",
+         "(some setups also have MuMod). Charts and mods are managed in MCM. None of this needs to change.",
          ("file", "start.bat", [("start /min inject -d -k mai2hook.dll amdaemon.exe ...", "k"),
                                 ("sinmai.exe -monitor 2", "h"),
                                 ("taskkill /f /im amdaemon.exe", "k")],
-          "the -monitor number comes back in step 4")),
-        ("step", "Close the game and amdaemon", "dxgi.dll is only read when Sinmai.exe starts.", None),
-        ("ask", "Is there already a dxgi.dll next to Sinmai.exe? (ReShade, an older fix, another overlay)",
+          "step 4 changes this -monitor number")),
+        ("step", "Close the game and amdaemon",
+         "dxgi.dll is only loaded when Sinmai.exe starts, so dropping it in while the game runs does nothing.", None),
+        ("ask", "Already a dxgi.dll next to Sinmai.exe? (ReShade, another patch)",
          "yes", ("card", "Rename it to dxgi.dll.bak",
-                 "Only one dxgi.dll in the game folder can load. Rename it back to undo.")),
-        ("step", "Copy three files next to Sinmai.exe",
-         "From the release zip. MelonLoader's version.dll and dobby.dll stay; amdaemon, mai2hook and segatools are not touched.",
+                 "Only one dxgi.dll per folder gets loaded. Rename it back to switch back.")),
+        ("step", "Drop three files next to Sinmai.exe",
+         "dxgi.dll, singularity_watchdog.exe and SinmaiFlip.ini from the release zip. Leave MelonLoader's version.dll "
+         "and dobby.dll alone; amdaemon, mai2hook and segatools aren't touched either.",
          ("file", "Package\\", [("Sinmai.exe", "k"), ("version.dll   MelonLoader", "c"), ("dobby.dll     MelonLoader", "c"),
                                 ("Mods\\AquaMai.dll", "c"), ("dxgi.dll", "n"), ("singularity_watchdog.exe", "n"),
                                 ("SinmaiFlip.ini", "n")], "")),
-        ("ask", "Is the screen rotated to portrait in Windows display settings (90° or 270°)?",
-         "no", ("card", "Then there is nothing to rotate",
-                "The portal step is skipped and the log says “not portrait”. The game still runs on the upgraded "
-                "flip-model swap chain.")),
-        ("step", "AquaMai: a full-screen window at the panel's resolution",
-         "EXOSKELETON only takes over windowed swap chains, and it rotates pixel for pixel, so the game has to render "
-         "exactly the portrait resolution. Exclusive fullscreen is passed through untouched.",
+        ("ask", "Is this screen rotated to portrait in Windows display settings? (90° or 270°)",
+         "no", ("card", "Not rotated: no portal",
+                "The log says not portrait and the game keeps running on the upgraded flip-model swap chain.")),
+        ("step", "AquaMai: full-screen window at the portrait resolution",
+         "EXOSKELETON only takes over windowed swap chains and rotates pixel for pixel, so the render resolution has to "
+         "match the portrait screen exactly. With exclusive fullscreen it just passes through and does nothing.",
          ("file", "AquaMai.toml", [("[GameSystem.Window]", "k"), ("Windowed = false", "h"),
-                                         ("Width = 2160      ## your panel, portrait", "h"),
-                                         ("Height = 3840", "h"), ("#ExclusiveFullscreen = false", "c")],
-          "next to Sinmai.exe; MaiChartManager's AquaMai settings edit the same keys")),
+                                   ("Width = 2160      ## your screen, portrait", "h"),
+                                   ("Height = 3840", "h"), ("#ExclusiveFullscreen = false", "c")],
+          "next to Sinmai.exe; MCM's AquaMai settings edit the same keys")),
         ("step", "Point -monitor at the portrait screen",
-         "In start.bat: sinmai.exe -monitor N, where N is the portrait screen. Counting starts at 1.", None),
-        ("ask", "Does AquaMai already own the sound card? ([GameSystem.Sound] EnableExclusive = true)",
+         "In start.bat: sinmai.exe -monitor N. N is which screen the portrait one is, counting from 1.", None),
+        ("ask", "Is AquaMai's audio exclusive on? ([GameSystem.Sound] EnableExclusive = true)",
          "yes", ("file", "SinmaiFlip.ini", [("[SinmaiFlip]", "k"), ("audio_mode=off", "h")],
-                 "one owner per sound card. No → keep audio_mode=exclusive: 48 kHz, 16-bit, 4 ms")),
-        ("step", "Leave AquaMai's frame lock commented out",
-         "#[Tweaks.LockFrameRate] stays off. EXOSKELETON already paces every frame to the panel; two pacers fight.", None),
-        ("step", "Laptop with two GPUs? (optional)",
-         "Windows Settings → Display → Graphics → Sinmai.exe → the GPU wired to that screen. AquaMai's own notes ask for the same.", None),
+                 "only one of them can hold the sound card. If it's off, keep audio_mode=exclusive (48 kHz, 16-bit, 4 ms)")),
+        ("step", "Keep AquaMai's frame lock off",
+         "#[Tweaks.LockFrameRate] stays commented. EXOSKELETON already paces the frames; two pacers get in each other's way.", None),
+        ("step", "Laptop with two GPUs: pick the GPU (optional)",
+         "Settings → System → Display → Graphics → Sinmai.exe, pick the GPU wired to this screen. AquaMai's notes say the same.", None),
         ("step", "Run start.bat as usual",
-         "amdaemon comes up first, exactly as before. About 1.5 s into the game (frame 90) the screen blinks once: the "
-         "panel switches to its native landscape scan-out and the portal covers it.", None),
-        ("ask", "Does SinmaiFlip.log say “>>> PROJECT SINGULARITY ACTIVE!”?",
-         "no", ("table", "SinmaiFlip.log says:", [
-             ("... not portrait 90/270", "rotate the screen in Windows, or -monitor points at another screen"),
-             ("no “UPGRADED v5.3 OK!”", "exclusive fullscreen is on, or the exe isn't named Sinmai.exe"),
+         "amdaemon starts first like before. About 1.5 s into the game (frame 90) the screen blinks once: the monitor "
+         "switches to native landscape scan-out and the portal covers it. That's normal.", None),
+        ("ask", "Does SinmaiFlip.log have >>> PROJECT SINGULARITY ACTIVE!?",
+         "no", ("table", "Check the log", [
+             ("... not portrait 90/270", "the screen isn't rotated to portrait, or -monitor points at the wrong screen"),
+             ("no UPGRADED v5.3 OK!", "exclusive fullscreen is on, or the exe isn't named Sinmai.exe"),
              ("Watchdog failed to spawn", "singularity_watchdog.exe is missing next to dxgi.dll"),
-             ("ACTIVE, picture small or off-center", "Width / Height don't match the panel"),
-             ("ACTIVE, upside down", "rotate_flip180=1 in SinmaiFlip.ini"),
+             ("ACTIVE, picture small or off-center", "Width / Height don't match the screen"),
+             ("ACTIVE, upside down", "set rotate_flip180=1 in SinmaiFlip.ini"),
          ])),
-        ("end", "Play", "When the game exits, even when it is killed, the watchdog turns the screen back to portrait. "
-                        "Uninstall: delete dxgi.dll (and rename a .bak back).", None),
+        ("end", "Good to go",
+         "When the game exits, even if it's killed, the watchdog rotates the screen back to portrait. "
+         "To uninstall, delete dxgi.dll (and rename any .bak back).",
+         ("qr", "主播的铁碗 · afdian", "scan to support on afdian")),
     ],
-    tray="setup",
 )
 L["zh"] = dict(
-    head="已经装好 amdaemon + MaiChartManager + AquaMai 那一套？",
-    sub="一样都不用动，把 EXOSKELETON 加进去：放三个文件、改四处设置、看一行日志",
+    head="已经装了 amdaemon + MCM + AquaMai 那一大堆东西？",
+    sub="原来的都不用动，丢三个文件、改几行配置，日志里看到一行就成了",
     yes="是", no="否",
     nodes=[
-        ("start", "你现在的这一套",
-         "start.bat 先用 inject + mai2hook 拉起 amdaemon，再开 Sinmai.exe，里面跑着 MelonLoader + AquaMai（+ MuMod）。"
-         "谱面和 Mod 用 MaiChartManager 管。这些全都不用改。",
+        ("start", "现在的环境",
+         "start.bat 用 inject + mai2hook 拉起 amdaemon，再开 Sinmai.exe（MelonLoader + AquaMai，有的还带 MuMod），"
+         "谱面和 Mod 用 MCM 管。这些都不用动。",
          ("file", "start.bat", [("start /min inject -d -k mai2hook.dll amdaemon.exe ...", "k"),
                                 ("sinmai.exe -monitor 2", "h"),
                                 ("taskkill /f /im amdaemon.exe", "k")],
-          "第 4 步还会用到这个 -monitor 编号")),
-        ("step", "先关掉游戏和 amdaemon", "dxgi.dll 只在 Sinmai.exe 启动时加载。", None),
-        ("ask", "Sinmai.exe 旁边已经有一个 dxgi.dll 了？（ReShade、旧补丁、别的覆盖层）",
-         "yes", ("card", "把它改名成 dxgi.dll.bak", "游戏目录里只能有一个 dxgi.dll 生效。想撤销就改回来。")),
-        ("step", "把三个文件放到 Sinmai.exe 旁边",
-         "从 Release 压缩包里拿。MelonLoader 的 version.dll 和 dobby.dll 照旧；amdaemon、mai2hook、segatools 一个都不碰。",
+          "第 4 步要改这里的 -monitor")),
+        ("step", "关掉游戏和 amdaemon", "dxgi.dll 只在 Sinmai.exe 启动的时候加载，游戏开着放进去不生效。", None),
+        ("ask", "Sinmai.exe 旁边已经有 dxgi.dll 了？（ReShade、别的补丁之类）",
+         "yes", ("card", "改名成 dxgi.dll.bak", "同一个目录只有一个 dxgi.dll 会生效，想换回去再改回来就行。")),
+        ("step", "把三个文件丢到 Sinmai.exe 旁边",
+         "Release 压缩包里的 dxgi.dll、singularity_watchdog.exe、SinmaiFlip.ini。MelonLoader 的 version.dll、dobby.dll "
+         "不用管，amdaemon、mai2hook、segatools 也不用碰。",
          ("file", "Package\\", [("Sinmai.exe", "k"), ("version.dll   MelonLoader", "c"), ("dobby.dll     MelonLoader", "c"),
                                 ("Mods\\AquaMai.dll", "c"), ("dxgi.dll", "n"), ("singularity_watchdog.exe", "n"),
                                 ("SinmaiFlip.ini", "n")], "")),
-        ("ask", "Windows 显示设置里，这块屏转成竖屏了吗（90° 或 270°）？",
-         "no", ("card", "那就没什么要转的",
-                "传送门这一步会跳过，日志写“not portrait”。游戏照样跑在升级后的翻转模型交换链上。")),
-        ("step", "AquaMai：全屏窗口，分辨率等于屏幕",
-         "EXOSKELETON 只接管窗口模式的交换链，而且按像素 1:1 旋转，所以游戏的渲染分辨率必须正好是竖屏分辨率。"
-         "独占全屏会被原样放行，等于没装。",
+        ("ask", "Windows 显示设置里这块屏转成竖屏了吗？（90° 或 270°）",
+         "no", ("card", "没转竖屏就不开传送门", "日志里会写 not portrait，游戏照样跑在升级后的翻转模型交换链上。")),
+        ("step", "AquaMai 改成全屏窗口，分辨率填竖屏的",
+         "EXOSKELETON 只接管窗口模式的交换链，而且是按像素 1:1 转的，所以渲染分辨率要和竖屏一模一样。"
+         "开独占全屏的话它会直接放行，等于没装。",
          ("file", "AquaMai.toml", [("[GameSystem.Window]", "k"), ("Windowed = false", "h"),
-                                         ("Width = 2160      ## 你的屏幕，竖着量", "h"),
-                                         ("Height = 3840", "h"), ("#ExclusiveFullscreen = false", "c")],
-          "在 Sinmai.exe 旁边；用 MaiChartManager 的 AquaMai 设置改也是同几项")),
-        ("step", "让 -monitor 指向竖屏",
-         "start.bat 里 sinmai.exe -monitor N，N 是那块竖屏，从 1 开始数。", None),
-        ("ask", "AquaMai 已经独占声卡了吗？（[GameSystem.Sound] EnableExclusive = true）",
+                                   ("Width = 2160      ## 竖屏的分辨率", "h"),
+                                   ("Height = 3840", "h"), ("#ExclusiveFullscreen = false", "c")],
+          "在 Sinmai.exe 旁边，用 MCM 的 AquaMai 设置改也是这几项")),
+        ("step", "-monitor 指到竖屏",
+         "start.bat 里 sinmai.exe -monitor N，N 填竖屏是第几块屏，从 1 开始数。", None),
+        ("ask", "AquaMai 开了音频独占吗？（[GameSystem.Sound] EnableExclusive = true）",
          "yes", ("file", "SinmaiFlip.ini", [("[SinmaiFlip]", "k"), ("audio_mode=off", "h")],
-                 "一块声卡只留一个主人。选“否”就保持 audio_mode=exclusive：48 kHz、16-bit、4 ms")),
-        ("step", "AquaMai 的锁帧保持注释",
-         "#[Tweaks.LockFrameRate] 别打开。EXOSKELETON 已经按屏幕节拍送每一帧，两个节拍器会打架。", None),
-        ("step", "双显卡笔记本？（可选）",
-         "Windows 设置 → 显示 → 显示卡 → Sinmai.exe → 选接着这块屏的那张显卡。AquaMai 自己的说明也是这么要求的。", None),
-        ("step", "照常运行 start.bat",
-         "amdaemon 还是先起来，和以前一模一样。进游戏约 1.5 秒（第 90 帧）屏幕会闪一下：显示器切回原生横向扫描，"
-         "传送门窗口盖上来。", None),
-        ("ask", "SinmaiFlip.log 里有“>>> PROJECT SINGULARITY ACTIVE!”这一行吗？",
-         "no", ("table", "SinmaiFlip.log 里写的是：", [
-             ("... not portrait 90/270", "去 Windows 里把屏转成竖屏，或 -monitor 指错了屏"),
-             ("没有“UPGRADED v5.3 OK!”", "开着独占全屏，或者 exe 不叫 Sinmai.exe"),
-             ("Watchdog failed to spawn", "dxgi.dll 旁边缺 singularity_watchdog.exe"),
-             ("有 ACTIVE，但画面小或偏", "Width / Height 和屏幕分辨率对不上"),
-             ("有 ACTIVE，但画面倒了", "SinmaiFlip.ini 里 rotate_flip180=1"),
+                 "声卡只能被一边独占。没开的话保持 audio_mode=exclusive（48 kHz、16-bit、4 ms）")),
+        ("step", "AquaMai 的锁帧别开",
+         "#[Tweaks.LockFrameRate] 保持注释，出帧节奏交给 EXOSKELETON，两边一起控会互相干扰。", None),
+        ("step", "双显卡笔记本记得选显卡（可选）",
+         "Windows 设置 → 系统 → 屏幕 → 显示卡 → Sinmai.exe，选接这块屏的那张。AquaMai 的说明里也是这么写的。", None),
+        ("step", "照常跑 start.bat",
+         "amdaemon 照常先起来。进游戏大概 1.5 秒（第 90 帧）屏幕会闪一下，是显示器切回原生横向扫描、传送门盖上来了，"
+         "正常现象。", None),
+        ("ask", "SinmaiFlip.log 里有 >>> PROJECT SINGULARITY ACTIVE! 吗？",
+         "no", ("table", "对着日志查", [
+             ("... not portrait 90/270", "屏幕没转竖屏，或者 -monitor 指错屏了"),
+             ("没有 UPGRADED v5.3 OK!", "开了独占全屏，或者 exe 不叫 Sinmai.exe"),
+             ("Watchdog failed to spawn", "dxgi.dll 旁边少了 singularity_watchdog.exe"),
+             ("有 ACTIVE，画面小或者偏", "Width / Height 和屏幕分辨率没对上"),
+             ("有 ACTIVE，画面倒了", "SinmaiFlip.ini 里改 rotate_flip180=1"),
          ])),
-        ("end", "开玩", "游戏退出时，哪怕是被强杀，看门狗都会把屏幕转回竖屏。"
-                       "卸载：删掉 dxgi.dll（之前有 .bak 的改回来）。", None),
+        ("end", "可以打了",
+         "退游戏的时候（被强杀也一样）看门狗会把屏幕转回竖屏。不想用了删掉 dxgi.dll 就行，之前有 .bak 的改回来。",
+         ("qr", "主播的铁碗", "爱发电扫码投喂")),
     ],
-    tray="setup",
 )
 
 TITLE_PX, BODY_PX, LH = 16, 12, 17
@@ -184,6 +186,9 @@ def ask_box(d, x, y, w, q, yes, no, side_answer, measure=False):
 
 def side_panel(d, x, y, spec, measure=False):
     kind = spec[0]
+    if kind == "qr":
+        w, h = qr_window(d, x, y, spec[1], spec[2], measure=measure)
+        return h
     if kind == "card":
         _, title, desc = spec
         return step_card(d, x, y, SW, None, title, desc, measure)
@@ -272,13 +277,12 @@ def draw(lang):
         if side:
             side_free = y + sh + 30
         y += mh + GAP
-    d.h = max(y, side_free) + 20
+    d.h = max(y - GAP, side_free - 30) + 34
     d.o = saved
     desktop(d, clouds=((900, 14, 5), (1130, 70, 3), (620, d.h - 130, 4), (60, d.h - 100, 3)),
             sparkles=((1220, 40), (860, 96), (640, d.h - 70), (1200, d.h - 150)))
     title_block(d, t["head"], t["sub"])
     d.o.extend(body)
-    taskbar(d, [("start.bat", False), ("Sinmai.exe", True)], t["tray"])
     return d.save(os.path.join(HERE, f"install-{lang}.svg")), d.h
 
 
